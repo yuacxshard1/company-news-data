@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9d5ad1654d8fdf7ed416e0b9f19f22e5057515e0c64f5a924a33ec3ca0a058c2",
+  "company_key": "yc-tracecat",
+  "company_name": "Tracecat",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "atom",
+  "url": "https://github.com/TracecatHQ/tracecat/releases/tag/nightly-20261128-a8d1aee",
+  "canonical_url": "https://github.com/TracecatHQ/tracecat/releases/tag/nightly-20261128-a8d1aee",
+  "title": "nightly-20261128-a8d1aee: perf(engine): wake a blocked run when a slot frees (#4327)",
+  "summary": "",
+  "body_markdown": "A run refused an action slot is now woken when a slot frees, instead of waiting out its backoff timer. Runs without a limit and uncontended runs are unchanged.",
+  "published_at": "2026-11-28T01:18:29+00:00",
+  "first_seen_at": "2026-11-28T07:58:09.228837+00:00",
+  "content_hash": "sha256:2421f71df8d839da1edb8c67ed4cc160a9b552cfd02e06f1dd5c03a8420abb23"
+}
