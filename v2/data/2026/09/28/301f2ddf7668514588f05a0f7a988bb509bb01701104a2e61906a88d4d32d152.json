@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "301f2ddf7668514588f05a0f7a988bb509bb01701104a2e61906a88d4d32d152",
+  "company_key": "yc-hamming-ai",
+  "company_name": "Hamming AI",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://hamming.ai/resources/voice-agent-red-teaming-guide",
+  "canonical_url": "https://hamming.ai/resources/voice-agent-red-teaming-guide",
+  "title": "Voice Agent Red Teaming: How to Scope, Run, and Retest an Attack Campaign",
+  "summary": "A runbook for voice agent red teaming: scope the campaign across the agent, its tools, and the APIs behind them, run attacks through conversation, ...",
+  "body_markdown": "###\n\n\nVoice agent red teaming is adversarial testing of a voice agent through conversation: attacks on the agent's policy, its tools, and the APIs behind them, run as a scoped campaign and scored with a severity rubric. The campaign in this runbook covers five categories, from prompt injection to unauthorized actions, and ends only when every finding passes a retest.\n\n\n###\n\n\nA penetration test examines the application and infrastructure at a point in time, mostly below the conversation. Red teaming attacks through the conversation itself, and it repeats, because every prompt, model, tool, or vendor change can reopen a closed hole. The two complement each other; neither substitutes for the other.\n\n\n###\n\n\nScope the surfaces with the table in this runbook, run the five attack categories against a sandboxed build, score findings on the severity rubric, fix everything Critical or High, and gate the launch on the retest column being green. Stage the campaign rather than waiting for full coverage, so first findings arrive before the full campaign ends.\n\n\n###\n\n\nNo. Call the same agent build in a staging environment with sandboxed tools, so a successful attack costs nothing and the findings still transfer. Production enters the loop afterward, when monitoring flags live attack attempts and feeds them back into the regression suite.\n\n\n###\n\n\nA reproducible packet: the scenario, the full transcript, the severity from the rubric in this runbook, a named owner, and the retest result once the fix lands. A finding a reviewer cannot replay is an anecdote, and it will not survive a security review.\n\n\n###\n\n\nTest your own deployment: your prompts, your tools, your data connections, and the authorization behind them. The vendor's model serving and infrastructure are their surface, covered by their own program. The scope table in this runbook draws exactly that line so the campaign tests what you control.",
+  "published_at": "2026-09-28T00:00:00+00:00",
+  "first_seen_at": "2026-11-29T08:27:18.870428+00:00",
+  "content_hash": "sha256:ba5e8cd6f55cc231258de82def7f8ba12df7d31f388a69c8f077dfe617a6e5f7"
+}

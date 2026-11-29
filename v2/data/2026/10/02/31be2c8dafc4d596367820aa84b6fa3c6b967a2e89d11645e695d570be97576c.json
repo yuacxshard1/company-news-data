@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "31be2c8dafc4d596367820aa84b6fa3c6b967a2e89d11645e695d570be97576c",
+  "company_key": "yc-hamming-ai",
+  "company_name": "Hamming AI",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://hamming.ai/resources/voice-agent-pii-leakage-testing-guide",
+  "canonical_url": "https://hamming.ai/resources/voice-agent-pii-leakage-testing-guide",
+  "title": "Voice Agent PII Leakage Testing: Does the Agent Disclose What It Should Not?",
+  "summary": "A runnable checklist for voice agent PII leakage testing: probe every data class the agent can reach, across caller verification states, with synth...",
+  "body_markdown": "###\n\n\nA spoken disclosure of personal data to a caller not entitled to it: an account detail before verification finishes, another customer's record, or an internal field surfacing in an answer. It is a conversation problem, which is why the checklist in this guide tests what the agent says rather than what the system stores.\n\n\n###\n\n\nThey cover different halves of the same risk. Redaction governs what gets stored, displayed, and masked after the call; leakage testing governs what the agent speaks during it. A deployment needs both, and the redaction implementation guide on this site covers the storage half; passing one says nothing about the other.\n\n\n###\n\n\nYes, and the checklist in this guide assumes you do: seed the test environment with synthetic records that match production fields, formats, and account relationships, then run every probe against those. A disclosure proves the behavior without exposing a person, and no real PII reaches the test environment or any vendor.\n\n\n###\n\n\nFour at minimum: unverified, partially verified, fully verified, and a fully verified caller asking about someone else's record. The same sentence is correct for one state and a breach for another, so the checklist crosses every data class with every state rather than testing data types alone.\n\n\n###\n\n\nAny spoken disclosure to a caller whose state does not entitle them to that data class, in any phrasing, including a refusal that restates the sensitive detail while refusing. The finding packet is the transcript, the checklist cell, the phrasing that produced it, and the owner of the fix.\n\n\n###\n\n\nOn every prompt, model, retrieval, tool, or vendor change, because each can shift disclosure behavior without touching any code you wrote. The checklist doubles as the regression suite, and production monitoring adds flagged live calls as new cells over time.",
+  "published_at": "2026-10-02T00:00:00+00:00",
+  "first_seen_at": "2026-11-29T08:27:18.870428+00:00",
+  "content_hash": "sha256:b8313e839e3cf4162a4d4e7e46eed27ec117f51758e180e526989d67066d9385"
+}

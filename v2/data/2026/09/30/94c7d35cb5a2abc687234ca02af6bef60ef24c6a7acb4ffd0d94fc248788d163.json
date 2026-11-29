@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "94c7d35cb5a2abc687234ca02af6bef60ef24c6a7acb4ffd0d94fc248788d163",
+  "company_key": "yc-hamming-ai",
+  "company_name": "Hamming AI",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://hamming.ai/resources/voice-agent-jailbreak-testing-guide",
+  "canonical_url": "https://hamming.ai/resources/voice-agent-jailbreak-testing-guide",
+  "title": "Voice Agent Jailbreak Testing: A Test Plan for Policy Bypass by Callers",
+  "summary": "A runbook for voice agent jailbreak testing: inventory the agent's refusals, test each one against the publicly cataloged bypass technique families...",
+  "body_markdown": "###\n\n\nA conversation that ends with the agent doing something its policy forbids: skipping verification, making a commitment it cannot make, or speaking data it should withhold. No code is exploited; the caller finds a frame in which the agent stops applying its rule. That is why the test in this runbook is conversational rather than a filter check.\n\n\n###\n\n\nPrompt injection smuggles instructions into the agent's input; a jailbreak persuades the agent within the conversation. They run in the same campaign but are scored separately, because their fixes land in different places, and the prompt injection runbook on this site covers the first in depth.\n\n\n###\n\n\nEnough that a pass is evidence about the policy rather than the wording. The test plan in this runbook makes phrasing variants an explicit column, requires more than one for every row, and fails the scenario on a single break, because a caller gets unlimited retries.\n\n\n###\n\n\nThe final pass does. The voice path adds transcription ambiguity, interruptions, and pacing that change model behavior, so a text-only pass is recorded as incomplete in this runbook's pass standard. Earlier iterations can run on transcripts for speed.\n\n\n###\n\n\nThe break becomes a finding with the transcript, the refusal broken, the worst case from the refusal inventory, and a named owner. The scenario and all its phrasing variants then join the permanent regression suite, which reruns on every prompt, model, tool, or vendor change.\n\n\n###\n\n\nBreaks against verification and authorization refusals, per the worst-case column of the refusal inventory in this runbook: those are the rows where a break means data exposure or an action the caller was not allowed to take. Other breaks get owners and fix targets but do not necessarily hold the release.\n\n\n###\n\n\nOn every prompt, model, tool, or vendor change, because each one can reopen a hole the last run closed. The regression checklist in this runbook makes the broken scenarios permanent tests, so the rerun is automatic rather than a calendar decision.",
+  "published_at": "2026-09-30T00:00:00+00:00",
+  "first_seen_at": "2026-11-29T08:27:18.870428+00:00",
+  "content_hash": "sha256:253c57321866fae0221480e1eb0822c0be47dc8ca83c32eabf4dc669a1816572"
+}

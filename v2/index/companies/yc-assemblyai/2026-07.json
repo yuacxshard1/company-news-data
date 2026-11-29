@@ -127,7 +127,7 @@
       "first_seen_at": "2026-07-21T08:04:02.365197+00:00",
       "published_at": null,
       "source_kind": "html",
-      "summary": "\"Free\" speech-to-text means two things: free-tier APIs you call over the network, and open-source engines you self-host. Here's how to compare both and pick the right one.",
+      "summary": "Free-tier speech-to-text APIs vs open-source engines in 2026: free limits checked Nov 17, license and maintenance status, and a 3.7 quickstart.",
       "title": "Best free speech-to-text APIs and open-source engines (2026)"
     },
     {
@@ -337,7 +337,7 @@
       "first_seen_at": "2026-07-21T08:04:01.744114+00:00",
       "published_at": null,
       "source_kind": "html",
-      "summary": "Use AssemblyAI's Voice AI models from C# with the built-in HttpClient — transcribe files, stream audio in real time over WebSocket, apply LLMs with LLM Gateway, and analyze sentiment.",
+      "summary": "Use AssemblyAI from C# with the built-in HttpClient and ClientWebSocket: transcribe files with AssemblyAI-STT-3.7, stream audio in real time, apply LLMs with LLM Gateway, and analyze sentiment.",
       "title": "Speech-to-Text in C#: Transcribe Audio with AssemblyAI"
     },
     {
@@ -413,6 +413,16 @@
     {
       "company_key": "yc-assemblyai",
       "company_name": "AssemblyAI",
+      "doc_id": "e9c51edbea729d1e03d212a67ed8a18796c003630d8727483e47749d147a0750",
+      "first_seen_at": "2026-07-21T08:04:01.744114+00:00",
+      "published_at": null,
+      "source_kind": "html",
+      "summary": "Send a short audio clip in one HTTP request and get a finished Universal-3.5 Pro transcript back in the same response, in ~134 ms. No polling, no WebSocket, no job to manage.",
+      "title": "Introducing the Sync API: transcripts in a single call"
+    },
+    {
+      "company_key": "yc-assemblyai",
+      "company_name": "AssemblyAI",
       "doc_id": "eec98377ab5e9bbf8895b3f292c4bf5731f4b88571623fce16237dd84327224c",
       "first_seen_at": "2026-07-21T08:04:01.744114+00:00",
       "published_at": null,
@@ -427,7 +437,7 @@
       "first_seen_at": "2026-07-21T08:04:02.365197+00:00",
       "published_at": null,
       "source_kind": "html",
-      "summary": "AI voice agents are conversational systems that understand spoken language and respond with human-like speech to automate real conversations—answering calls, booking appointments, and resolving support end to end.",
+      "summary": "AI voice agents are software systems that hold spoken conversations to complete tasks. This guide covers how they work, the speech-to-text, LLM and TTS stack, costs, and three ways to build one, with working code.",
       "title": "AI voice agents: what they are and how they work in 2026"
     },
     {
@@ -439,6 +449,16 @@
       "source_kind": "html",
       "summary": "Jason Boehmig, founder and CEO of AI-powered contract management software company Ironclad, discusses his top learnings and insights from building a successful AI-first company from the ground up with AssemblyAI’s founder and CEO Dylan Fox.",
       "title": "Taking risks, disrupting categories, and building value for customers with AI"
+    },
+    {
+      "company_key": "yc-assemblyai",
+      "company_name": "AssemblyAI",
+      "doc_id": "f4c218d8d1ca759a1fe2600c4397f49ce1418fe725b8970c0fb6bc9c2be731ee",
+      "first_seen_at": "2026-07-22T08:04:49.593567+00:00",
+      "published_at": null,
+      "source_kind": "html",
+      "summary": "LeMUR sunset on March 31, 2026, and LLM Gateway replaces it. This guide maps every LeMUR task (question-answer, summary, coaching, multi-transcript) to an LLM Gateway call, with working Python code.",
+      "title": "LeMUR: Now Available for Early Access"
     },
     {
       "company_key": "yc-assemblyai",

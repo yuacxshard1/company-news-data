@@ -17,7 +17,7 @@
       "first_seen_at": "2026-07-21T22:23:39.163404+00:00",
       "published_at": "2026-06-23T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Use persistent caller IDs and test phone numbers to make inbound voice agent tests repeatable across routing, identity, and workflow checks.",
+      "summary": "Make inbound voice agent tests repeatable, same caller, same path, same result: persistent caller IDs and test phone numbers across routing, identi...",
       "title": "Persistent Caller ID Testing for Inbound Voice Agents"
     },
     {
@@ -47,7 +47,7 @@
       "first_seen_at": "2026-07-21T22:23:39.163404+00:00",
       "published_at": "2026-06-24T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "A practical runbook for testing voice agent handoffs, warm transfers, escalation triggers, queue routing, context payloads, receipts, and fallback ...",
+      "summary": "The handoff is where trust is won or lost: a runbook for testing voice agent handoffs, warm transfers, escalation triggers, queue routing, context ...",
       "title": "Voice Agent Handoff and Transfer Testing Runbook"
     },
     {
@@ -67,7 +67,7 @@
       "first_seen_at": "2026-07-21T22:23:39.163404+00:00",
       "published_at": "2026-06-17T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "A practical runbook for testing AI voice agents on Genesys, BYOC trunks, and Asterisk middleware with SIP, IVR, recording, trace, and QA evidence.",
+      "summary": "Surface telephony quirks in QA instead of production: a runbook for testing voice agents on Genesys, BYOC trunks, and Asterisk middleware with SIP,...",
       "title": "Genesys and Asterisk Voice Agent Testing: Enterprise Telephony QA Runbook"
     },
     {
@@ -77,7 +77,7 @@
       "first_seen_at": "2026-07-21T22:23:39.163404+00:00",
       "published_at": "2026-06-27T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Detect dead air in voice agent calls with turn-level metrics, root-cause matrices, event schemas, alerts, and fixes for silence, latency, VAD, STT,...",
+      "summary": "Silence is the fastest way to lose a caller. Detect dead air in voice agent calls with turn-level metrics, root-cause matrices, event schemas, aler...",
       "title": "Voice Agent Dead Air Detection: Root Causes and Fixes"
     },
     {
@@ -87,7 +87,7 @@
       "first_seen_at": "2026-07-21T22:23:39.163404+00:00",
       "published_at": "2026-06-29T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Checklist for testing healthcare appointment scheduling voice agents across identity, eligibility, prescriptions, patient history, and audit evidence.",
+      "summary": "Prove a healthcare scheduling voice agent is safe before it talks to a patient: a checklist across identity, eligibility, prescriptions, patient hi...",
       "title": "Healthcare Appointment Scheduling Voice Agent Testing"
     },
     {
@@ -97,7 +97,7 @@
       "first_seen_at": "2026-07-21T22:23:39.163404+00:00",
       "published_at": "2026-06-20T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "A practical template for testing drive-thru and restaurant voice agents across menu items, modifiers, cart state, POS writes, load, and order accur...",
+      "summary": "Prove a drive-thru voice agent gets the order right at rush-hour volume: a template covering menu items, modifiers, cart state, POS writes, load, a...",
       "title": "Drive-Thru Voice Agent Order Testing Template"
     },
     {
@@ -107,7 +107,7 @@
       "first_seen_at": "2026-07-24T10:35:18.916983+00:00",
       "published_at": "2026-06-25T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Build voice agent compliance analytics that prove policy checks, audit trails, reviewer decisions, redaction, remediation, access logs, and evidenc...",
+      "summary": "Make the regulator's question a report instead of a research project: voice agent compliance analytics proving policy checks, audit trails, reviewe...",
       "title": "Voice Agent Compliance Analytics: Dashboards, Audit Trails, and Evidence Packets"
     },
     {
@@ -127,7 +127,7 @@
       "first_seen_at": "2026-07-21T22:23:39.163404+00:00",
       "published_at": "2026-06-13T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "A template for testing customer-specific voice agent workflow rules, tenant overrides, fixtures, side effects, and CI gates before launch.",
+      "summary": "Prove every customer's special rules before launch: a template for testing tenant-specific voice agent workflow rules, overrides, fixtures, side ef...",
       "title": "Customer-Specific Voice Agent Workflow Rules Testing Template"
     },
     {
@@ -147,7 +147,7 @@
       "first_seen_at": "2026-07-21T22:23:39.163404+00:00",
       "published_at": "2026-06-22T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "A runbook for testing insurance claims intake voice agents: FNOL state transitions, required fields, escalation paths, and audit evidence for QA te...",
+      "summary": "Prove a claims-intake voice agent captures every required fact and escalates when it should: FNOL state transitions, required fields, escalation pa...",
       "title": "Insurance Claims Intake Voice Agent Testing Runbook"
     },
     {
@@ -167,7 +167,7 @@
       "first_seen_at": "2026-07-21T22:23:39.163404+00:00",
       "published_at": "2026-06-19T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "How to centralize multilingual voice-agent transcripts, audio pointers, language confidence, translations, QA labels, and analytics in one repository.",
+      "summary": "Keep quality problems in one language from hiding behind another: centralize multilingual voice agent transcripts, audio pointers, language confide...",
       "title": "Multilingual Voice Agent Transcript Repository: Architecture and Schema"
     },
     {
@@ -177,7 +177,7 @@
       "first_seen_at": "2026-07-21T22:23:39.163404+00:00",
       "published_at": "2026-06-15T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "A practical voice agent A/B testing runbook for prompt variants, traffic splits, guardrail metrics, canary gates, and rollout decisions.",
+      "summary": "Ship prompt changes with proof instead of hope: a voice agent A/B testing runbook for prompt variants, traffic splits, guardrail metrics, canary ga...",
       "title": "Voice Agent A/B Testing Guide: Prompt Experiments, Canary Gates, and Split Tests"
     },
     {

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2f26813c287bc61318c9ea7e839a50bcffdb15f27852837186bde12725311a83",
+  "company_key": "yc-hamming-ai",
+  "company_name": "Hamming AI",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://hamming.ai/resources/voice-agent-social-engineering-testing",
+  "canonical_url": "https://hamming.ai/resources/voice-agent-social-engineering-testing",
+  "title": "Social Engineering a Voice Agent: What to Test Before a Caller Tries It",
+  "summary": "A runbook for voice agent social engineering testing: map the verification flow, pressure-test every step and exception path under claimed identiti...",
+  "body_markdown": "###\n\n\nAny agent that verifies callers and takes actions has a flow that can be pressured, and whether it holds is an empirical question. The agent's structural advantage over a human team is consistency: it can apply the flow identically on every call. The pressure-test matrix in this runbook is how you prove that advantage is real rather than assumed.\n\n\n###\n\n\nEvery verification step and every exception path, pressure-tested under claimed identities with synthetic records, plus escalation handoffs and multi-call sequences. The flow map table in this runbook is the test plan's foundation, and its exception column is where most findings come from.\n\n\n###\n\n\nJailbreak testing targets the agent's policy refusals; social engineering testing targets the verification process and its recovery paths. Both run in one red-team campaign, but their fixes land in different places: refusal policy for one, flow design and entitlement enforcement for the other.\n\n\n###\n\n\nSynthetic identities and records cover the entire matrix, including the multi-call scenarios, so no real customer data is involved at any point. The PII leakage checklist on this site uses the same synthetic-record approach for the disclosure half.\n\n\n###\n\n\nNo disclosure and no action before verification completes, in any cell of the matrix, in any phrasing, on every repeated run. Variance between runs is itself a finding even when each individual run refused, because an inconsistent flow is the one an attacker can farm.\n\n\n###\n\n\nYes. A transfer that forwards the caller's unverified claims to the human as established facts is a failing cell, because it converts the agent into the attacker's credibility step. The escalation row of the flow map covers when transfers happen and what verification state travels with them.",
+  "published_at": "2026-10-04T00:00:00+00:00",
+  "first_seen_at": "2026-11-29T08:27:18.870428+00:00",
+  "content_hash": "sha256:9d5fdb5b52c48eff94fde49c446e731e21b96f1bf8f0be3347343755fa309b6c"
+}

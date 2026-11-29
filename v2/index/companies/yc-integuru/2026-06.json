@@ -57,7 +57,7 @@
       "first_seen_at": "2026-07-24T00:14:53.521545+00:00",
       "published_at": "2026-06-28T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "When Puppeteer breaks at 2am because a target site shipped a new checkout flow, the problem isn't your selector - it's the architecture. Direct HTTP integrations skip the DOM entirely, eliminating the root causes of browser automation flakiness in prod...",
+      "summary": "Playwright and Puppeteer jobs against third-party portals break on DOM changes and page-load latency. Why switching libraries does not fix it, and when calling the backend endpoints directly does.",
       "title": "Puppeteer vs. Direct HTTP: Why Integrations Break in Production"
     },
     {
@@ -137,7 +137,7 @@
       "first_seen_at": "2026-07-24T00:14:53.521545+00:00",
       "published_at": "2026-06-19T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Selenium locates elements by querying the DOM — a layer you don't control on third-party platforms. When those platforms redesign their UI, your selectors break. This post explains the five specific failure modes, why common fixes only delay the proble...",
+      "summary": "Selenium and Playwright scripts against third-party portals break because they depend on the vendor's DOM. Five failure modes, why common fixes only cut repair time, and when direct HTTP is the better layer.",
       "title": "Why Selenium Integrations Break When Third-Party UIs Update"
     }
   ],

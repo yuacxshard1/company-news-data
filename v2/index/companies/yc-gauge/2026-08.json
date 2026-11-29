@@ -27,7 +27,7 @@
       "first_seen_at": "2026-08-24T17:06:13.105447+00:00",
       "published_at": "2026-08-23T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Server logs showed no ChatGPT-User requests for llms.txt. Instrumented sessions showed exactly where those reads went.",
+      "summary": "Codex reads llms.txt through shell requests that can look like ordinary traffic. See why named-agent logs miss these visits and how Gauge traced them.",
       "title": "Does Codex Read llms.txt? You Have to Look in the Right Place"
     },
     {
@@ -37,7 +37,7 @@
       "first_seen_at": "2026-08-24T17:06:13.105447+00:00",
       "published_at": "2026-08-23T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Coding agents opened llms.txt in 36.3% of build sessions, but only 0.5% of vendor-selection sessions. The task determines whether the file matters.",
+      "summary": "Coding agents read llms.txt in 36.3% of build sessions but just 0.5% of vendor-selection sessions. Explore the data and what agents fetch after the index.",
       "title": "What Is llms.txt Used For? Data From Opus 5 and GPT-5.6 Sessions"
     },
     {
@@ -57,7 +57,7 @@
       "first_seen_at": "2026-08-25T21:26:04.703305+00:00",
       "published_at": "2026-08-25T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Agent Preference Optimization is how companies measure and improve whether coding agents choose their product. Here is how to establish a baseline, understand why competitors win, act on the evidence, and track the result.",
+      "summary": "Learn how Agent Preference Optimization helps coding agents choose your product, from benchmarking competitors to testing changes and measuring selection rates.",
       "title": "What is Agent Preference Optimization?"
     }
   ],

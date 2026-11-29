@@ -3,12 +3,32 @@
     {
       "company_key": "yc-hamming-ai",
       "company_name": "Hamming AI",
+      "doc_id": "0600481518f23959fed41682389da04c17e5dedc8acea3aa7169c4d0fc25edbf",
+      "first_seen_at": "2026-11-29T08:27:18.870428+00:00",
+      "published_at": "2026-09-09T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "A guide for privacy and security reviewers on testing voice agents pre-production with synthetic callers, masked fixtures, and sandboxed tool calls...",
+      "title": "Testing Voice Agents Without Sending Production PII to a Vendor"
+    },
+    {
+      "company_key": "yc-hamming-ai",
+      "company_name": "Hamming AI",
       "doc_id": "24cfbf8384ddafd7a4c92d88ee599c5c1d28d021b00eed3312e25fa3a87c8a1a",
       "first_seen_at": "2026-09-27T00:13:04.247918+00:00",
       "published_at": "2026-09-25T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Test outbound AI voice consent, caller disclosures, opt-outs, suppression, and audit evidence with an eight-call launch runbook.",
+      "summary": "Prove your outbound voice agent respects consent before a regulator checks for you: caller disclosures, opt-outs, suppression, and audit evidence i...",
       "title": "Voice Agent Outbound Consent and Opt-Out Testing Runbook"
+    },
+    {
+      "company_key": "yc-hamming-ai",
+      "company_name": "Hamming AI",
+      "doc_id": "301f2ddf7668514588f05a0f7a988bb509bb01701104a2e61906a88d4d32d152",
+      "first_seen_at": "2026-11-29T08:27:18.870428+00:00",
+      "published_at": "2026-09-28T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "A runbook for voice agent red teaming: scope the campaign across the agent, its tools, and the APIs behind them, run attacks through conversation, ...",
+      "title": "Voice Agent Red Teaming: How to Scope, Run, and Retest an Attack Campaign"
     },
     {
       "company_key": "yc-hamming-ai",
@@ -17,7 +37,7 @@
       "first_seen_at": "2026-09-27T00:13:04.247918+00:00",
       "published_at": "2026-09-25T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Verify voice agent log encryption across recordings, transcripts, traces, backups, and keys with a practical vendor checklist and staging test plan.",
+      "summary": "Confirm call data is encrypted everywhere your vendor says it is: a checklist for voice agent recordings, transcripts, traces, backups, and keys, w...",
       "title": "Voice Agent Log Encryption: A Vendor Verification Checklist"
     },
     {
@@ -27,8 +47,18 @@
       "first_seen_at": "2026-09-27T00:13:04.247918+00:00",
       "published_at": "2026-09-25T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Map simulated voice-agent calls to internal IDs with a copyable correlation record, webhook deduplication rules, transfer handling, and CI checks.",
+      "summary": "Make test results traceable instead of guessed: map simulated voice agent calls to internal IDs with a copyable correlation record, webhook dedupli...",
       "title": "Voice Agent Simulation Call ID Mapping Template"
+    },
+    {
+      "company_key": "yc-hamming-ai",
+      "company_name": "Hamming AI",
+      "doc_id": "94c7d35cb5a2abc687234ca02af6bef60ef24c6a7acb4ffd0d94fc248788d163",
+      "first_seen_at": "2026-11-29T08:27:18.870428+00:00",
+      "published_at": "2026-09-30T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "A runbook for voice agent jailbreak testing: inventory the agent's refusals, test each one against the publicly cataloged bypass technique families...",
+      "title": "Voice Agent Jailbreak Testing: A Test Plan for Policy Bypass by Callers"
     },
     {
       "company_key": "yc-hamming-ai",
@@ -37,7 +67,7 @@
       "first_seen_at": "2026-09-27T00:13:04.247918+00:00",
       "published_at": "2026-09-25T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Test voice agent dynamic context with a mutation matrix, YAML fixture, and evidence envelope for stale values, mid-call updates, retries, expiry, a...",
+      "summary": "Prove your voice agent acted on the right value when account data changes mid-call: a mutation matrix, YAML fixture, and evidence envelope covering...",
       "title": "Voice Agent Dynamic Context Testing: Mutation Template"
     },
     {
@@ -57,7 +87,7 @@
       "first_seen_at": "2026-09-27T00:13:04.247918+00:00",
       "published_at": "2026-09-25T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "A practical guide to clustering production voice agent failures by causal mechanism, validating each cluster, assigning owners, and creating regres...",
+      "summary": "Stop fixing the same failure twice: cluster production voice agent failures by causal mechanism, validate each cluster, assign owners, and create r...",
       "title": "How to Cluster Voice Agent Failures by Root Cause"
     },
     {
@@ -67,7 +97,7 @@
       "first_seen_at": "2026-09-27T00:13:04.247918+00:00",
       "published_at": "2026-09-25T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Test voice agents for caller-facing internal error leakage with failure injection, safe fallback contracts, transcript scans, evidence events, and ...",
+      "summary": "Make sure callers never hear your internal errors: failure injection, safe fallback contracts, transcript scans, evidence events, and release gates...",
       "title": "Voice Agent Error Leakage Testing Checklist"
     },
     {
@@ -77,7 +107,7 @@
       "first_seen_at": "2026-09-27T00:13:04.247918+00:00",
       "published_at": "2026-09-25T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Build a secure, idempotent voice agent post-call webhook pipeline that normalizes provider events and triggers reproducible production evaluations.",
+      "summary": "Evaluate every production call the moment it ends, without double-counting or missed events: a secure, idempotent voice agent post-call webhook pip...",
       "title": "Voice Agent Post-Call Webhook Evaluation Guide"
     }
   ],

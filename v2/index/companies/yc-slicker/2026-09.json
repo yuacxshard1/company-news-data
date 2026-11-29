@@ -7,7 +7,7 @@
       "first_seen_at": "2026-09-24T20:15:50.914323+00:00",
       "published_at": "2026-09-24T09:07:08.490+00:00",
       "source_kind": "html",
-      "summary": "Learn what Zuora CPR can and can't do, where hard-coded limits block recovery, and how to layer smarter retry logic. October 2026.",
+      "summary": "How Zuora payment retry works per Zuora's docs: basic retry rules, Configurable Payment Retry limits, Smart Retry, and why retries don't run.",
       "title": "Zuora Retry Logic: CPR Limits and Layering (October 2026)"
     },
     {
@@ -207,7 +207,7 @@
       "first_seen_at": "2026-09-29T14:14:30.314716+00:00",
       "published_at": "2026-09-29T09:08:33.977+00:00",
       "source_kind": "html",
-      "summary": "October 2026 guide to adding a recovery layer above Chargebee to cut involuntary churn with no changes to billing rails or reconciliation.",
+      "summary": "How Chargebee dunning works: Smart Dunning vs custom retries, retry segments, dunning periods, final actions, Revive and where Chargebee stops recovering.",
       "title": "Building a Recovery Layer Above Chargebee Without Disrupting Billing September 2026"
     }
   ],
