@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "5c450511f52e7b401f8b956895f51d2105f0859c25aa74729ad3b5aa6476f4d8",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
+  "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+  "summary": "Discover more about what's new at AWS with Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+  "body_markdown": "[Amazon SageMaker Unified Studio](https://aws.amazon.com/sagemaker/unified-studio/) now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in[Amazon S3 Tables](https://aws.amazon.com/s3/features/tables/) in your AWS account. Administrators use this history to see which domain units and projects are growing, which blueprints their environments use, and how notebooks, assets, and subscriptions change over time. AWS manages partitioning and compaction, and SageMaker Unified Studio keeps 365 days of history by default, which you can change.\n\n\nFor each domain, SageMaker Unified Studio offers two system tables: one for domain resources and one for user profiles. Domain resources cover 13 categories, including project profiles, blueprints, environments, notebooks, assets, connections, and subscriptions. The admin portal includes pre-built interactive visualizations of project creation by domain unit, blueprint use, and growth in environments, notebooks, user profiles, assets, and subscriptions. You can also query the tables with Amazon Athena, Amazon Redshift, or any Iceberg-compatible engine, or use skills from the AWS Agent Toolkit with[Kiro](https://kiro.dev/) and other AI agents.\n\n\nAmazon SageMaker Unified Studio offers system tables in all AWS Regions where it is available.\n\n\nTo get started, open Monitoring in the SageMaker Unified Studio Domain Management portal. To learn more, see[Use Amazon SageMaker Unified Studio system tables](https://docs.aws.amazon.com/sagemaker-unified-studio/latest/adminguide/usage-system-tables.html) in the Amazon SageMaker Unified Studio Administrator Guide.",
+  "published_at": "2026-11-29T08:00:00+00:00",
+  "first_seen_at": "2026-11-30T08:00:56.347471+00:00",
+  "content_hash": "sha256:3d5cd249c3fac2e16cef9e84dc3e1a28b4710fa67cd82155b96744f932fb4de0"
+}

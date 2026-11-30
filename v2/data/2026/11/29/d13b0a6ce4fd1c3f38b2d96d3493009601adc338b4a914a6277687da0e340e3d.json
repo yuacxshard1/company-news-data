@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d13b0a6ce4fd1c3f38b2d96d3493009601adc338b4a914a6277687da0e340e3d",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+  "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+  "summary": "Discover more about what's new at AWS with Find, buy, and pull premium container content on Amazon ECR Public",
+  "body_markdown": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for free public content.\n\n\nCustomers purchase premium products on the[Amazon ECR Public Gallery](https://gallery.ecr.aws/) , in addition to AWS Marketplace, and can pull right away. Amazon ECR Public scans premium images with Amazon Inspector and shows vulnerability findings on the gallery, so customers can review an image's security posture and trends from scan results before and after they buy. Customers can use IAM policies to control which principals in their account can pull premium images, and they can use Amazon ECR pull through cache to keep premium images in sync in their private registry.\n\n\nPublishers create a premium repository, push images to it, and associate it to one or more AWS Marketplace products. Amazon ECR Public verifies the customer's entitlement on every pull. Accounts can pull images only as long as they have an active subscription to a linked product. Publishers set pricing and offers, while AWS Marketplace handles the billing. Publishers can also link a premium repository to a free repository so that customers can compare the free and premium versions side by side on the Amazon ECR Public Gallery.\n\n\nLaunch partners include Chainguard, Docker, ScaleOps, RapidFort, and Echo, which offer premium container images on the Amazon ECR Public Gallery today.\n\n\nTo learn more, see[Repository types](https://docs.aws.amazon.com/AmazonECR/latest/public/public-repository-types.html) in the Amazon ECR Public User Guide. For pricing, see[Amazon ECR pricing](https://aws.amazon.com/ecr/pricing/) . To search and browse premium content, visit the[Amazon ECR Public Gallery](https://gallery.ecr.aws/) .",
+  "published_at": "2026-11-29T23:19:00+00:00",
+  "first_seen_at": "2026-11-30T08:00:56.347471+00:00",
+  "content_hash": "sha256:1279afc47e9164f0b5d20d94ed1de909d8cc0d9060754016b279982b6632127e"
+}

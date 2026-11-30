@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "30cfaf829bb67a84ed6229031cb50925ac64d30ebf336f1cbc8fd1a8e32fe229",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/",
+  "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
+  "summary": "Discover more about what's new at AWS with AWS expands system tables to 20 AWS services and adds analytics visualizations",
+  "body_markdown": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning services and stay up to date in Amazon S3 Tables in your account. Query them with Amazon Athena, Amazon Redshift, or any Iceberg-compatible engine, or with AWS Agent Toolkit skills in Kiro or any other agent that supports skills.\n\n\nThe tables hold two kinds of data. Resource tables list your resources and their settings, such as database clusters, streams, buckets, and machine learning models. Operational tables record activity over time, such as queries, job runs, and requests to your buckets. Use them to find resources, review configuration, troubleshoot failed jobs, and track storage usage. Join tables across services, for example, to list AWS Glue tables that no Athena query has read in 90 days.\n\n\nFor analytics observability, Amazon EMR and AWS Glue now offer job and session history, building on the query history in Redshift and Athena. New pre-built interactive visualizations in Amazon SageMaker Unified Studio show, for all four services, which queries got slower, which jobs failed and why, and who scans the most data.\n\n\nEMR system tables are available in US East (N. Virginia), US East (Ohio), and Asia Pacific (Tokyo). AWS Glue system tables are available in US East (Ohio). The visualizations are available in all Regions where SageMaker Unified Studio is available. Region availability for other system tables varies by service.\n\n\nTo get started, see[Working with system tables](https://docs.aws.amazon.com/AmazonS3/latest/userguide/working-with-system-tables.html) , which explains how to turn them on. For the analytics visualizations, open them from each service's console or the Monitoring tab in a SageMaker Unified Studio project. For details, see[Monitoring in Amazon SageMaker Unified Studio](https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/monitoring.html) .",
+  "published_at": "2026-11-29T08:00:00+00:00",
+  "first_seen_at": "2026-11-30T08:00:56.347471+00:00",
+  "content_hash": "sha256:18f0f17a6b0a53ab29590622d5ffad59f53f5a65c7957d008ba93f5aa0c021ed"
+}

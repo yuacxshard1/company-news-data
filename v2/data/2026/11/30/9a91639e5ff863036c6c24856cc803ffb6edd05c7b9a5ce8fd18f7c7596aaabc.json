@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9a91639e5ff863036c6c24856cc803ffb6edd05c7b9a5ce8fd18f7c7596aaabc",
+  "company_key": "yc-windmill",
+  "company_name": "Windmill",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.windmill.dev/changelog/client-ip-allowlists-and-audit",
+  "canonical_url": "https://www.windmill.dev/changelog/client-ip-allowlists-and-audit",
+  "title": "Client IP in audit logs, token allowed IPs and an instance IP allowlist",
+  "summary": "Windmill resolves each request's real client IP behind reverse proxies, configurable from the Client IP instance settings page. On Enterprise Edition, audit entries record it with the user agent, API tokens can be restricted to allowed IPs, and an instance-wide IP allowlist refuses API requests from unlisted addresses before authentication.",
+  "body_markdown": "### [Client IP in audit logs, token allowed IPs and an instance IP allowlist](https://www.windmill.dev/changelog/client-ip-allowlists-and-audit)\n\n\n[Enterprise](https://www.windmill.dev/pricing)\n\n\nSecurity\n\n\nAudit logs\n\n\nSelf-hosted\n\n\n[v1.892.0](https://github.com/windmill-labs/windmill/releases/tag/v1.892.0)\n\n\n[Docs](https://www.windmill.dev/docs/advanced/self_host#client-ip-behind-a-reverse-proxy)\n\n\nWindmill resolves each request's real client IP behind reverse proxies, configurable from the Client IP instance settings page. On Enterprise Edition, audit entries record it with the user agent, API tokens can be restricted to allowed IPs, and an instance-wide IP allowlist refuses API requests from unlisted addresses before authentication.\n\n\n#### New features\n\n\n- Client IP resolved from trusted proxies only: the provided Docker compose setup and Helm chart need no configuration, and trusted proxies, Trust Cloudflare and a client IP header can be set on the Client IP instance settings page or by environment variable.\n- Audit entries record the client IP and user agent of the request, plus the forwarding proxy and header when there is one (Enterprise).\n- API tokens can be restricted to allowed IPs or CIDRs, at creation or later, and GET /api/client_ip returns the address to allow (Enterprise).\n- An instance IP allowlist refuses every API request from an unlisted address before authentication, with exemptions for webhooks, HTTP routes and other public paths, and a save that would lock you out is refused (Enterprise).",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "first_seen_at": "2026-11-30T12:15:39.032207+00:00",
+  "content_hash": "sha256:d87621c7e1430d788f01d349c9b387b21978d61ea46defaeadfac92109810e8e"
+}

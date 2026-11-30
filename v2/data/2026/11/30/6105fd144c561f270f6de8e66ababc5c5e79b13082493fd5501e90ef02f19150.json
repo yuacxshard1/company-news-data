@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "6105fd144c561f270f6de8e66ababc5c5e79b13082493fd5501e90ef02f19150",
+  "company_key": "unity-software-inc-common-stock",
+  "company_name": "Unity Software Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "rss",
+  "url": "https://unity.com/blog/outsight-unity-lidar-simulation",
+  "canonical_url": "https://unity.com/blog/outsight-unity-lidar-simulation",
+  "title": "Simulating the invisible: How Outsight uses Unity to prove LiDAR sensor placement before installation",
+  "summary": "See how Outsight uses Unity to test LiDAR sensor placement in virtual airports before installation, and how SHIFT Simulator works.",
+  "body_markdown": "## **The problem: proving coverage before installation**\n\n\nLiDAR sensors are precise instruments, and where you place them determines what you see. Our Spatial Intelligence platform is compatible with over 200 LiDAR models from dozens of manufacturers. That breadth is a strength, and it also makes sensor selection a critical engineering decision.\n\n\nEach model makes its own trade-offs between field of view, range, resolution, and price, with costs ranging from a few hundred dollars to over $20,000 per unit. Our customers are large infrastructure operators, and their sites combine low-ceiling corridors, high-ceiling halls, and outdoor areas. They typically deploy sensors from three different manufacturers on the same premises, choosing each one where its strengths count most. Finding the right combination of sensors is what lets us propose the most cost-efficient solution that delivers the expected performance. We asked customers to trust two decisions, sensor selection and placement, that they could only validate after installation.\n\n\nWe needed a way to model deployments before any hardware shipped: to place virtual LiDAR sensors from any manufacturer in a virtual terminal, populate the space, and see exactly what our software would see once the real sensors were in place. We wanted to compare sensor mixes, iterate on positions, mounting heights and coverage angles, and weigh performance against cost without touching the site. That became the[SHIFT Simulator](https://www.outsight.ai/insights/introducing-simulator/) .",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "first_seen_at": "2026-11-30T08:43:05.075969+00:00",
+  "content_hash": "sha256:4c14ffffcbb5bff57f12b16c50108f3691b0427468158e81eb6fff535acdc2ef"
+}
