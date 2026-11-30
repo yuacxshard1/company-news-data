@@ -27,7 +27,7 @@
       "first_seen_at": "2026-10-30T20:39:06.408659+00:00",
       "published_at": "2026-10-21T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Electron differential updates sent 617 sequential Range requests for one update. Coalescing, splitting and eight parallel requests took it from 286 s to 12 s, plus resumable downloads.",
+      "summary": "Electron differential updates sent 617 sequential Range requests for one update. Coalescing, splitting and eight parallel requests took it from 286 s to 12 s. Interrupted downloads now resume.",
       "title": "Our updates were slow because we asked 617 times"
     },
     {
@@ -57,7 +57,7 @@
       "first_seen_at": "2026-10-30T20:39:06.408659+00:00",
       "published_at": "2026-10-22T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "What worked in Char's CI, why we reverted extra workers, and the cost of getting feedback sooner.",
+      "summary": "Shorter CI waits cost more runner time, and extra workers cost us timeouts. The savings that lasted came from setup our tests kept repeating.",
       "title": "What we tried to make CI faster"
     }
   ],

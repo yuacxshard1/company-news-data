@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "edcf27c02ff4082e1f1c6ddee0766acb3a69dc48d650169c0bf6649edd5c216e",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+  "title": "AWS announces the public preview of AWS IAM Credential Broker",
+  "summary": "Discover more about what's new at AWS with AWS announces the public preview of AWS IAM Credential Broker",
+  "body_markdown": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in every app. Credential Broker gets credentials through the identity provider you already use, such as Okta, Microsoft Entra ID, or Auth0. It works alongside IAM, so your workloads use one identity to access resources both in AWS and in external systems.\n\n\nCredential Broker provides OAuth access tokens and API keys through one set of APIs and supports three OAuth flows: machine-to-machine access (client credentials), user-delegated access (authorization code), and on-behalf-of access (token exchange). You can start from provider templates that account for each vendor's OAuth requirements, or add any OAuth provider with a custom configuration. Credentials are securely stored in Credential Broker, and for OAuth your code receives only short-lived access tokens, so long-lived secrets stay out of code, configuration, and environment variables.\n\n\nAccess follows the policies you already set at your identity provider, with no extra trust setup in each external system. Users approve access once, and Credential Broker refreshes tokens in the background so agents can complete tasks without asking again. When an agent acts for a user, it uses only that user's access. External systems can then enforce and audit that user's permissions, just as IAM does for the same user's access to AWS resources.\n\n\nAWS IAM Credential Broker is available in public preview in all commercial AWS Regions at no additional cost during the preview. To learn more, visit the[AWS IAM Credential Broker documentation](https://docs.aws.amazon.com/IAM/latest/UserGuide/credential-broker.html) or get started in the[IAM console](https://us-east-1.console.aws.amazon.com/credentialbroker/home?region=us-east-1) .",
+  "published_at": "2026-11-29T08:00:00+00:00",
+  "first_seen_at": "2026-11-30T00:07:25.656404+00:00",
+  "content_hash": "sha256:3be6bb69a607d68e06376eab5c7b664b900f037526edc1b1ce24060acb76165b"
+}

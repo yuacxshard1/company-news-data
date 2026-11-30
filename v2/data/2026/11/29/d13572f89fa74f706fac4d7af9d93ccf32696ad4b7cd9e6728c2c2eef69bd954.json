@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d13572f89fa74f706fac4d7af9d93ccf32696ad4b7cd9e6728c2c2eef69bd954",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+  "title": "Amazon CloudWatch now supports profiles (preview)",
+  "summary": "Discover more about what's new at AWS with Amazon CloudWatch now supports profiles (preview)",
+  "body_markdown": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance bottlenecks and troubleshooting slowdowns in a running application is challenging. Developers and AI agents can now use CloudWatch profiles to find the root cause of an issue down to a specific function and to proactively optimize code before it ships.\n\n\nWith CloudWatch profiles, you can quickly detect your most expensive functions, visualize them in a flame graph, filter by OpenTelemetry attributes, and compare two time ranges to see if any code changes in a deployment caused a regression. In Amazon CloudWatch Omni, you don't need to read a flame graph: ask a question in natural language and the agent interprets the profile and answers. Point a coding agent at your profiles and performance engineering becomes part of writing code: the agent sees which functions consume the most CPU and memory in production and optimizes against measurement rather than static analysis.\n\n\nThere is no additional charge for Amazon CloudWatch profiles during the preview period.\n\n\nAmazon CloudWatch profiles is available in all AWS commercial regions except Israel (Tel Aviv), Middle East (Bahrain) and Middle East (UAE). To get started, instrument your application with any OpenTelemetry-compatible profiler. To learn more, see the[CloudWatch profiles documentation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Profiles.html) .",
+  "published_at": "2026-11-29T08:00:00+00:00",
+  "first_seen_at": "2026-11-30T00:07:25.656404+00:00",
+  "content_hash": "sha256:82ee9fa8d78454e986bdc810fe02603bf62f31301d1269de033f5d374adb67e3"
+}

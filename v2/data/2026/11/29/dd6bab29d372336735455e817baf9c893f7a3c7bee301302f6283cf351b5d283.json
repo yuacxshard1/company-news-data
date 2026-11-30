@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "dd6bab29d372336735455e817baf9c893f7a3c7bee301302f6283cf351b5d283",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+  "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+  "summary": "Discover more about what's new at AWS with Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+  "body_markdown": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering storage cost savings with no retrieval fees and no operational overhead. To date, AWS customers have saved more than $10 billion in storage costs by using S3 Intelligent-Tiering as compared to S3 Standard.\n\n\nYou can set or update the default storage class for any bucket using the S3 console, AWS CLI, or AWS SDKs. Any PUT request without a storage class header stores the object in S3 Intelligent-Tiering, while requests that explicitly set a storage class continue to work as before. This gives you centralized control over how data lands in your buckets without requiring changes to upload code, client applications, or third-party integrations.\n\n\nThis feature is available in all AWS Regions at no additional charge beyond standard S3 Intelligent-Tiering pricing. To learn more, visit the[Amazon S3 Intelligent-Tiering overview page](https://aws.amazon.com/s3/storage-classes/intelligent-tiering/) and[documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/intelligent-tiering.html) .",
+  "published_at": "2026-11-29T17:00:00+00:00",
+  "first_seen_at": "2026-11-30T00:07:25.656404+00:00",
+  "content_hash": "sha256:4af05c3280bcc3d6044f0b0d9fdda981763ac2cfb5d81021b8699d8670692db7"
+}

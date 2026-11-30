@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "5c0d6bdb323743cf89053e4ea286bf6ada906ea3c55df4b093927eb0e009291e",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
+  "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+  "summary": "Discover more about what's new at AWS with Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+  "body_markdown": "Amazon S3 Tables now support direct streaming ingestion, so you can write rows directly to Apache Iceberg tables with a single API call. With the new PutRows API, your applications, devices, and services can stream rows directly into Iceberg tables without running ingestion infrastructure. For workloads that require near real-time data freshness, PutRows can lower costs by up to 80% compared to building and managing your own streaming ingestion. Previously, streaming data into Iceberg required provisioning streaming compute for micro-batching, running compaction systems to rewrite small files, and building format conversion logic. Now, S3 Tables handle this for you. Rows become queryable in about a minute after PutRows accepts them, so you can analyze clickstream data, application logs, IoT events, and more in near real time.\n\n\nUsing the PutRows API, you can send rows in JSON or Avro OCF format directly from your producers, and any number of producers can call PutRows on the same table at once. S3 Tables combine their rows and add them to your table, so producers don't need to coordinate with each other. S3 Tables validate every row against your table schema, write your rows into Parquet format, and compact files automatically. Data is queryable by any Iceberg-compatible engine, including Amazon Athena, Amazon Redshift, Apache Spark, and DuckDB.\n\n\nTo see where PutRows is available, visit the S3 Tables PutRows[documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-putrows-setting-up.html#s3-tables-putrows-considerations) . You can get started using the AWS CLI, AWS SDKs, or the S3 Tables API. For pricing details, visit the[Amazon S3 pricing page](https://aws.amazon.com/s3/pricing/) . To learn more, visit the[Amazon S3 Tables overview page](https://aws.amazon.com/s3/features/tables/) and[documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-putrows.html) .",
+  "published_at": "2026-11-29T17:00:00+00:00",
+  "first_seen_at": "2026-11-30T00:07:25.656404+00:00",
+  "content_hash": "sha256:d927b6723bbf2a9fcbcbeb93e399b23931eda377942269c21d75bc5d5165b02e"
+}

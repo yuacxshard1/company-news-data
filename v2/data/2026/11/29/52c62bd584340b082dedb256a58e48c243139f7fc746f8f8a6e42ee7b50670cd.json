@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "52c62bd584340b082dedb256a58e48c243139f7fc746f8f8a6e42ee7b50670cd",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
+  "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+  "summary": "Discover more about what's new at AWS with Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+  "body_markdown": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glue Data Catalog. SageMaker AI automatically catalogs AI assets with lineage from source data through model training and deployment, so you and your AI agents can trace any model to its source data in minutes. You have full visibility into how every model is built, accelerating model customization and deployment workloads for machine learning (ML) and generative AI tasks.\n\n\nAdministrators turn on cataloging once in the AWS Glue console, and SageMaker AI automatically registers existing and new models, feature groups, evaluators, and datasets with their metadata. AWS Glue Data Catalog builds end-to-end lineage by combining OpenLineage events from SageMaker AI training, fine-tuning, and model deployment with lineage from AWS Glue and Amazon EMR down to the column level. The catalog experience is available directly in Amazon SageMaker AI Studio, where data stewards annotate assets with shared business context, such as glossary terms and custom metadata forms. AI developers search the catalog for AI and data assets across teams by name or metadata, review lineage to see how each asset was built, and customize models with cataloged datasets and evaluators. AI developers and ML engineers can register customized models as new versions that other teams can discover and reuse. Platform and audit teams query assets and lineage in S3 tables with SQL, using Amazon Athena or any Apache Iceberg-compatible engine, to build audit reports.\n\n\nThis capability is available in all[AWS Regions](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) where Amazon SageMaker AI Studio is available, excluding the China and AWS GovCloud (US) Regions.\n\n\nTo get started, visit AWS Glue Data Catalog[documentation](https://docs.aws.amazon.com/glue/latest/dg/catalog-auto-discovery.html) and Amazon SageMaker AI[documentation](https://docs.aws.amazon.com/sagemaker/latest/dg/catalog-assets.html) .",
+  "published_at": "2026-11-29T08:00:00+00:00",
+  "first_seen_at": "2026-11-30T00:07:25.656404+00:00",
+  "content_hash": "sha256:536073b59d10bb0c78b4254da34146eda1642d5fff3dc5918524c37ba7a74af0"
+}
