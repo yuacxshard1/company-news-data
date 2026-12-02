@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "0696156eaa188f495fb83d9febd0a9a7b4cce5bb629de5f09f3ad218665ac562",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+  "title": "Amazon EKS announces support for agent and workload identity (Preview)",
+  "summary": "Discover more about what's new at AWS with Amazon EKS announces support for agent and workload identity (Preview)",
+  "body_markdown": "Today,[Amazon Elastic Kubernetes Service (Amazon EKS)](https://aws.amazon.com/eks/) announces support for agent and workload identity from[AWS Identity and Access Management (IAM)](https://aws.amazon.com/iam/) , in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload its own verifiable identity. That identity stays with the workload regardless of which role it uses. So you can grant access to a specific workload and audit its activity against a single identity, both inside and outside AWS.\n\n\nWith agent and workload identity, you define identities in the context of your own business, using names you choose. Identities are compliant with the Secure Production Identity Framework for Everyone (SPIFFE) standard. AWS issues each identity only after Amazon EKS verifies the pod that requests it. Workloads receive short-lived credentials, including JSON Web Tokens (JWTs) and X.509 certificates, that renew automatically. Workloads use them for identity-based access control in AWS, mutual authentication with other workloads, and authentication to your APIs and third-party services without stored secrets.\n\n\nTo get started, set up agent and workload identity in IAM, then enable it in Amazon EKS Pod Identity through the Amazon EKS console, AWS CLI, Amazon EKS API, or AWS CloudFormation.\n\n\nAgent and workload identity on Amazon EKS is available at no additional charge in all commercial AWS Regions except Middle East (Bahrain) and Middle East (UAE). To learn more, see the[Amazon EKS User Guide](https://docs.aws.amazon.com/eks/latest/userguide/pod-identity-workload-identity.html) and the[IAM for agents](https://docs.aws.amazon.com/IAM/latest/UserGuide/iam-for-agents.html) documentation.",
+  "published_at": "2026-12-01T08:00:00+00:00",
+  "first_seen_at": "2026-12-02T11:50:38.898926+00:00",
+  "content_hash": "sha256:dfbf51cc6f0e279ffa27d3fbaa65eaded58b2da22f66b5236e866adabcbdaf86"
+}

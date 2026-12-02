@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "0e894939cd9eede757c9f5dc4c3bcf24d8e76f27cd29e7d8fc6ac427a4a64d16",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+  "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+  "summary": "Discover more about what's new at AWS with Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+  "body_markdown": "Amazon CloudWatch Omni now includes agent experiments, agent cost visibility (in preview), Service Level Objectives (SLOs). With these features, teams can catch agent quality regressions before release, understand agent costs, measure their applications' reliability goals over time, and auto-trigger investigations.\n\n\nWith agent experiments, you test a new agent version against your datasets, score each test case with your evaluators, and get a pass or fail verdict before release. A rule can also fail the run when a case that passed on the last passing run now fails. Add one command to your CI pipeline to gate agents on Amazon Bedrock AgentCore Runtime or any HTTPS endpoint. Agent cost (in preview) estimates what your agents' model calls and evaluations by agent, model, session, or an attribute you record on each model call, such as a release version. It covers Amazon Bedrock models wherever your agent runs, and can alert you when an agent's estimated cost reaches a threshold.\n\n\nService Level Objectives (SLOs) let you define availability and latency goals for your services and operations, and track attainment, error budgets, and burn rates to understand how consistently your applications meet customer experience expectations. You can also configure CloudWatch Omni alerts, including SLO burn-rate and error-budget alerts, to trigger investigations with AWS DevOps Agent or AWS Partner agents such as ResolveAI.\n\n\nThese features are available in all[AWS Regions where CloudWatch Omni is available](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-supported-regions.html) . To learn more, visit[CloudWatch Omni](https://aws.amazon.com/cloudwatch/omni/) and see[Experiments](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-agents-experiments.html) ,[Agent cost](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-agent-cost.html) , and[SLOs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-monitor-service-reliability-with-slos.html) in the Amazon CloudWatch User Guide.",
+  "published_at": "2026-12-01T08:00:00+00:00",
+  "first_seen_at": "2026-12-02T11:50:38.898926+00:00",
+  "content_hash": "sha256:e60af9864b98029fb78fd1abdefea1133e91e8fc1a0872c9498fed5508dd00e8"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "94ecc80f807ea83c3862405fed28f5f81c10af4325c542ed7ef506184607463e",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+  "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+  "summary": "Discover more about what's new at AWS with AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+  "body_markdown": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and audit it in AWS CloudTrail.\n\n\nWith this, you can define identities in the context of your own business, using names you choose. Identities are[Secure Production Identity Framework for Everyone (SPIFFE)](https://spiffe.io/docs/latest/spiffe-about/overview/) compliant. AWS issues each identity only after the service running the workload proves what it is. Short-lived credentials, including JSON Web Tokens and X.509 certificates, renew automatically and work with AWS, your APIs, and third-party services. Set up once per account or organization and scale to millions of agents and workloads.\n\n\nIAM for agents is a set of capabilities that help you identify, authenticate, and authorize AI agents. Alongside agent and workload identity, it includes[AWS IAM Credential Broker (preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/) , which gets agents credentials for external services, and[Enterprise-Managed Authorization for AWS Sign-In](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-sign-in-ema-idjag/) , which simplifies agent access to the AWS MCP Server.\n\n\nAgent and workload identities work with Amazon Elastic Kubernetes Service (Amazon EKS), Amazon Bedrock AgentCore Runtime, and Amazon Bedrock AgentCore Gateway in all commercial AWS Regions.\n\n\nVisit the[IAM for agents](https://aws.amazon.com/iam/agents/) page and the[IAM User Guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/iam-for-agents.html) to learn more.",
+  "published_at": "2026-12-01T08:00:00+00:00",
+  "first_seen_at": "2026-12-02T11:50:38.898926+00:00",
+  "content_hash": "sha256:f39feaf8f89f5d74c210f2ce7cf379e87418708d7e79077449d0bc592550ef06"
+}

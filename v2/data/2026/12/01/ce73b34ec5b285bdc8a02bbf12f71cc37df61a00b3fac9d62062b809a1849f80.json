@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ce73b34ec5b285bdc8a02bbf12f71cc37df61a00b3fac9d62062b809a1849f80",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://www.aboutamazon.com/amazon-ergo?utm_source=rss",
+  "canonical_url": "https://www.aboutamazon.com/amazon-ergo",
+  "title": "Introducing Amazon Ergo",
+  "summary": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+  "body_markdown": "Two charts side by side, one for held-out code and one for held-out documents. Each plots loss on unseen text (nats per byte, lower is better) against training compute on a log scale, with more compute to the right. Five smaller models are grey dots at the end of training, with faint lines tracing each one during training. A solid line is the scaling law fitted over them and a dashed line is its prediction beyond them, out to Ergo 55B, which was held out of the fit. On code, the law predicted a loss of 0.1562 and Ergo scored 0.1559. On documents, the law predicted 0.4311 and Ergo scored 0.4301. Both results are labelled on track. A table of every plotted model follows.\n\n\nLoss on unseen text, in nats per byte (lower is better), for each model plotted in the chart. Values for the smaller models are read from the chart geometry and are accurate to about 0.001; the Ergo values are exact. The chart gives no numeric training compute, so the second column gives each model's order along the compute axis. Model Position on training-compute axis Loss\n\n\nHeld-out code\n\n\nSmaller model 1 lowest of the five about 0.197\n\n\nSmaller model 2 second lowest about 0.186\n\n\nSmaller model 3 middle about 0.178\n\n\nSmaller model 4 second highest about 0.173\n\n\nSmaller model 5 highest of the five about 0.163\n\n\nErgo 55B (held out), predicted by the scaling law beyond the smaller models 0.1562\n\n\nErgo 55B (held out), actual beyond the smaller models 0.1559\n\n\nHeld-out documents\n\n\nSmaller model 1 lowest of the five about 0.534\n\n\nSmaller model 2 second lowest about 0.509\n\n\nSmaller model 3 middle about 0.491\n\n\nSmaller model 4 second highest about 0.477\n\n\nSmaller model 5 highest of the five about 0.453\n\n\nErgo 55B (held out), predicted by the scaling law beyond the smaller models 0.4311\n\n\nErgo 55B (held out), actual beyond the smaller models 0.4301\n\n\n**Lower is better.** Gray dots are our smaller models at the end of training, and the faint lines show each model’s loss during training. The solid line is the scaling law over the models it was fitted on, and the dashed line is its prediction beyond them. The ring is where the law said Ergo would land, and the blue dot is where it did.",
+  "published_at": "2026-12-01T17:45:05+00:00",
+  "first_seen_at": "2026-12-02T07:37:00.227952+00:00",
+  "content_hash": "sha256:e23ae45990c71013bd2b06512c7bf3d0fb0d07798b2052da45185d61a51e8410"
+}

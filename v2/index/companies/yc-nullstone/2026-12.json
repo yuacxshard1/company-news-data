@@ -1,0 +1,16 @@
+{
+  "articles": [
+    {
+      "company_key": "yc-nullstone",
+      "company_name": "Nullstone",
+      "doc_id": "a68775db5d7003908e58dd304bc2311df35f18461680b34880d161feb868d6cf",
+      "first_seen_at": "2026-12-02T03:48:32.664637+00:00",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "This month, we made automation settings and build configuration per environment, so a preview environment can build and deploy differently from production, with defaults you set once per block. Build configuration can now live in your IaC files with per-environment overrides, so a change to how an application is built ships in the same pull request as the code and the infrastructure it needs, and the preview environment for that pull request proves it before merge. Every environment gained an Automation tab that shows every block's Enabled, Auto-deploy, and Trigger settings in one table, and the Dockerfile path is now relative to the Docker context, as it is in Docker Compose. In the catalog, aws-eks-standard can lock the EKS control plane down to the Nullstone agent and your VPC, and aws-efs gained automatic backups and TLS enforcement. Read on for details.",
+      "title": "Changelog: December 2026"
+    }
+  ],
+  "company_key": "yc-nullstone",
+  "month": "2026-12"
+}

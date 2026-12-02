@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "08eff0290116fe561d79a649cb425e43b8487af1ac8dd4c87554bfaefe5204a1",
+  "company_key": "yc-newsblur",
+  "company_name": "NewsBlur",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://forum.newsblur.com/t/text-is-invisible-in-cutom-css-and-javascript-fields/13995#post_1",
+  "canonical_url": "https://forum.newsblur.com/t/text-is-invisible-in-cutom-css-and-javascript-fields/13995",
+  "title": "Text is invisible in cutom css and javascript fields",
+  "summary": "As you can see by my selection I have some custom css, but it’s invisible.",
+  "body_markdown": "[leonick](https://forum.newsblur.com/u/leonick)\n\n\nDecember 1, 2026, 6:09pm 1\n\n\n[image 1118×431 12.7 KB](https://forum.newsblur.com/uploads/default/original/2X/f/f7bbd44847aa9f2f85bce37bbd00bea0b44e8445.png)\n\n\nAs you can see by my selection I have some custom css, but it’s invisible.\n\n\n[samuelclay](https://forum.newsblur.com/u/samuelclay)\n\n\nDecember 1, 2026, 6:37pm 2\n\n\nI can’t reproduce this one. I loaded your exact custom CSS into the Gray theme in both Chrome and Firefox and the text in those two fields shows up light gray on dark, and nothing in your stylesheet touches them. Your screenshot is also missing the Credits tab that sits between Payments and Emails now, so that page was running an older copy of the site. Can you do a hard refresh (Ctrl+Shift+R) and look again? If the text is still invisible, try a private window with extensions off, since the colors in your screenshot don’t match the Gray theme and something like Dark Reader or a userstyle would explain that. If it still happens there, let me know which browser and OS you’re on.\n\n\n[leonick](https://forum.newsblur.com/u/leonick)\n\n\nDecember 1, 2026, 9:24pm 3\n\n\nI did a hard refresh and disabled every extension to no effect, no difference in private mode either… However in a clean browser profile the issue isn’t present.\n\n\nHow weird. According to developer tools the text should be a light grey as well. Oh well, I can just copy the text out for edit.",
+  "published_at": "2026-12-01T18:09:31+00:00",
+  "first_seen_at": "2026-12-02T09:35:15.519596+00:00",
+  "content_hash": "sha256:2bd26105842fac76cdf1aa8486106b1aea29070f3ca1ebb4ad38e2d1abbe4c53"
+}

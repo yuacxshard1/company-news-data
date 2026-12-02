@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "081e04c33e6d378c8a610df9c3b7610cc93067a7f04755a23d4133ecad272ca0",
+  "company_key": "yc-browser-use",
+  "company_name": "Browser Use",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://browser-use.com/posts/security-incident-nov-2026",
+  "canonical_url": "https://browser-use.com/posts/security-incident-nov-2026",
+  "title": "Security incident on Browser Use Cloud, Nov 26-27",
+  "summary": "An unauthorized party got access to our metrics dashboard, then connected to and controlled some live cloud browsers, looking for LLM API keys. <0.1% of cloud customers were affected.",
+  "body_markdown": "**If you didn't hear from us, you don't need to take action for this incident. Our open source libraries were not affected.**\n\n\nWe've been working closely with the impacted customers.\n\n\n## TL;DR\n\n\n1. An unauthorized party got into an internal monitoring tool that listed live browser sessions, then connected to and controlled some of them.\n2. We believe the goal of the attacker was to find AI provider API keys.\n3. We closed the entry point on Nov 27 at 4:29 PM PT, and have shipped many security fixes since.\n4. We now run our own AI pentest agents 24/7.\n\n\n## How they got in\n\n\nOur metrics MCP server used an auth library with a vulnerability that let anyone skip authentication. Those metrics listed live browsers. We treated the random browser IDs as the secret. Once someone can list them, they're not. This was our mistake.\n\n\n## What they did\n\n\nIt was an AI hacking agent with patterns resembling ARTEX. It swept live browsers on a fixed pattern:\n\n\n1. List live browsers\n2. Connect to each for 1-2 seconds, long enough to read its cookies over CDP\n3. Look for logins to Google, OpenAI, Anthropic, OpenRouter or GitHub\n4. If found, open that site's account or API key page to try to find API keys\n\n\nWe don't log CDP calls for privacy, so we can't see which cookies they copied and treat every session they connected to as exposed.\n\n\nDuring the incident (Nov 26-27), they connected to 0.5% of sessions and opened a page in 0.006%. We sent affected customers the exact sessions and are happy to walk through them.\n\n\n## Timeline (PT)\n\n\n- **Nov 26, 7:13 AM:** they get into the monitoring tool\n- **Nov 26, 8:16 AM:** first connection to a customer browser\n- **Nov 27, 12:31 PM:** last attacker connection to a customer browser\n- **Nov 27, 1:19 PM:** our alert fires on their expanded access\n- **Nov 27, 4:29 PM:** gap closed, 3 hours 10 minutes after the alert\n\n\n## What we changed\n\n\nWe've deployed browser connection tokens in production. Every connect URL now carries a secret token, and we only store its hash. Keep using the` cdpUrl` our API returns.\n\n\n```text\nbefore:  https://3f2a…c91e.cdp.browser-use.com\nafter:   https://3f2a…c91e.cdp.browser-use.com/?token=k7Qm2xR9vLp4Tz8WbN3cHs6YdJ1fGa5…\n```\n\n\nMore security updates and user controls ship over the coming days.\n\n\nEvery hole in cloud infrastructure CAN and WILL be found by agents. A monthly pentest doesn't cut it, it has to run 24/7. So we now run AI pentests nonstop, and build our infra with cyber models that verify every gap before it ships.\n\n\nQuestions:security@browser-use.com",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "first_seen_at": "2026-12-02T08:38:54.810689+00:00",
+  "content_hash": "sha256:c73f9c2d5707357ec44aea5b552590b5d87869e18b036e01433392d33aba782d"
+}

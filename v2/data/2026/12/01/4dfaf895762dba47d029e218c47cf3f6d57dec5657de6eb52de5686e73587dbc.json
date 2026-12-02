@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4dfaf895762dba47d029e218c47cf3f6d57dec5657de6eb52de5686e73587dbc",
+  "company_key": "commvault-systems-inc-common-stock",
+  "company_name": "Commvault Systems Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://www.commvault.com/blogs/what-is-cloud-data-protection",
+  "canonical_url": "https://www.commvault.com/blogs/what-is-cloud-data-protection",
+  "title": "Cloud Data Protection Best Practices for Enterprise Data Security | Blog | Commvault",
+  "summary": "Learn cloud data protection strategies to help protect enterprise data with backup, immutable recovery, and cyber resilience across hybrid and multi-cloud.",
+  "body_markdown": "## What Are the Most Important Cloud Data Protection Best Practices?\n\n\nTo drive effective cloud data protection, organizations should build layered defenses that help reduce cyber risk while striving to protect data recoverability under any circumstance.\n\n\nStart by identifying and classifying critical workloads. Not all data has the same business value, so recovery objectives should align with operational priorities. Defining[RTOs and RPOs](https://www.commvault.com/explore/rto-rpo) helps determine appropriate backup frequency, retention policies, and recovery strategies.\n\n\nNext, protect data throughout its lifecycle. Encrypt sensitive information both at rest and in transit, enforce least-privilege access using strong identity controls, and consistently monitor environments for unusual activity. Automated policy enforcement helps maintain consistency as cloud environments expand.\n\n\nBackup architecture also matters. Enterprises should maintain multiple recovery copies using the[3-2-1 principle](https://www.commvault.com/explore/3-2-1-backup-rule) while incorporating immutable storage that helps prevent backups from being modified or encrypted by ransomware.\n\n\nEven stronger protection comes from indelible backup capabilities, which help protect retention policies themselves. Unlike some immutable implementations that can still be vulnerable if privileged credentials are compromised, indelible protection helps prevent malicious or accidental deletion of backups by helping protect retention policies against unauthorized changes.\n\n\nFinally, organizations should regularly validate recovery processes. Testing backup integrity, recovery workflows, and disaster recovery plans helps verify that recovery points remain usable before an incident occurs. Consistent validation helps transform backups from a compliance exercise into an operational capability.\n\n\nThese best practices can work together to help organizations gain confidence that their cloud data is not only better protected from loss, but also can be restored quickly, cleanly, and at scale.",
+  "published_at": "2026-12-01T16:29:00+00:00",
+  "first_seen_at": "2026-12-02T19:58:31.984242+00:00",
+  "content_hash": "sha256:558ca5ee1dc1997b742655e8db763f5d29ce69c2230342fe9874fec0b5b3a258"
+}

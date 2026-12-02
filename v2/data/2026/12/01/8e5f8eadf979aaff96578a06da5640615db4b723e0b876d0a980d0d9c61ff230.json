@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8e5f8eadf979aaff96578a06da5640615db4b723e0b876d0a980d0d9c61ff230",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
+  "title": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
+  "summary": "Discover more about what's new at AWS with AWS announces preview of AWS Credential Daemon for on-host credentials management",
+  "body_markdown": "AWS announces the preview of **AWS Credential Daemon (credsd)** , a new open-source local credential manager that securely seals AWS credentials and third-party secrets under a hardware-backed key in your machine's keystore instead of writing them to plaintext files on disk. With this release, the AWS CLI (in preview) can now securely store your credentials in the daemon, refreshing sessions in the background and vending temporary security credentials on demand without requiring application code changes. You can also integrate AWS Credential Daemon directly with your own local tools and AI agents, or pair it with[Strands Box](https://strandsagents.com/box/) to retrieve credentials by name, including third-party secrets, so they are never placed in a sandboxed agent's environment.\n\n\nAWS Credential Daemon helps improve security posture and operational efficiency by centralizing credential retrieval logic and reducing the risk of credential exposure. The tool removes plaintext credentials from disk, isolating credential access at the caller level, applying inline scope-down policies so agents and tools receive only short-lived, least-privilege credentials, and providing a local audit log of every credential issuance. The tool also eliminates the need for manual credential rotation processes, reducing operational complexity for customers running hybrid and multi-cloud environments.\n\n\nAWS Credential Daemon is available in preview on macOS and Linux as signed release packages (installed directly through the AWS CLI or standalone) and as open-source code under the Apache 2.0 license. To learn more about AWS Credential Daemon and get started, visit the[project repository on GitHub](https://github.com/aws/credential-daemon) . For more information about AWS security best practices, see the[AWS CLI documentation](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-credsd-install.html) .",
+  "published_at": "2026-12-01T08:00:00+00:00",
+  "first_seen_at": "2026-12-02T11:50:38.898926+00:00",
+  "content_hash": "sha256:03893f80c62ed45aac68cfaaa82cb63a89b259f00f43047c361f6c7ae255b5e5"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "25444bd1fedaab5c411febc5e4f353755e2f3ece16762501a00925d2df77e5a0",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+  "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+  "summary": "Discover more about what's new at AWS with Amazon Bedrock AgentCore runtime now supports Strands Box",
+  "body_markdown": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant packaging it yourself and setting up the AWS resources by hand. With the AgentCore CLI, you can create an agent project that runs in a Box from the start, test it locally under the same policy it will use in production, and deploy it to AgentCore runtime in a few commands.\n\n\nAgents get layered isolation. Each session runs in its own microVM, and inside it Strands Box checks every file path, command, HTTP request and MCP tool call against your policy, taking into account what the agent has already done. Allowed requests leave through AgentCore gateway, which adds tool credentials from AgentCore identity, so the agent never holds them. For production agents, you can also place the runtime in a VPC with no internet route. Box records every allow and deny decision in Amazon CloudWatch Logs.\n\n\nStrands Box on AgentCore runtime is available in the AWS Regions listed in[Supported AWS Regions](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html) . To learn more, see the[AgentCore Runtime documentation](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html) and the Strands Box quickstart. For pricing, visit[AgentCore pricing.](https://aws.amazon.com/bedrock/agentcore/pricing/)",
+  "published_at": "2026-12-01T16:00:00+00:00",
+  "first_seen_at": "2026-12-02T11:50:38.898926+00:00",
+  "content_hash": "sha256:31c9fd98829a87c13cac6fadd7eba6c62505c0e124bcd6fc254ee2d5e2e38671"
+}

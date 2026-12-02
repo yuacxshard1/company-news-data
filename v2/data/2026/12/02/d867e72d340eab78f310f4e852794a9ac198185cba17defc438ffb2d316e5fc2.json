@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d867e72d340eab78f310f4e852794a9ac198185cba17defc438ffb2d316e5fc2",
+  "company_key": "yc-resend",
+  "company_name": "Resend",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://resend.com/changelog/team-mfa-enforcement",
+  "canonical_url": "https://resend.com/changelog/team-mfa-enforcement",
+  "title": "Team MFA Enforcement",
+  "summary": "Admins can now require every member of their team to use multi-factor authentication.",
+  "body_markdown": "Every member of your team has access to your domains, API keys, and sending reputation, and each member is an abuse surface for attackers.\n\n\nToday, we're introducing **team MFA enforcement** . Admins can now require every member of the team to use multi-factor authentication.\n\n\n## Enforce MFA for your team\n\n\nYou can enforce MFA from your[Team Settings](https://resend.com/settings/team) .\n\n\n1. Enable MFA for your own admin account (required).\n2. Click **Enforce MFA** and confirm.\n\n\nOnce it's activated, MFA shows as **Enforced** and Resend tracks how many members still need to enable MFA.\n\n\nEnforcement applies to dashboard access. Your API keys and existing OAuth grants keep working, so your email is never interrupted.\n\n\n## 7-day grace period\n\n\nEvery member without MFA has[7 days to enable it](https://resend.com/docs/knowledge-base/how-can-i-add-mfa) .\n\n\nWe notify all your team members of the deadline:\n\n\n- **Email:** We email each member without MFA with a link to set it up.\n- **Dashboard:** During the 7 days, members without MFA see a Dashboard reminder.\n- **Enforcement** : After 7 days, members can't access the team until they enable MFA.\n\n\nNew members who join after the deadline need MFA upon joining.\n\n\n## Turn off enforcement\n\n\nAny admin on your account can disable team-enforced MFA from your[Team Settings](https://resend.com/settings/team) .\n\n\nWhen MFA is unenforced, team members will no longer be required to enable MFA on their Resend account.\n\n\n## Conclusion\n\n\nEnforcing MFA for your team is one more step to helping you protect your email reputation. And it's part of several broader security measures we're taking to help keep you secure.\n\n\nIf you have any questions or additional needs, please[reach out](https://resend.com/help) .",
+  "published_at": "2026-12-02T00:00:00+00:00",
+  "first_seen_at": "2026-12-02T19:38:42.569119+00:00",
+  "content_hash": "sha256:0cc5883ff6a1106a6c3d5abd3c0dec4e7e5761fbcf2e8fd1965fbcae9b73c9e9"
+}

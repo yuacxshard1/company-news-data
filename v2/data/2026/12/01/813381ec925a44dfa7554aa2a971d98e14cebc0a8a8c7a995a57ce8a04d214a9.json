@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "813381ec925a44dfa7554aa2a971d98e14cebc0a8a8c7a995a57ce8a04d214a9",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+  "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+  "summary": "Discover more about what's new at AWS with Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+  "body_markdown": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch to it for a single invocation, even mid-session, and the conversation keeps its context with no change to agent logic.\n\n\nThe harness calls Ergo through the Amazon Bedrock Converse API, using a cross-Region inference profile. Set the model ID to the profile ID, us.amazon.ergo-1.0 for US Geo or global.amazon.ergo-1.0 for Global, in the Bedrock model configuration with the CreateHarness or InvokeHarness APIs, or with the AgentCore CLI or Console.\n\n\nWith US Geo, run your harness in US East (N. Virginia) (us-east-1), US East (Ohio) (us-east-2) or US West (Oregon) (us-west-2). With Global, run your harness in any AWS Region that supports the global profile. To learn more, see[Models and instructions](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/harness-models.html) and[Supported AWS Regions](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html) in the Amazon Bedrock AgentCore Developer Guide",
+  "published_at": "2026-12-01T17:00:00+00:00",
+  "first_seen_at": "2026-12-02T11:50:38.898926+00:00",
+  "content_hash": "sha256:a885e7d712856c46b714b9e36927d1976cb3672a037794db0b6ddd9b01d8cef0"
+}

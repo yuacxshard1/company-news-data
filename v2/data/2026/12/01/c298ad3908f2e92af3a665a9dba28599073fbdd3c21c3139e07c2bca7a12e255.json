@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c298ad3908f2e92af3a665a9dba28599073fbdd3c21c3139e07c2bca7a12e255",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+  "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+  "summary": "Discover more about what's new at AWS with Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+  "body_markdown": "[Amazon Redshift](https://aws.amazon.com/redshift/) now offers the Redshift extension for[DuckDB](https://duckdb.org/) , an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, so you can join them with local Parquet and CSV files in the same statement. The extension works with Amazon Redshift provisioned clusters and Amazon Redshift Serverless.\n\n\nAI agents, applications, and analysts that use DuckDB can now run a query on Amazon Redshift when it outgrows a single machine, without moving data or leaving the DuckDB session. Amazon Redshift queries data where it already lives, including Redshift Managed Storage,[Amazon S3 Tables](https://aws.amazon.com/s3/features/tables/) , and Amazon S3 data in open formats such as[Apache Iceberg](https://aws.amazon.com/what-is/apache-iceberg/) . If you export data from Amazon Redshift to Amazon S3 today to read it in DuckDB, you can now query those tables directly and work with the latest data. In addition, Redshift Serverless now offers a new experience with express configuration that lets you run SQL within seconds with no compute or networking setup, so you don't need to create a data warehouse first.\n\n\nThe extension is available under the Apache License 2.0 for DuckDB v2.0.1 on macOS (Apple silicon and Intel), Linux (x86_64 and ARM), and Windows (x86_64), and works with Amazon Redshift in all AWS commercial Regions where Amazon Redshift is available. To get started, register the aws.amazon.com extension repository in DuckDB and run LOAD redshift FROM aws.amazon.com. To learn more, visit our[documentation](https://docs.aws.amazon.com/redshift/latest/mgmt/duckdb-redshift-extension.html) or the[GitHub repository](https://github.com/aws/duckdb-redshift) .",
+  "published_at": "2026-12-01T13:00:00+00:00",
+  "first_seen_at": "2026-12-02T11:50:38.898926+00:00",
+  "content_hash": "sha256:33823b28727c98faabf0401ac834c3884e21e39b6f318898bb2eeeed5329344f"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "eeeb1630b5533ced845cbabf973a967a99eb20a0e5928a389523e7d2f833702b",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+  "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+  "summary": "Discover more about what's new at AWS with Amazon Bedrock Gateway and smart routing are now available in gated preview",
+  "body_markdown": "Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit model, so you pay for the intelligence each task needs.\n\n\nWith Amazon Bedrock Gateway, you connect your identity provider, such as Okta or Microsoft Entra ID, or use AWS Identity and Access Management (IAM), and point your applications and coding tools at a gateway. The gateway routes each request to Amazon Bedrock models or to supported external providers using your own credentials. It ties each request to the person or application that sent it, controls which models each user and group can access, and enforces daily, weekly, or monthly dollar limits. Administrators can also define fallback models for when a model is unavailable. Each request is recorded in your Amazon S3 bucket with the caller, model, and cost. You can also use Amazon CloudWatch, OpenTelemetry, and AWS CloudTrail for observability. AWS manages the gateway's infrastructure, scaling, and availability. For Amazon Bedrock models, your prompts stay within AWS.\n\n\nAlways using the most capable model is simple but expensive. With smart routing, complex tasks go to frontier models, and simpler ones to lower-cost models. There are no routing rules to build or maintain. Early results show smart routing delivers comparable quality at 40 to 50% lower inference cost than always using the most capable model in the family. Create a router with the models you choose, then run it in shadow mode on live traffic to see its choices and projected savings before you switch.\n\n\nAmazon Bedrock Gateway and smart routing are available in preview for select customers. For more details and to request enrollment for the preview, visit the[Bedrock Gateway](https://aws.amazon.com/bedrock/gateway/) and the[smart routing](https://aws.amazon.com/bedrock/smart-routing/) product pages.",
+  "published_at": "2026-12-01T08:00:00+00:00",
+  "first_seen_at": "2026-12-02T11:50:38.898926+00:00",
+  "content_hash": "sha256:3aa6804af33c02c0bc03f47d5e90d53fb3927cebe508d83ff29a5734295a2423"
+}

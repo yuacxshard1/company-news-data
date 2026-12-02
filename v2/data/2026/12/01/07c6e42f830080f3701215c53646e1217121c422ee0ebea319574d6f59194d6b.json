@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "07c6e42f830080f3701215c53646e1217121c422ee0ebea319574d6f59194d6b",
+  "company_key": "yc-testrigor",
+  "company_name": "testRigor",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://testrigor.com/releases/configurable-data-retention-full-page-screenshots-and-re-testing-with-hooks/",
+  "canonical_url": "https://testrigor.com/releases/configurable-data-retention-full-page-screenshots-and-re-testing-with-hooks/",
+  "title": "testRigor Release: Configurable Data Retention, Full-Page Screenshots, and Re-testing with Hooks",
+  "summary": "Data Retention Policies testRigor has introduced a new Retention Policy setting at the pricing plan level, allowing organizations to define how long historical test execution data is retained. This feature helps organizations meet data retention compliance requirements while optimizing storage usage. Once the configured retention period is exceeded, testRigor will automatically delete the following data: ...",
+  "body_markdown": "Heather Brooks\n\n\n- [Releases](https://testrigor.com/blog/category/releases/)\n\n\n**Weekly Newsletter**\nReceive weekly testRigor newsletters packed with insights on test automation, codeless testing, and the latest advancements in AI.\n\n\n## Data Retention Policies\n\n\ntestRigor has introduced a new **Retention Policy** setting at the pricing plan level, allowing organizations to define how long historical test execution data is retained. This feature helps organizations meet data retention compliance requirements while optimizing storage usage.\nOnce the configured retention period is exceeded, testRigor will automatically delete the following data:\n\n\n- **Execution flows and associated screenshots:** The most recent execution flow for each branch, including the main branch, will be preserved.\n- **Logs:** The most recent log entry and the original creation entry will be preserved.\n- **Full runs:** Historical full runs that exceed the configured retention period will be deleted.\n\n\n## Full-Page Screenshots\n\n\ntestRigor now supports full-page screenshots, allowing users to capture the entire web page rather than just the visible portion of the browser window. To enable this feature, navigate to **Settings → Advanced** , scroll down to the **Desktop Web Fine Tuning** section, and enable the corresponding setting.\n\n\n## Run Singular tests with hooks\n\n\nWith our latest release, users can now execute individual test cases while also triggering their associated before and after hooks. This functionality is available on both the Test Cases page and the test case editing page by selecting the **Re-test with hooks** option.",
+  "published_at": "2026-12-01T23:03:30+00:00",
+  "first_seen_at": "2026-12-02T05:57:27.825072+00:00",
+  "content_hash": "sha256:2ec2bc697577e77056ab9129ed7274996504c3fb712eb92a2c38ae78cf80f5b6"
+}
