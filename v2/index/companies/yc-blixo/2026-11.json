@@ -35,7 +35,7 @@
       "company_name": "Blixo",
       "doc_id": "36c9fc3bb347f529d300e0cf02f9cd2b04d9db8d19abb329e6a21524382036db",
       "first_seen_at": "2026-11-28T03:58:41.273257+00:00",
-      "published_at": "2026-11-26T17:16:00+00:00",
+      "published_at": "2026-11-24T18:07:18+00:00",
       "source_kind": "html",
       "summary": "Key Takeaways Late payments drain agency cash flow by an average of $39,000 annually, with 97% of marketing agencies reporting the problem. Sixty-three percent of agencies experience unpredictable cash flow. Twenty-five percent of businesses pay 20 to 30 days past the due date, turning Net 30 terms into Net 60. Forty-two percent of agencies pause services when clients fall behind on payment, making enforcement a standard industry practice. One illustrative deposit structure scales from 50% upfront for projects under $5,000 down to 20-33% for work exceeding $25,000. In short: automate what clients already agreed to Late payments cost agencies an average of $39,000 annually. Manual follow-up can be inconsistent, and Net 30 quietly becomes Net 60 when nobody sends the reminder.",
       "title": "AR Automation for Agencies: Retainers, Milestone Invoices, and Client Pushback on Late Fees"
@@ -55,7 +55,7 @@
       "company_name": "Blixo",
       "doc_id": "3e11fd2617e536f6f081ded91c01159505c7dfb2cc8b71373023102d11c58b8c",
       "first_seen_at": "2026-11-27T10:32:47.868166+00:00",
-      "published_at": "2026-11-25T17:16:00+00:00",
+      "published_at": "2026-11-23T18:07:18+00:00",
       "source_kind": "html",
       "summary": "Stripe Billing can recover some failed subscription payments through native retries. Net-term invoicing creates different work: collections follow-up, dispute management, and cash application. Orb’s documented Stripe integration sets collection_behavior to charge_automatically for net-0 terms and send_invoice for net-30 or longer; the guide supports a billing handoff, not an end-to-end collections workflow. Post-invoice AR gaps include contract-to-invoice handoff, collections follow-up, dispute management, and reconciliation between Stripe and your ERP.",
       "title": "Best AR Automation for Stripe Billing in B2B SaaS: Upflow, Churnkey, Orb, and Blixo"
@@ -85,7 +85,7 @@
       "company_name": "Blixo",
       "doc_id": "66b8d5a3449bb941c4a19837340b451f62845f33205d498982f88577ccf0920d",
       "first_seen_at": "2026-11-30T08:59:34.056932+00:00",
-      "published_at": "2026-11-28T17:16:00+00:00",
+      "published_at": "2026-11-26T18:07:18+00:00",
       "source_kind": "html",
       "summary": "Key Takeaways The matching step consumes most of manual cash application time as teams cross-reference payment amounts against open invoice lists. Payments sitting unapplied distort AR aging reports by showing already-paid invoices as overdue, adding artificial days to DSO calculations. Many tools claiming to handle deductions only capture amounts without splitting applications, coding reasons, or routing to appropriate approvers. ACH memo fields have character limits that truncate payment details, forcing remittance data to arrive separately hours or days later. High-volume distributors accumulate significant amounts of unapplied cash at any given time from payments stuck in administrative suspense queues. Payment lag creates ripple effects where businesses delay their own supplier payments, passing the administrative strain down the chain. Demo environments require at least ten open invoices across two customers with amounts between $5,000 and $15,000 for realistic testing. In short: test for the gaps, not the wins A useful AR automation demo shows you exactly how the tool handles payments when they don’t match cleanly. You’re looking for systems that post exact matches straight through, split and code short pays when the customer explains the deduction, flag unexplained short pays for review, and offer suggested invoice combinations when remittance is missing. The goal isn’t 100% automation—some payments will always need human judgment—but getting your exception queue down to cases that actually need a decision rather than clerical matching work.",
       "title": "Accounts Receivable Automation Demo Checklist: Partial Payments, Missing Invoice Numbers, Multi-Invoice ACH"
@@ -115,7 +115,7 @@
       "company_name": "Blixo",
       "doc_id": "808bf762224749b5a731668129da9ac0132cece3ca820996cfe6729f30e0eae8",
       "first_seen_at": "2026-11-30T08:59:34.056932+00:00",
-      "published_at": "2026-11-29T11:27:46+00:00",
+      "published_at": "2026-11-27T18:07:18+00:00",
       "source_kind": "html",
       "summary": "Key points: A staged CSV import can match payments to invoices by invoice number and hold the batch for review before posting to the ledger. A customer ID can identify the account, but a payment without an invoice number needs review when the customer has multiple open invoices. Multi-invoice allocations are supported through separate rows, each carrying its own allocation identifier while sharing the original payment reference. When CSV Import Makes Sense for Your Workflow If your SaaS already exports payments and open invoices, start with a sample batch you can map and review yourself. Blixo’s public materials suggest you can test cash application on your first upload without waiting for a custom API integration. Verify matching, review, and posting behavior in a live demo.",
       "title": "Accounts Receivable Automation via CSV Sync: Clean Cash Application Without an API"
@@ -155,7 +155,7 @@
       "company_name": "Blixo",
       "doc_id": "b7b6cd88139ff61450883b70464b85e9a2f3b617467186b03e27de5982ee6632",
       "first_seen_at": "2026-11-28T22:16:29.905133+00:00",
-      "published_at": "2026-11-27T17:16:00+00:00",
+      "published_at": "2026-11-25T18:07:18+00:00",
       "source_kind": "html",
       "summary": "Why You Can’t Just Edit That Invoice After It’s Gone Out In short: Once an invoice leaves your system, editing it creates a reconciliation nightmare for both sides. Credit notes reduce what your customer owes, debit notes increase it, and both preserve the original transaction as a separate correction document. E-invoicing standards treat corrections as structured transactions with the same validation rules as invoices, because the original data has already been reported to tax authorities. ERP systems apply identical tolerance checks to credit memos, which means a correction can block approval just like the invoice it’s fixing.",
       "title": "Credit Notes vs Debit Notes: Automate Corrections Without Editing Original Invoices"
@@ -193,12 +193,42 @@
     {
       "company_key": "yc-blixo",
       "company_name": "Blixo",
+      "doc_id": "cd1147779612f0a12fa6d5e9619997521cd7a85d43b840634c441d0520813f7b",
+      "first_seen_at": "2026-12-01T11:51:00.245958+00:00",
+      "published_at": "2026-11-29T18:07:18+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version Credit note and credit memo are different names for the same customer credit in Zoho Books, not separate features. Edit drafts before sending; reduce a sent invoice with a credit note under Sales > Credit Notes and link it to the original invoice so Avalara can use the original invoice date. The catch is that a draft must be sent before linking, creating customer-visible friction and a manual reconciliation bottleneck. For customer-vendor and reseller relationships, assess Netting rather than assuming a credit note fits, and check the consequences first because netting can be irreversible. Finally, automated payment posting does not establish that a credit has been associated with the correct invoice; verify that step separately.",
+      "title": "Credit Note vs Credit Memo in Zoho: AR Automation and Double-Entry Rules"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "f2829a64a11db621c77bc67e8783576a66ba83b21c458adb840474cbca8b8a88",
+      "first_seen_at": "2026-12-01T11:51:00.245958+00:00",
+      "published_at": "2026-11-30T18:07:18+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version Start with a dedicated ERP integration if your staffing team manages collections reasonably well and spends most of its manual effort matching deposits to invoices. Evaluate an all-in-one AR platform if your team also has to piece together payment status, reminders, and disputes across separate tools. Skip both if your team clears exceptions without delaying posting or follow-up. Do not use reported customer results as a benchmark without primary documentation from BILL or Insight Global. Request the original case study and verify how matching was measured, whether manual corrections counted, which accounts were included, and what the implementation required.",
+      "title": "BILL Customer Feedback on ERP and AR Integrations: Insight Global’s 100% Payment Match Rate and 86 Accounts Consolidated"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
       "doc_id": "f8fd616da760c034c8b2fd04c71a14feafb6692507b71d84c8bac8b1a04c94d9",
       "first_seen_at": "2026-11-08T17:05:30.171575+00:00",
       "published_at": "2026-11-05T04:29:21+00:00",
       "source_kind": "html",
       "summary": "In short: ERPs track when invoices go overdue. They don’t track what happens next. Without workflow context—whether the customer opened your last email, whether they’re disputing a line item, who owns follow-up—every late invoice looks the same. Your team sorts by dollar value or invoice age instead of collection probability. Blixo builds structured follow-up on top of ERP data so you can prioritize by actual risk and behavior, not just aging buckets.",
       "title": "Your ERP Records Overdue Invoices. It Won't Collect Them."
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "fcf42266e43aad6ac83fbd3cfd74e5719ac9a12d91393d47494ec41feba43ba4",
+      "first_seen_at": "2026-12-01T11:51:00.245958+00:00",
+      "published_at": "2026-11-28T18:07:18+00:00",
+      "source_kind": "html",
+      "summary": "In short: Mastercard’s merchant advice codes set different retry delays for failed payments: code 24 means one hour, code 26 two days, and code 30 ten days. Visa Category 1 identifies credentials the issuer will always decline; Category 3 indicates you need to correct payment details before retrying. Visa counts retries on payment tokens and card numbers separately, and payment networks can impose fees when retries exceed applicable limits. A ten-day issuer wait can outlast a SaaS grace period, leaving the customer at risk of losing access before the next permitted retry. An account updater can supply replacement details for an expired card; a secure billing portal lets the customer provide those details directly.",
+      "title": "Order-to-Cash Automation for SaaS: Retry Failed Cards Before Sending Dunning Emails"
     }
   ],
   "company_key": "yc-blixo",

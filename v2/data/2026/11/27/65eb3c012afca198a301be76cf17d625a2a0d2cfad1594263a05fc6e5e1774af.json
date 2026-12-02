@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "65eb3c012afca198a301be76cf17d625a2a0d2cfad1594263a05fc6e5e1774af",
+  "company_key": "yc-supabase",
+  "company_name": "Supabase",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://supabase.com/changelog/data-api-faster-jwt-verification",
+  "canonical_url": "https://supabase.com/changelog/data-api-faster-jwt-verification",
+  "title": "Data API: Faster JWT verification",
+  "summary": "Data API: Faster JWT verification",
+  "body_markdown": "The Data API verifies the JWT on every request. Verification of tokens signed with the ES256 algorithm is now about nine times faster, which reduces the verification time by about 89% in PostgREST's benchmarks.\n\n\nThis is available in all regions. To get it,[upgrade your project](https://supabase.com/docs/guides/platform/upgrading) . You don't need to change any configuration or code.\n\n\nBecause of the urgency of this fix, we deployed a development release of PostgREST instead of waiting for v18. We tagged it[v17.1](https://github.com/supabase/postgrest/releases/tag/v17.1) in the Supabase PostgREST repository. It doesn't diverge from upstream PostgREST, and we'll deploy v18 once it's released upstream.",
+  "published_at": "2026-11-27T00:00:00+00:00",
+  "first_seen_at": "2026-12-01T20:53:00.271562+00:00",
+  "content_hash": "sha256:8ad459eb2a706ed382bf1405ee56fdbc80375e1e326b220e798b49eec010ec54"
+}

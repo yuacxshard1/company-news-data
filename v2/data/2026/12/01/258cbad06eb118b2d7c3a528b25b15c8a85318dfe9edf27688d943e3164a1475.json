@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "258cbad06eb118b2d7c3a528b25b15c8a85318dfe9edf27688d943e3164a1475",
+  "company_key": "yc-middesk",
+  "company_name": "Middesk",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.middesk.com/blog/how-to-spot-address-fraud-virtual-offices-registered-agents",
+  "canonical_url": "https://www.middesk.com/blog/how-to-spot-address-fraud-virtual-offices-registered-agents",
+  "title": "How to spot address fraud: Virtual offices & registered agents | Middesk",
+  "summary": "Learn how compliance teams identify address fraud, differentiate registered agents and virtual offices from physical headquarters, and use USPS DPV intelligence.",
+  "body_markdown": "Evaluating address attributes requires integration with postal intelligence databases rather than simple syntax checking. Basic address normalization tools confirm that an address conforms to formatting rules, but they do not identify whether the location represents an operating commercial facility or a mailbox rental.\n\n\nThe USPS[Delivery Point Validation](https://postalpro.usps.com/address-quality/dpv) (DPV) system identifies whether a specific address represents an individual physical delivery location and flags Commercial Mail Receiving Agency (CMRA) private mailboxes. DPV can confirm a street address even when it cannot confirm the suite number. At a CMRA, USPS delivers to the agency, which receives mail for its customers.\n\n\nHowever, compliance systems must recognize the technical boundaries of DPV data: DPV confirms whether mail can be delivered to a location and whether that location functions as a CMRA. DPV does not independently verify whether commercial business operations exist at that address or whether the applicant is authorized to use the location. A valid DPV match confirms postal deliverability, not operational legitimacy.\n\n\nAn effective onboarding framework should not treat virtual offices or registered agent locations as automatic rejections. Legitimate remote-first technology startups, independent consultants, and software agencies frequently operate without dedicated commercial real estate and legitimately use virtual office suites for administrative correspondence.\n\n\nRisk-calibrated systems apply contextual business logic to address indicators. If a remote software development company lists a virtual co-working space, the risk engine evaluates compensating factors, including verified domestic beneficial owners, matching tax ID records, active digital web presence, and verifiable corporate formation history. Conversely, if an applicant requesting significant equipment financing or a high-volume merchant processing account claims to operate a logistics warehouse from a retail mailbox rental, the system routes the application for enhanced due diligence, documentation of physical operations, or site verification.",
+  "published_at": "2026-12-01T12:35:48.995+00:00",
+  "first_seen_at": "2026-12-01T16:25:08.520668+00:00",
+  "content_hash": "sha256:5e880009d813de8536dbaed3cc904856810d0aaccac3dbc7fafe346d412cac6d"
+}
