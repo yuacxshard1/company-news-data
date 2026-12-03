@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "85b2533058b2c493de6e181c8b941f68404f0c9c845385ad7970f7ea36d6e261",
+  "company_key": "apple",
+  "company_name": "Apple",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+  "canonical_url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+  "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
+  "summary": "Companies that deploy generative language models on edge devices often need to train small models from scratch due to legal…",
+  "body_markdown": "[View publication](https://arxiv.org/abs/2503.05920)\n\n\nCompanies that deploy generative language models on edge devices often need to train small models from scratch due to legal, data-governance, or product-customization requirements. An alternative approach is to train an enlarged model and compress it to the target size via structured pruning, but this advantage becomes unclear once the cost of pretraining the enlarged model is included. We introduce the enlarge-and-prune framework to study this question under full-cost accounting, and show that conventional enlarge-and-prune pipelines—which train the enlarged model, prune it, and recover in separate stages—do not consistently outperform direct small-model training under the same total token budget. To overcome this limitation, we propose IDEA Prune, an integrated enlarge-and-prune pipeline that unifies enlarged model pretraining, iterative structured pruning, and recovery under a single cosine annealing learning rate schedule. In controlled experiments compressing 2.8B models to 1.3B with up to 2T tokens on the same dataset, IDEA Prune consistently outperforms conventional pipelines and modestly improves overall performance relative to the scratch baseline, improving MMLU accuracy to 46.4%, compared with 31.4–33.4% for conventional pipelines. These advantages are preserved after downstream supervised fine-tuning, where IDEA Prune matches or outperforms all baselines of the same size on instruction following, math reasoning, and code generation. Our analysis further reveals that intermediate checkpoints provide more favorable pruning starting points than fully converged ones, and that an enlargement factor of approximately 2.6×yields the best pruned models in the tested regime.\n\n\n- † Georgia Institute of Technology\n- ** Work done while at Apple",
+  "published_at": null,
+  "first_seen_at": "2026-12-03T14:05:43.925224+00:00",
+  "content_hash": "sha256:6956bed9477f350d66a3a07c5e4bdd221194f6446f95fcafec7adad3b5383159"
+}

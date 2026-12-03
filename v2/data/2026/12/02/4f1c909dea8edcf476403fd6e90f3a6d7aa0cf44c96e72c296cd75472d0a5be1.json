@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4f1c909dea8edcf476403fd6e90f3a6d7aa0cf44c96e72c296cd75472d0a5be1",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/what-can-a-zendesk-stripe-integration-automate",
+  "canonical_url": "https://www.activepieces.com/blog/what-can-a-zendesk-stripe-integration-automate",
+  "title": "What Can a Zendesk Stripe Integration Automate?",
+  "summary": "Zendesk Stripe integration connects your support and billing systems. Sync customer data and automate payment processes using pre-built no-code workflows.",
+  "body_markdown": "## Building Stripe to Zendesk workflow\n\n\nConnect both accounts, trigger on a failed Stripe payment, create or update a Zendesk ticket keyed to the customer's email, test with a real event, then publish.\n\n\nThe canvas below shows the general shape: a trigger, actions in order, and a router that sends accepted and rejected cases down separate paths.\n\n\nStart with just the trigger and one action, and no branch. The steps below follow that order.\n\n\n### Connect both accounts\n\n\nAuthorize Stripe with a restricted key or the connector's own sign-in, and give it read access to payments and customers only. Then authorize Zendesk with an agent account whose role can create and update tickets.\n\n\nIf you connect as a personal login, every automated ticket carries that person's name, and the flow breaks when they leave. Use a dedicated automation user.\n\n\n### Add the Stripe trigger\n\n\nPick the trigger that matches a failed payment from the connector's own list. If it isn't listed, use a webhook trigger and point a Stripe webhook endpoint at it, subscribed to the failed-payment event.\n\n\nBefore moving on, confirm the event carries a customer email. Without one, nothing can be matched to a Zendesk requester.\n\n\n### Add the Zendesk action and map fields\n\n\nAdd the action that creates a ticket, or the one that updates an existing ticket if you search for open ones first.\n\n\nMap the customer email to the requester, write a subject that names the failure, and put the amount and failure reason in the description.\n\n\nAdd a tag so a Zendesk view can isolate these tickets.\n\n\nMap only what the action's form offers. For anything else, use an HTTP request step.\n\n\nRun the test against a genuine failed payment in Stripe's test mode, not hand-typed sample data, because hand-typed data hides missing fields. Open the resulting ticket and check the requester, subject, tag and description.\n\n\nFix any mapping that came through blank, then publish. Watch the first live tickets before trusting the flow unattended.",
+  "published_at": "2026-12-02T21:46:53+00:00",
+  "first_seen_at": "2026-12-03T06:18:38.669824+00:00",
+  "content_hash": "sha256:8437a43fce23addc030a657e05ba3a06659b6389e8fab5fd7f737387c9793ba8"
+}

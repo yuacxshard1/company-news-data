@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "3ca7150f1b62923dc500e6b21740e80c171429ea51a55bb8807fd5bc71e9e4b7",
+  "company_key": "apple",
+  "company_name": "Apple",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://machinelearning.apple.com/research/brenier-adversarial-training",
+  "canonical_url": "https://machinelearning.apple.com/research/brenier-adversarial-training",
+  "title": "Brenier Meets Adversarial Training: Optimal Transport Geometry for Robust Learning",
+  "summary": "Distributionally robust optimization (DRO) provides a principled framework for learning under distribution shift, but its practical use is…",
+  "body_markdown": "[View publication](https://arxiv.org/abs/2609.31363)\n\n\nDistributionally robust optimization (DRO) provides a principled framework for learning under distribution shift, but its practical use is hindered by the difficulty of evaluating worst-case risks for nonconvex loss functions. We study a penalized DRO formulation in which the adversary may choose any distribution but incurs a Wasserstein penalty for deviating from the empirical distribution. We show that the adversary’s problem can be reformulated as an optimization problem over transport maps that push empirical samples to adversarial ones, and we prove that optimal maps are cyclically monotone. We also show that standard adversarial training—based on per-sample local optimization—violates cyclical monotonicity and wastes transport costs unless the adversary is severely restricted. We propose two remedies. First, we introduce multi-start particle ascent, which alternates parallel gradient ascent with reassignment to enforce cyclical monotonicity across samples. Second, we parameterize adversarial maps as gradients of input-convex neural networks, which guarantees cyclical monotonicity by construction. Experiments on robust regression, image classification, and robust control show that our methods consistently outperform standard adversarial training and state-of-the-art baselines, achieving improved robustness and better generalization under distribution shift.\n\n\n- * Equal contribution\n- † EPFL",
+  "published_at": null,
+  "first_seen_at": "2026-12-03T14:05:43.925224+00:00",
+  "content_hash": "sha256:7c6a8575fe518dd3006cb6d97c6c84929a5dfd61085e4406cc0b1881d36edba3"
+}

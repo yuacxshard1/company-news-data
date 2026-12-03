@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "366bffb2e72fb6bb8fda0abfb1d5d50138237c40cd026add15ad0750a98e3046",
+  "company_key": "apple",
+  "company_name": "Apple",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://machinelearning.apple.com/research/tide-token-embedding",
+  "canonical_url": "https://machinelearning.apple.com/research/tide-token-embedding",
+  "title": "TIDE: Every Layer Knows the Token Beneath the Context",
+  "summary": "We revisit a universally accepted but under-examined design choice in every modern LLM: a token index is looked up once at the input…",
+  "body_markdown": "[View publication](https://arxiv.org/abs/2605.06216)\n\n\nWe revisit a universally accepted but under-examined design choice in every modern LLM: a token index is looked up once at the input embedding layer and then permanently discarded. This single-injection assumption induces two structural failures: (i) the *Rare Token Problem* , where a Zipf-type distribution of vocabulary causes rare-token embeddings are chronically under-trained due to receiving a fraction of the cumulative gradient signal compared to common tokens; and (ii) the *Contextual Collapse Problem* , where limited parameters models map distributionally similar tokens to indistinguishable hidden states. As an attempt toaddress both, we propose TIDE, which augments the standard transformer with EMBEDDINGMEMORY: an ensemble of *K* independent MEMORYBLOCKs that map token indices to context-free semantic vectors, computed once and injected into every layer through a depth-conditioned softmax router with a learnable null bank. We *theoretically* and *empirically* establish the benefits of TIDE in addressing the issues associated with single-token identity injection as well as _improve performance _across multiple language modeling and downstream tasks.",
+  "published_at": null,
+  "first_seen_at": "2026-12-03T14:05:43.925224+00:00",
+  "content_hash": "sha256:2dcad3f90cbaefb9d84011726cc879962b3ec46674975e3fffb511eea102acf5"
+}

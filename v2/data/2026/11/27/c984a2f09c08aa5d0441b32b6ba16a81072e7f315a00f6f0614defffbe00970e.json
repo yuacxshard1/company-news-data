@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c984a2f09c08aa5d0441b32b6ba16a81072e7f315a00f6f0614defffbe00970e",
+  "company_key": "yc-browser-use",
+  "company_name": "Browser Use",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://browser-use.com/posts/software-factory-part-1",
+  "canonical_url": "https://browser-use.com/posts/software-factory-part-1",
+  "title": "The Software Factory, Part 1: What It Is",
+  "summary": "Most of our engineering now runs through a factory of AI agents. I talk to one thread; it finds and fixes production problems, writes most of our code and asks a person only for risky steps.",
+  "body_markdown": "I talk to one chat. About 30 agents do the work behind it.\n\n\nThey find production problems, fix them and ship, around the clock. I step in only when a decision really needs me.\n\n\nLast month they wrote 81% of our code. This is how.\n\n\nMy Front desk. It looks like Codex, but the sidebar holds tasks, not chats: I talk to one thread, workers report back into it, and decisions come to me as cards. Customer names are blurred.\n\n\n**It fixes production on its own.** On 18 Nov our US API rejected valid API keys 15,000 times. It found an 11-day-old bug and shipped the fix in under 3 hours.\n\n\nThe next morning Gregor, one of our cofounders, wrote in #general: \"your agents are insanely good wtf\".\n\n\n**It writes most of our code.** Last 30 days: 1,014 of 1,250 merged changes (81%). Plus 1,100 changes to itself.\n\n\nOne change, request to production. Agents run every step, and a bad release rolls back on its own. A person steps in once, before production, and only for risky changes.\n\n\n## Who does what\n\n\nThe factory is a team of AI sessions, each with one job:\n\n\n- **My desk:** the one chat I talk to. It turns what I ask for into tasks.\n- **Workers:** one per task. Each builds its change on its own machine and takes it all the way to production.\n- **The coordinator:** sets the order of work, and is the only one allowed to release to production.\n- **Watchers:** follow every release and alert, and undo a release that hurts customers.\n\n\nA Codex agent reviews every change; every change is tested on staging.\n\n\n## Where it runs\n\n\nEvery agent is Claude Code on Opus 5.5 (medium effort).\n\n\n- **exe.dev VMs:** every agent works on its own cloud machine. The factory creates and deletes them itself.\n- **Our own cloud browsers:** every UI change is checked in a real browser before it ships.\n- **A hosted Mac Mini:** for Mac-only work like Safari, the iOS simulator and sign-ins.\n\n\nNothing runs on a laptop.\n\n\n## What a person still does\n\n\nWe decide priorities and approve risky steps: money, security, production AWS. One tap approves. No session can approve its own work.\n\n\n## Three lanes\n\n\nHow a change reaches customers. Black lines move on their own after an hour of clean numbers; the orange one waits for a person to press a button.\n\n\nThe reviewer picks the lane. Most changes take the first one. That's how two people keep up with dozens of agents.\n\n\n## Coming up in this series:\n\n\n- How a bug report becomes a fix in production\n- How we release safely without anyone watching\n- What went wrong, and what we threw away\n- …and more.",
+  "published_at": "2026-11-27T00:00:00+00:00",
+  "first_seen_at": "2026-12-03T14:29:16.387557+00:00",
+  "content_hash": "sha256:b8202438909b1722c8d821cc431b1133d4b6df3dc6c7050f77c3ccda9535f994"
+}

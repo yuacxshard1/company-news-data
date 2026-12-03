@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "70b29580dabfb3cbf34f0542dbcc6cc0c5c1985d2f1e6f41873350cedb50ff39",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+  "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+  "summary": "Discover more about what's new at AWS with Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+  "body_markdown": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically and at no additional cost.\n\n\nMailbox providers such as Gmail, Yahoo, and Outlook consider the reputation of the sending IP address when deciding whether to accept a message. Until now, the shared IP addresses behind your sending were limited to the AWS Region you sent from. With Global Shared Delivery, SES prefers a shared IP address in the AWS Region that you send from. If it improves deliverability, SES might instead choose one with established sending history in another AWS Region. Your email is still accepted, processed, and logged in the AWS Region that you send from.\n\n\nGlobal Shared Delivery is enabled by default for accounts that start using Amazon SES in an AWS Region on or after November 19, 2026. Existing customers can enable it from the Account dashboard in the SES console or with a single API call, and can also control it at the individual configuration set level. It is available today in all commercial AWS Regions where Amazon SES is offered. To learn more, see Global Shared Delivery in the[Amazon SES Developer Guide](https://docs.aws.amazon.com/ses/latest/dg/global-shared-delivery.html) .",
+  "published_at": "2026-12-02T08:00:00+00:00",
+  "first_seen_at": "2026-12-03T06:27:13.226817+00:00",
+  "content_hash": "sha256:73ff391ebd90382111cd39a460f020f2f1501c5bc77792f74ada52faf798a716"
+}

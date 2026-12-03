@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "74b031508fc91b51f687b3933d09d0bdbcbe46227bee87fb12311d34426a2ed8",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+  "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+  "summary": "Discover more about what's new at AWS with Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+  "body_markdown": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easier to keep your database clusters up to date. As demand changes, you can add database clusters to increase capacity or consolidate database clusters to reduce costs.\n\n\nFor applications that partition data across database clusters, database cluster groups provide a serverless routing layer with a single routing endpoint that directs each query to the database holding the data, reducing custom routing logic. The routing layer supports schema-based, hash, modulo, prefix and column function-based routing to support your existing partitioning strategy. With managed data movement, you can move tables or databases between clusters to balance demand while the source cluster continues serving traffic, and applications using the routing endpoint access the data in its new location without changing how existing applications work. You continue to access, configure, and tune each database using familiar open source tools and existing application connections.\n\n\nDatabase cluster groups are available in preview for Aurora MySQL 8.4 in these[AWS Regions](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) : US East (N. Virginia), US East (Ohio), US West (Oregon), Asia Pacific (Mumbai), Asia Pacific (Tokyo), Asia Pacific (Malaysia), Asia Pacific (Thailand), Europe (Ireland), and Europe (Spain). There is no additional charge for database cluster groups during preview, and enrolled database clusters continue to be billed at standard Aurora rates.\n\n\nTo learn more, see[database cluster groups for Aurora](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups.html) . Get started with database cluster groups using the Amazon[RDS console](https://console.aws.amazon.com/rds/) , AWS CLI, or AWS SDK.",
+  "published_at": "2026-12-02T08:00:00+00:00",
+  "first_seen_at": "2026-12-03T06:27:13.226817+00:00",
+  "content_hash": "sha256:1f034d0edc2b5d45399caa4b870e1db0e00402ec77726846b47747257cbc272b"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d81835b2713f3eb24054cedaeb69a25063639fb5335e2216aabeb891683977c4",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/brave-search-api-workflow-integration-guide-2026",
+  "canonical_url": "https://www.activepieces.com/blog/brave-search-api-workflow-integration-guide-2026",
+  "title": "Brave Search API Workflow: Integration Guide (2026)",
+  "summary": "Brave Search API workflow uses three steps: obtain your key from the dashboard, send a GET request with the X-Subscription-Token header, and parse the…",
+  "body_markdown": "## What Activepieces does about this\n\n\nThe article's weak point is the last step: the first request works, **then the job fails quietly weeks later** . Activepieces is built around that gap.\n\n\nYou assemble the four parts as a flow: a schedule trigger, an HTTP GET step carrying your` X-Subscription-Token` header, a loop over` web.results` , and a Google Sheets or Slack step that writes each result.\n\n\nThe run history records every execution, step by step, with the status and error each step returned.\n\n\nA 401 from a mistyped header, a 422 from a bad parameter and a 429 from a spent quota are each visible as a failed step, not as an empty sheet.\n\n\nFor rate limits, put a delay step between calls inside the loop.\n\n\nThat keeps a fan-out under the per-second ceiling you copied from Brave's pricing page, such as the 2 requests per second the article gives for Answers, any faster and you get throttled, which means your throughput ceiling is effectively 2 operations per second.\n\n\nThen check the reset header from the response before deciding whether to retry. Activepieces won't know your plan's limits for you, so the figures in your project notes still decide the pacing.\n\n\nActivepieces is open source under the MIT licence, so you can self-host it and keep your Brave key and your results on your own infrastructure. That matters if your plan's storage terms restrict where results may live.\n\n\nIts monorepo counts 751 integrations, roughly 60% of them community-contributed, which means development is distributed across the community.\n\n\nIf the step you need has no connector, the plain HTTP request from Step 2 still applies, and you can generate a missing integration with AI and add it privately to your own instance.\n\n\nBuild the flow only after the single curl request works, and read the schedule's first unattended run in the history, not just the manual test.",
+  "published_at": "2026-12-03T02:20:03+00:00",
+  "first_seen_at": "2026-12-03T06:18:38.669824+00:00",
+  "content_hash": "sha256:1913d37f37d59585b792376271857b4fe6ca536bccd2077fb6606316953e93f3"
+}

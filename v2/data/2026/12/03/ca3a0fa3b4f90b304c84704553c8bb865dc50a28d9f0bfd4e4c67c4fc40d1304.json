@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ca3a0fa3b4f90b304c84704553c8bb865dc50a28d9f0bfd4e4c67c4fc40d1304",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/discord-google-drive-integration-2026-setup-guide",
+  "canonical_url": "https://www.activepieces.com/blog/discord-google-drive-integration-2026-setup-guide",
+  "title": "Discord Google Drive Integration: 2026 Setup Guide",
+  "summary": "Discord Google Drive integration links your server to cloud storage automatically. Set up file uploads, downloads, and notifications using Discord bots.",
+  "body_markdown": "## Discord uploads and Drive sync gaps\n\n\nThe two apps don't sync, which is why Discord uploads never reached Google Drive. Discord keeps each attachment on its own servers, and **nothing tells Drive the file exists** unless something is built to carry it across.\n\n\n### Attachment size and link limits\n\n\nOn Free the per-file upload ceiling is 20 MB, rising to 50 MB on Nitro Basic and 1 GB on Nitro, so any file over 20 MB cannot be uploaded from Free tier.\n\n\nA screen recording or design export can be refused at upload on a free server before Drive is ever involved.\n\n\nNothing Discord accepts will be too big for Drive, whose per-file limit is 5 TB, **so the size problem is entirely Discord's** . Files that were never uploaded because of the ceiling stay lost, and no workflow can recover them.\n\n\nBecause Discord attachment links also carry expiry parameters, and the documentation gives no lifetime I can quote here, **copy the file into Drive promptly rather than saving the link and fetching later.**\n\n\n### Fixing Discord and Google Drive permission errors\n\n\nWhen you see \"permission denied,\" it usually comes from one of two places. On Discord, the bot or integration needs View Channel and Read Message History on the channel, or it never sees the attachment, and no error tells you so.\n\n\nIf the account the automation connects as lacks edit access to the destination folder, Google's side fails too.\n\n\nA folder shared with you as view-only, or owned by someone who later left the team, produces a 403 or \"file not found\" at the moment of upload. Test with the exact connected account, not your own.\n\n\n### Google Drive storage quotas and rate limits\n\n\nOnce a channel collects video, it can fill the[15 GB of storage shared across Gmail, Drive, and Photos](https://gemini.google/subscriptions) that a free Google Account includes, and every later upload fails with a storage-full error.\n\n\nCheck the storage used across all three services, not just Drive, before blaming the workflow.\n\n\nBoth Discord and the Drive API enforce request rate limits. The documentation I relied on gives no figure I can state with confidence, so I won't quote one.\n\n\nIn practice, a burst of files posted at once is where you'd see throttling. Add a short delay between runs and turn on automatic retry, so a throttled upload is attempted again instead of dropped.",
+  "published_at": "2026-12-03T03:07:47+00:00",
+  "first_seen_at": "2026-12-03T06:18:38.669824+00:00",
+  "content_hash": "sha256:abed01493802a075e5bf4a4da311ebc353800201d2f550611c465967df1167ab"
+}

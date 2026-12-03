@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "35fdaed9bb2fe08d8bde378f2596d958fe2e71406b1590be8704584ea3ecbb29",
+  "company_key": "yc-reactwise",
+  "company_name": "ReactWise",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.reactwise.com/news/most-advice-about-transfer-learning-says-to-collect-more-data-ours-says-use-less-of-it",
+  "canonical_url": "https://www.reactwise.com/news/most-advice-about-transfer-learning-says-to-collect-more-data-ours-says-use-less-of-it",
+  "title": "Most advice about transfer learning says to collect more data. Ours says use less of it.",
+  "summary": "Read the latest news and updates from ReactWise about AI-driven chemistry and process optimization.",
+  "body_markdown": "Most advice about transfer learning says to collect more data. Ours says use less of it.\n\n\nOur proprietary amide coupling dataset holds about 10,000 reactions. For a new campaign, the model does better once we exclude the roughly 9,600 that make the prediction worse and keep only the 400 that are sufficiently similar: a comparable amine class, coupling reagent and base.\n\n\nTransfer learning works by sharing structure across tasks, so chemistry unrelated to yours still gets a vote, and it pulls the prior toward conditions that were never relevant to your problem.\n\n\nRelatedness here is not substrate identity. It is proximity in descriptor space, which is why a transformation nobody has run on your molecule can still inherit from a few hundred that came close.\n\n\nThe useful question is not how much past data you have. It is how much of it is related to the reaction in front of you.\n\n\nThe practical effect is that your first plate starts near a working condition instead of mapping the space from scratch.\n\n\nThat is what MemoryBO does inside @ReactWise. It finds the related subset across:\n\n\n- published literature\n- your past campaigns through your ELN, data lake or internal databases, via the API\n- our proprietary datasets, generated in our lab and available to every client\n\n\nMost teams tell us they do not have enough data for this. More often they have too much, and none of it filtered.\n\n\nHappy to show you MemoryBO running on your own data.\n\n\n‍",
+  "published_at": "2026-12-03T00:00:00+00:00",
+  "first_seen_at": "2026-12-03T04:25:58.460381+00:00",
+  "content_hash": "sha256:21af87d9af99916d588a35c64f02734e9b86e702a2a4380eab6ab2144a46d2c5"
+}

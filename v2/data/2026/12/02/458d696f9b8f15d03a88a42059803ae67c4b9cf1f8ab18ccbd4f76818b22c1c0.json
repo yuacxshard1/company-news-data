@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "458d696f9b8f15d03a88a42059803ae67c4b9cf1f8ab18ccbd4f76818b22c1c0",
+  "company_key": "yc-basedash",
+  "company_name": "Basedash",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.basedash.com/blog/introducing-ip-allowlists/",
+  "canonical_url": "https://www.basedash.com/blog/introducing-ip-allowlists/",
+  "title": "Introducing IP allowlists in Basedash",
+  "summary": "Restrict Basedash to your office or VPN. One switch covers the web app, API keys and MCP clients, and public links and embeds keep working.",
+  "body_markdown": "Today we’re launching **IP allowlists** in Basedash. Admins can now restrict their organization to the networks they trust: list your office or VPN addresses, and the web app, API keys and MCP clients only work from those networks. Public links and embeds keep working.\n\n\nA lot of teams only want their data reachable from the office or the company VPN. Until now, anyone who could sign in to Basedash could use it from any network.\n\n\nIP allowlists live under **Settings → Security → Network access** . The switch is **Restrict access by IP address** , and it’s off by default.\n\n\n## One switch for the web app, API keys and MCP\n\n\nWhen **Restrict access by IP address** is on, members can use your organization only from the addresses on your list:\n\n\n- **Covered:** the web app, API keys, and MCP clients. API calls from anywhere else get a 403 with the error` ip_not_allowed` .\n- **Not affected:** public links, embeds, SCIM, and webhooks keep working as before.\n\n\n## Only the networks you list\n\n\nEach entry is a single address or a CIDR range, with an optional label so you remember what it is. You can add up to 50 entries per organization. **Add my IP** lists your current address (an IPv4 address as its /32).\n\n\n## You can’t lock yourself out\n\n\nBasedash won’t turn the switch on unless the admin making the change is on the list. Add your own address first, then turn on the restriction.\n\n\n## Elsewhere, members see why\n\n\nMembers on other networks stay signed in. Instead of the app, they see **Access restricted by your organization** , with the address to give an admin, plus their other organizations that accept that network.\n\n\nTurning the restriction on or off, and every change to the list, is recorded in the[audit log](https://www.basedash.com/blog/introducing-basedash-audit-logs) .\n\n\n## Take every public link offline at once\n\n\nThere’s also a new **Allow embedding** switch under **Settings → Dashboards** . Turning it off hides public links and[embedding](https://www.basedash.com/blog/introducing-basedash-embedding) from the share menus and takes every existing public link and embed offline at once. Turning it back on makes the same links work again.\n\n\n## Getting started\n\n\nIP allowlists are available today on every plan, on cloud and self-hosted.\n\n\n1. [Sign up for Basedash](https://charts.basedash.com/signup) or log in as an admin\n2. Open **Settings → Security → Network access** and add the addresses or ranges you trust, or use **Add my IP**\n3. Turn on **Restrict access by IP address**\n\n\n**Only let Basedash in from the networks you trust.**",
+  "published_at": "2026-12-02T00:00:00+00:00",
+  "first_seen_at": "2026-12-03T08:18:09.304592+00:00",
+  "content_hash": "sha256:97b631a0945709dfd371c5bebb0a872e4179f6ef322a11632b3e4f5b66603f6e"
+}

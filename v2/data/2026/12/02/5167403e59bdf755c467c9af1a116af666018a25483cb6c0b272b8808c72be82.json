@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "5167403e59bdf755c467c9af1a116af666018a25483cb6c0b272b8808c72be82",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/glm-54-launch-what-zai-has-released-so-far",
+  "canonical_url": "https://www.activepieces.com/blog/glm-54-launch-what-zai-has-released-so-far",
+  "title": "GLM 5.4 Launch: What Z.ai Has Released So Far",
+  "summary": "GLM 5.4 launch introduces Z.ai's new model for automation workflows. Understand the release details and whether it fits your current tools.",
+  "body_markdown": "## How Activepieces handles GLM 5.4 and how to connect it\n\n\nActivepieces runs the model a company chooses, any major model or its own provider key (BYOK, Plus and up), so spend lands on the company's own bill and models can be swapped without rebuilding. I found no release aimed at GLM 5.4 itself.\n\n\nThe test and its price both depend on which tier the step lands in.\n\n\nMerged on 2026-08-24, a[pull request](https://github.com/activepieces/activepieces/pull/14987) added six providers: Z.ai (the maker of GLM), xAI, DeepSeek, Qwen, MiniMax and Moonshot AI. All six use the OpenAI wire format.\n\n\nSo Z.ai's models can be called like any OpenAI-compatible endpoint, but that's a provider entry, not a GLM 5.4 announcement.\n\n\n### Connecting GLM 5.4 in a workflow today\n\n\nTier decides cost.[Activepieces](https://www.activepieces.com/blog/activepieces-license-cost-pricing-by-plan-2026) prices a fast AI step at 2 credits, a smart step at 10 and a frontier step at 20. A frontier step costs ten times a fast one, so a workflow running thousands of times a day will feel the difference.\n\n\nUntil Z.ai states a price, assume nothing about where GLM 5.4 sits.\n\n\nOn the Plus plan, $20 a month with 10,000 credits, you can bring your own AI keys, and every AI step then costs 1 credit whatever the tier.\n\n\nActivepieces added Z.ai (GLM) as an AI provider, using the OpenAI wire format.\n\n\nThe[pricing page](https://www.activepieces.com/pricing) puts bring-your-own-key on Plus and up, with the Free plan left out, so the comparison is 1 credit per AI step on your own key against 2, 10 or 20 credits when the platform supplies the model.\n\n\nIn the screenshot below, a six-step flow has the \"Send HTTP request\" step selected. The right panel holds the method, the URL, two header entries for the key and host, and query parameters fed from a loop.\n\n\nPut the Z.ai endpoint and your key in place of that search API, and a GLM 5.4 call needs the same pieces.\n\n\nBuild that step beside your current model's step, feed both the same inputs, and compare the outputs.",
+  "published_at": "2026-12-02T18:17:27+00:00",
+  "first_seen_at": "2026-12-03T06:18:38.669824+00:00",
+  "content_hash": "sha256:1fc4233325be44ec6f9a3eb9da6bca2448a0e70430445109a79054d89843795d"
+}

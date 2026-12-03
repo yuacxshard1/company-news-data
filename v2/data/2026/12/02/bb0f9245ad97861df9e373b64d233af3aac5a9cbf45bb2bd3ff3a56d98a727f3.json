@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "bb0f9245ad97861df9e373b64d233af3aac5a9cbf45bb2bd3ff3a56d98a727f3",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+  "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+  "summary": "Discover more about what's new at AWS with Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+  "body_markdown": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing behind one another. As AI agents increase the pace of application and database schema changes, branching helps you keep database testing moving at the pace of application development.\n\n\nEach branch runs on its own serverless compute that scales to zero and uses copy-on-write storage, so changes made during testing do not affect production data. There is no additional charge for branching, and you pay only for the serverless compute your branches consume and the data changed within the branch, billed at existing Aurora serverless rates. Aurora manages each branch's infrastructure and deletes branches when their time-to-live expires, and branches inherit the parent cluster's encryption, IAM controls, database users and roles, and dynamic data masking policies, so sensitive data stays protected.\n\n\nDatabase branching is available in preview for Aurora PostgreSQL versions 17 and higher in the following AWS Regions: US East (Ohio), Europe (Frankfurt), and Asia Pacific (Mumbai). Developers and AI coding agents can create and manage branches through the AWS Management Console, AWS CLI, SDKs, and the AWS MCP Server. To learn more, visit[Aurora User Guide.](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html)",
+  "published_at": "2026-12-02T16:00:00+00:00",
+  "first_seen_at": "2026-12-03T06:27:13.226817+00:00",
+  "content_hash": "sha256:013cfd402f1b0fe88993b4ce1f5d9109ec22df79360d5de0c3d6bbf544ed9663"
+}

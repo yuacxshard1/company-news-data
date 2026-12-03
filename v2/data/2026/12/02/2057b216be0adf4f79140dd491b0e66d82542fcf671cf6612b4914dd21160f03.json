@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2057b216be0adf4f79140dd491b0e66d82542fcf671cf6612b4914dd21160f03",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/mimo-v26-flash-pricing-speed-and-api-costs-2026",
+  "canonical_url": "https://www.activepieces.com/blog/mimo-v26-flash-pricing-speed-and-api-costs-2026",
+  "title": "MiMo V2.6 Flash: Pricing, Speed and API Costs (2026)",
+  "summary": "MiMo V2.6 Flash affects Activepieces automations with new features and updates. Identify what changed and what your workflows need.",
+  "body_markdown": "## See how we tested MiMo V2.6 Flash\n\n\nOn 2026-12-02 we ran a small test, and MiMo V2.6 Flash came out **slower than openai/gpt-5.4-mini on two of three** automation tasks, so GPT-5.4-mini demonstrated faster performance more often than not.\n\n\nIf the first two options haven't settled it, a small test of your own will.\n\n\n### The three tasks and how we scored them\n\n\nWe ran xiaomi/mimo-v2.6-flash on[OpenRouter](https://openrouter.ai/xiaomi/mimo-v2.6-flash) at default settings, which means it reasons before it answers. We ran openai/gpt-5.4-mini on the same inputs.\n\n\nThe tasks were sorting a support ticket, pulling fields from an invoice and summarising an email thread. Each output was checked against a known answer. Three tasks is a spot check, not a benchmark, so read the numbers as a direction.\n\n\n### MiMo V2.6 Flash speed and cost results\n\n\nRead the table below in seconds per task: the gap is small on ticket sorting and widens on the two heavier jobs, which is the pattern to watch in your own runs.\n\n\nTask MiMo V2.6 Flash (seconds) GPT-5.4-mini (seconds)\n\n\nSort a ticket 0.6 0.7\n\n\nInvoice fields 2.1 1.4\n\n\nEmail summary 1.9 0.7\n\n\nFor a trigger that labels incoming mail, MiMo kept pace: sorting a ticket took 0.6 seconds against 0.7 on GPT-5.4-mini, confirming they're effectively matched on this task.\n\n\nInvoice fields took 2.1 seconds against 1.4, which adds up in a batch of hundreds of attachments. The email summary took 1.9 against 0.7, nearly three times as long, so a step where a person waits on the result is where you'd feel it.\n\n\nStart with the ticket sorter, and hold the slower jobs back until your own timing says they can wait.",
+  "published_at": "2026-12-02T14:43:47+00:00",
+  "first_seen_at": "2026-12-03T06:18:38.669824+00:00",
+  "content_hash": "sha256:7442269f6468f490a0d8065a1e4d6cf1d3f2f4e7f42b0c0d4c7905afdf4b0f4f"
+}

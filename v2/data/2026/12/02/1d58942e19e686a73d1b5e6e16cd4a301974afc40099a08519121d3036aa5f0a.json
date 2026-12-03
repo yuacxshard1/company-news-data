@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "1d58942e19e686a73d1b5e6e16cd4a301974afc40099a08519121d3036aa5f0a",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/snowflake-salesforce-integration-without-code-step-by-step",
+  "canonical_url": "https://www.activepieces.com/blog/snowflake-salesforce-integration-without-code-step-by-step",
+  "title": "Snowflake Salesforce Integration Without Code, Step by Step",
+  "summary": "Snowflake Salesforce integration connects Salesforce events to Snowflake data writes using just one trigger and one insert action.",
+  "body_markdown": "## Frequently asked questions\n\n\n**Can I connect Salesforce and Snowflake without writing code?**\n\n\nYes for the steps each connector exposes, such as a new Salesforce record trigger or a Snowflake run-query action. The HTTP request step, which covers the gaps, means reading API documentation and building a request body, though not writing a program.\n\n\n**Does a no-code workflow tool replace an ETL tool for Salesforce data?**\n\n\nNo. A workflow reacts to one event and moves one record or one small batch.\n\n\nA bulk historical load or a full nightly sync of Salesforce objects into the Snowflake warehouse needs a tool built for volume, with retries, checkpoints and schema handling. Use workflows for the small, specific jobs around that pipeline.\n\n\n### How to send Snowflake data to Salesforce?\n\n\nYes, as a deliberate pair of steps. Run a query in Snowflake, then feed each returned row into a Salesforce create or update action.\n\n\nCheck that the action exposes the field you need to write, and that the Salesforce user behind the connection has write access to it. If it doesn't, the HTTP step against Salesforce's REST API is the fallback.\n\n\nThat fallback also carries a maintenance cost: the request names an API version, and Salesforce retires old versions on a schedule, so a hand-built request will eventually need its version bumped.\n\n\n**Is it safe to give an automation tool Snowflake credentials?**\n\n\nOnly if the credential is narrow. Create a dedicated Snowflake user and role with access to the specific tables or views the workflow touches, and nothing else.\n\n\nDo the same on the Salesforce side. A broad admin login turns one misconfigured step into access to the whole warehouse.\n\n\n### What do I do when a step I need is not available?\n\n\nCheck the connector's list of triggers and actions first, then use an HTTP request step or an inbound webhook. The webhook suits cases where the source system can push an event.\n\n\nThe HTTP step suits cases where you call an API yourself. Either way, write down which calls are hand-built, because they sit outside the connector and are yours to maintain.",
+  "published_at": "2026-12-02T21:12:22+00:00",
+  "first_seen_at": "2026-12-03T06:18:38.669824+00:00",
+  "content_hash": "sha256:ea2ea2fd1bb17aa54f70e56b35b88ab8a4cb7ff044bf90d19e642af6b7f7fe1e"
+}

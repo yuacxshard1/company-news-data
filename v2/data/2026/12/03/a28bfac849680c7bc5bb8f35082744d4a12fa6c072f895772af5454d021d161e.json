@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a28bfac849680c7bc5bb8f35082744d4a12fa6c072f895772af5454d021d161e",
+  "company_key": "unity-software-inc-common-stock",
+  "company_name": "Unity Software Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "rss",
+  "url": "https://unity.com/blog/ai-plc-testing-unity-digital-twin",
+  "canonical_url": "https://unity.com/blog/ai-plc-testing-unity-digital-twin",
+  "title": "What happens when AI can test your machine software?",
+  "summary": "AI can adjust PLC code. A Unity-based digital twin tests it against modeled machine physics before the real machine exists. See how neexo combines the two.",
+  "body_markdown": "## **How the workflow runs: two testing stages**\n\n\nOur architecture combines AI-driven software development with testing in a Unity-based digital twin. It is designed to support an automated cycle of PLC code changes, software verification, simulation, and evaluation. The two testing stages have different jobs.\n\n\n**Stage 1: software verification.** A dedicated agent is designed to work against the PLC code repository. It can check that the code compiles, meets the defined requirements, stays within permitted limits, and adds no regressions to the existing control logic. It also verifies sequences and processes.\n\n\n**Stage 2: physics-based testing in Unity.** Once the Stage 1 checks pass, the workflow moves to the digital twin. The AI is designed to receive signals, events, measurements, and a test report from Unity, and to evaluate them against predefined acceptance criteria. This stage can show how PLC-controlled sequences interact with the modeled physical behavior of the machine and product.\n\n\nStage 1 verifies the software, including sequences and processes. Stage 2 adds testing against the modeled machine and product physics.\n\n\nEngineers set the boundaries. An engineer defines the acceptance criteria and the permitted scope of PLC code changes, based on machine requirements and mechanical constraints. The AI works within that scope unless an engineer defines a different one.\n\n\nThe AI does not modify the Unity model, although it can suggest changes to it. An engineer must approve the software before it goes to the physical machine.",
+  "published_at": "2026-12-03T00:00:00+00:00",
+  "first_seen_at": "2026-12-03T09:06:33.641591+00:00",
+  "content_hash": "sha256:4049c04cc4205abce49b83a192fa0dc4a38347bfe70e9b8ef54fc59a82ad3b2a"
+}

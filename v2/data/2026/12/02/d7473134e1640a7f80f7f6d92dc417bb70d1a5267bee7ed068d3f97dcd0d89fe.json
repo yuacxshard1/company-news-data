@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d7473134e1640a7f80f7f6d92dc417bb70d1a5267bee7ed068d3f97dcd0d89fe",
+  "company_key": "yc-sixtyfour",
+  "company_name": "Sixtyfour",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.sixtyfour.ai/blog/reverse-email-and-phone-lookup-api",
+  "canonical_url": "https://www.sixtyfour.ai/blog/reverse-email-and-phone-lookup-api",
+  "title": "Reverse email and phone lookup API: find who is behind a contact",
+  "summary": "How a reverse email and phone lookup API works: send an email address or phone number, and Sixtyfour returns the name, employer and profile behind it.",
+  "body_markdown": "A reverse phone lookup API takes a phone number and returns the person it points to, usually a name, an employer and job title, and a profile URL. Some answer from a database collected in advance, and others research sources when you ask and return the pages they read. Carrier and line type come from a separate lookup against current carrier data.\n\n\nA reverse email lookup API takes an email address and returns the person it points to: their name, current employer and title, and often a profile URL. It answers a different question from email verification, which says whether an address can receive mail, and from a contact finder, which goes the other way, from a known person to their address.\n\n\nYes. Sixtyfour's Reverse Lookup endpoint, POST /v1/people/contacts/reverse, takes an email address or phone number, or a batch of up to 100,000, and returns the person's name, employer, title and profile URL, and a lookup that finds no match costs nothing. Its People Intelligence endpoint can then research the match and return the fields you ask for with the source URLs behind them. Anything the research could not establish comes back as null, for a person on your team to decide.\n\n\nYou can search an address or number by hand in a search engine and on the sites where it might appear, which costs nothing and leaves the attribution to you. As of December 2026, Sixtyfour charges for matches only: 0.5 credits for a reverse email match and 3 for a reverse phone match. A lookup with no result, polling a job and reading its results are free.\n\n\nNo. Phone numbers are ported, shared and reissued to new holders, and an email address can be a shared inbox, so a match describes the identifier and its most likely holder. Treat it as evidence for a reviewer, corroborate it before you rely on it, and never make one lookup the only reason for a fraud label.\n\n\nSend them in one request. Sixtyfour's Reverse Lookup takes up to 100,000 items, or an uploaded CSV, JSON, JSONL or NDJSON file with an email or phone column, one contact type per request, each with your own custom_id. Read the results page by page from the job's items, or pass an HTTPS webhook_url and poll only the jobs whose delivery is late.\n\n\nIt means the lookup ran and found no person for that identifier. In Sixtyfour's Reverse Lookup the job still succeeds, the profile fields are empty strings, email_error or phone_error reads \"No data found\", and nothing is charged. Store it as no match, separate from a lookup that failed and from a match a reviewer rejected.",
+  "published_at": "2026-12-02T00:00:00+00:00",
+  "first_seen_at": "2026-12-03T14:55:38.250114+00:00",
+  "content_hash": "sha256:7fb7b1c076e304f9cd5386bb8fe21eaf45a17625d97b6fc40daa2457829b40b1"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d864e6d75fe03e676c1d6ea5b2e1982c38577d4ca42321c19495a74dd4d57f71",
+  "company_key": "yc-luel",
+  "company_name": "Luel",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.luel.ai/blog/pii-redaction-that-keeps-the-recording-intact",
+  "canonical_url": "https://www.luel.ai/blog/pii-redaction-that-keeps-the-recording-intact",
+  "title": "PII redaction that keeps the recording intact",
+  "summary": "Beeps and silence break a recording. Luel PII Redaction replaces names and numbers with made-up ones, spoken in the speaker's own voice, in the audio and the transcript. Now in closed beta.",
+  "body_markdown": "Luel PII Redaction is in closed beta today. It does three things:\n\n\n- **Re-speaks each detail** in the speaker's own voice, over a background matched to the recording. No beep. No gap.\n- **Changes the audio and the transcript together.** What you read is what you hear.\n- **Uses the same stand-in every time.** When one person gives a number and the other reads it back, both say the same made-up one.\n\n\n## Why we built it\n\n\nRecordings of people talking are some of the hardest audio to share, because of what people say. Names. Phone numbers. Dates of birth. The long number on the front of a card.\n\n\nThe usual fix is a beep or a gap. Someone reads out an account number, the other person reads it back, and you hear silence twice. The recording is harder to review and harder to learn from.\n\n\nWe wanted a redacted recording that still sounds like people talking.\n\n\n## Same voice, made-up details\n\n\nLuel PII Redaction looks for names, phone numbers, emails, addresses, dates of birth, and card or ID numbers. Each one is replaced with a stand-in of the same kind.\n\n\nThe stand-in sits where the detail was. It is spoken by the person who said the detail, and the transcript gets the same change. In the demo above, the account number *four eight two one nine seven three five* becomes *one five six six nine two three five* . When the other person reads it back, it is the same made-up number.\n\n\nIf a detail can't be voiced cleanly, it is silenced instead.\n\n\n## What it unlocks\n\n\nA redacted recording you can still use. Review a call for quality without hearing the customer's card number. Coach a team on a real conversation. Pass audio to a partner with the details already replaced.\n\n\n## Try it\n\n\nLuel PII Redaction is in closed beta.[Request access](https://www.luel.ai/request?model=pii-redaction) and tell us what recordings you want redacted.\n\n\nMore clips are on the[model page](https://www.luel.ai/lab/models/pii-redaction) .",
+  "published_at": "2026-12-02T00:00:00+00:00",
+  "first_seen_at": "2026-12-02T23:12:36.299464+00:00",
+  "content_hash": "sha256:4d9a1edee7b04431afa6bc845d1e3d8bb3a73e8d4d33f5d12c0b05e2844a485c"
+}

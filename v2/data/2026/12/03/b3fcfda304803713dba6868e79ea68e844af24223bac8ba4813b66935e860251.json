@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "b3fcfda304803713dba6868e79ea68e844af24223bac8ba4813b66935e860251",
+  "company_key": "apple",
+  "company_name": "Apple",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://machinelearning.apple.com/research/omnidimm-multimodal-modeling",
+  "canonical_url": "https://machinelearning.apple.com/research/omnidimm-multimodal-modeling",
+  "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+  "summary": "The physical world is spatially three-dimensional, yet existing large-scale multi-modal models are often built mostly around 1D, 2D and 2.5D…",
+  "body_markdown": "[View publication](https://storage.googleapis.com/omnidimm-website/assets/OmniDiMM_ArXiv_Release.pdf)\n\n\nThe physical world is spatially three-dimensional, yet existing large-scale multi-modal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to-any model, it can also convert between different 3D representations, such as NeRF weights and UDFs, and generate various 3D modalities from 2D inputs, including DINOv2 features and surface normals. Joint training across 3D modalities also leads to improved transfer performance on downstream tasks such as grasping, classification, and object pose prediction. We scale to 1T tokens across 1M objects and a 1B-parameter model. Pretrained models, training code, and the multimodal dataset are available on the[project page](https://omnidimm.epfl.ch/) .\n\n\n- * Equal contribution\n- † Swiss Federal Institute of Technology Lausanne (EPFL)\n- ‡ Institut de Robòtica i Informàtica Industrial (IRI)\n- § Lambda AI\n- ¶ Odyssey\n- ** Work done while at Apple",
+  "published_at": null,
+  "first_seen_at": "2026-12-03T14:05:43.925224+00:00",
+  "content_hash": "sha256:33b0773b8428c787d80807e290a0746364b04be10fd140d8c2e338b1ae1f75ab"
+}

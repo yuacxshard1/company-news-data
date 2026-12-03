@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "cf25371acdcbca02fb18f2500487c53c68eed1172dd9cf561f1243c622f7b6eb",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/mimo-v26-flash-api-pricing-and-setup-guide-2026",
+  "canonical_url": "https://www.activepieces.com/blog/mimo-v26-flash-api-pricing-and-setup-guide-2026",
+  "title": "MiMo V2.6 Flash API: Pricing and Setup Guide (2026)",
+  "summary": "MiMo V2.6 Flash API's costs, configuration steps, and troubleshooting guidance are explained so you can deploy and maintain the service.",
+  "body_markdown": "## MiMo V2.6 Flash pricing per million tokens\n\n\n**$0.28 per million tokens** is the output price for MiMo V2.6 Flash, as read from[Xiaomi MiMo](https://mimo.mi.com/models/en-US/mimo-v2.6-flash) on 2026-12-02. Treat that date as part of the price.\n\n\nOutput is confirmed at 0.28 USD per 1M tokens, and the cached input price is also listed. Copy input and cached input rates from the maker's[pay-as-you-go page](https://mimo.mi.com/docs/price/pay-as-you-go) and date them yourself.\n\n\n### How output price compares with other cheap models\n\n\nAt $0.28, **MiMo sits above Qwen3.7 Flash ($0.13)** and below Qwen3.8 Flash ($0.47), Claude Haiku ($0.50) and DeepSeek V4.1 Flash ($1.20), so a cost-sensitive deployment has just one cheaper alternative to evaluate. (GPT-5 Mini was listed at $2 in the older comparison.)\n\n\nAnyone seeking minimum inference cost would use Qwen3.7 Flash instead. It's cheap.\n\n\nCached input costs $0.0028 per million tokens.\n\n\nThe spread is under a thousandth of a dollar, so cache pricing alone shouldn't pick your host. Confirm each figure with the host before you budget.\n\n\nUntil you see a number on the maker's page, treat limits as not published, because the pages cited here give no per-tier limit figures. Plan for a throttling error you can't predict, and capture it with a timestamp when it first appears.\n\n\nTen million output tokens at $0.28 per million cost $2.80.\n\n\nIt matters only when output reaches billions of tokens. Input tokens are excluded here, so your real bill will be higher.\n\n\nReselling you a model means someone else has chosen it and set its price before you opened the product, and with a rate this small and this dated, that is a decision you want to keep.\n\n\n[Activepieces](https://www.activepieces.com/) runs on your own AI key from the Plus plan up, so every AI step counts as 1 credit and the token cost lands on your provider account at the maker's rate, which is the figure you just dated.\n\n\nYou can drive it from Claude, ChatGPT, Cursor or any MCP client.",
+  "published_at": "2026-12-03T00:30:54+00:00",
+  "first_seen_at": "2026-12-03T06:18:38.669824+00:00",
+  "content_hash": "sha256:62d89fe5db8a8828fdd25fe17ba8f051fd10148aba5ac6dfa4250bed2b061ab3"
+}
