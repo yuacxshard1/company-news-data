@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a12651f241a4ad48a1d6233581be46a33a4514739b34c1e167f25c1853e6fe6e",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/github-actions-workflow-automation-guide-for-2026",
+  "canonical_url": "https://www.activepieces.com/blog/github-actions-workflow-automation-guide-for-2026",
+  "title": "GitHub Actions Workflow Automation Guide for 2026",
+  "summary": "GitHub automation uses YAML files in .github/workflows triggered by events or schedules. You'll understand the structure and create your first workflow.",
+  "body_markdown": "## Frequently asked questions\n\n\nEach answer below gives the constraint first, then the setting that resolves it.\n\n\nPartly: private repositories get a monthly allowance of free minutes that depends on your plan, and usage beyond it's billed or blocked depending on your spending limit. Public repositories running on GitHub's standard hosted runners aren't charged.\n\n\nRead the allowance for your plan on the billing page before you commit a workflow to a private repository, because the plan, not the YAML, sets the ceiling.\n\n\n### Can GitHub Actions run on a schedule without a push?\n\n\nYes. The` schedule` trigger takes a cron expression and starts the workflow with no commit involved. Three constraints apply.\n\n\nCron times are in UTC. Runs can start late when GitHub is under load, so don't use it for work that must begin at an exact second. Scheduled workflows run only from the default branch.\n\n\nAdd` workflow_dispatch` beside it so you can start the same workflow by hand and test it without waiting for the clock.\n\n\n### How do I stop a GitHub Actions workflow running twice?\n\n\nFirst find out why it runs twice. The usual cause is two triggers firing for one change, typically` push` and` pull_request` both listening on the same branch. Narrow one of them by branch or event.\n\n\nIf the duplicates are legitimate, such as two quick pushes to one branch, add a` concurrency` block with a group name and` cancel-in-progress: true` . The older run's then cancelled when a newer one starts.\n\n\nDon't set cancellation on deployment workflows, where stopping a run halfway can leave a release half applied.\n\n\n### Do I need to write YAML to automate GitHub?\n\n\nFor workflows in` .github/workflows` , yes. The workflow file's YAML and nothing generates it for you at runtime.\n\n\nYou can reduce the writing: GitHub offers starter templates in the Actions tab, and the Marketplace has prebuilt actions you call with a few lines.\n\n\nYou still read and maintain the file. If nobody on the team will do that, the task belongs in an outside tool, which the earlier sections cover.\n\n\n### How do I see how many Actions minutes I've used?\n\n\nOpen the billing and usage page under your personal or organization settings. It shows consumption against your plan's allowance.\n\n\nFor a single workflow, the run's summary page shows how long each job took. Check both before changing a schedule or adding a matrix, since either can multiply minutes without any visible change in the workflow's purpose.",
+  "published_at": "2026-12-03T13:22:56+00:00",
+  "first_seen_at": "2026-12-04T00:38:42.858641+00:00",
+  "content_hash": "sha256:4ed1b01660aaf5ac06e04e646bef8a850c0121e88519b329ada512781b0a700e"
+}

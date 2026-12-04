@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "1f1ff51706254e55bdcb593f75d483edf86cee407e138f2d061852b2b2431b59",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/vercel-api-tokens-rate-limits-and-errors-2026",
+  "canonical_url": "https://www.activepieces.com/blog/vercel-api-tokens-rate-limits-and-errors-2026",
+  "title": "Vercel API: Tokens, Rate Limits and Errors (2026)",
+  "summary": "Vercel API uses bearer tokens in the Authorization header sent to api.vercel.com. See rate limits, error codes, and how to generate your token.",
+  "body_markdown": "## Frequently asked questions\n\n\nIs the Vercel API free to use? Vercel doesn't bill the REST API as a separate product; calls draw on the limits of the plan behind the account.\n\n\nYour cost is what the resources you create or change consume, so a runaway script that triggers deployments shows up on that bill.\n\n\n### Do Vercel access tokens expire?\n\n\nOnly if you set an expiry when creating them, so choose one deliberately and put the renewal date on someone's calendar. A token with no expiry keeps working until someone deletes it, and a forgotten one is a standing credential nobody owns.\n\n\nIf a token leaks, delete it in your account's token settings, create a replacement, and update every job that used it. Revoking is immediate; the outage until you redeploy the new secret is the cost of not having tracked where the token lived.\n\n\n### Plans and the Hobby tier\n\n\nCan I use the Vercel API on the Hobby plan? Yes, you can create a token and call the API from a Hobby account.\n\n\nSome team-level endpoints and features assume a team, so check that the resource you need exists on your plan before building around it.\n\n\nHobby is also intended for personal, non-commercial use, so a production path for a business belongs on a paid plan.\n\n\n### Getting build logs\n\n\nHow do I get a deployment's build logs through the API? Request the deployment's events endpoint with the deployment ID, and pass the team ID if the deployment belongs to a team.\n\n\nThe response is the stream of build events, which you can filter for errors. A missing team ID usually appears as a not-found or forbidden response, not as an empty log.\n\n\n### REST API versus AI Gateway\n\n\nVercel REST API vs AI Gateway API: what's the difference? The REST API manages your Vercel resources: projects, deployments, domains, environment variables.\n\n\nThe AI Gateway API is for sending model requests through Vercel to AI providers. They authenticate separately, so a token that works for one won't work for the other.",
+  "published_at": "2026-12-03T16:59:24+00:00",
+  "first_seen_at": "2026-12-04T00:38:42.858641+00:00",
+  "content_hash": "sha256:ae825fe88b2b8aed2fd5e56332f5ab6c82cdc052a2fb8c8cd5e96d8164c944a4"
+}

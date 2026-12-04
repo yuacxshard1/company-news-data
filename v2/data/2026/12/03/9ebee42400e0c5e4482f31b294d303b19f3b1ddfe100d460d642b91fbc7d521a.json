@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9ebee42400e0c5e4482f31b294d303b19f3b1ddfe100d460d642b91fbc7d521a",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/wordpress-rest-api-guide-for-developers-2026",
+  "canonical_url": "https://www.activepieces.com/blog/wordpress-rest-api-guide-for-developers-2026",
+  "title": "WordPress REST API Guide for Developers (2026)",
+  "summary": "WordPress API endpoints are available directly on your site at /wp-json/, with no API key to request and no per-call pricing.",
+  "body_markdown": "## Call the WordPress API without code using Activepieces\n\n\nWhen the job is publishing or updating posts from a form, a spreadsheet row or an AI draft, Activepieces fits: WordPress is one of its 751 integrations, and the step holds the credentials, makes the REST call and records what each step returned, on unlimited flows on every plan, including free.\n\n\nIt's not the right tool for every WordPress workload, and the limits are worth stating before you commit.\n\n\n### Connect with an Application Password\n\n\nThe WordPress integration authenticates with an Application Password, the per-user credential WordPress generates from the profile screen.\n\n\nYou supply your site URL, your username and that password once, and Activepieces stores them as a named connection that every step reuses, so you never paste a secret into individual requests.\n\n\nThe core is MIT-licensed, and on a self-hosted instance or the enterprise cloud tier those connection secrets can be routed to your own secret manager instead.\n\n\nIf a request is later rejected, revoke that one password in WordPress and nothing else on the account is affected.\n\n\nIn the screenshot below, a flow titled \"AI Blog Writer\" shows a trigger, two OpenAI steps and a WordPress step selected on the canvas.\n\n\nIts configuration panel has Action set to Create Post, the connection named \"wordpress\", the site URL, and the Title and Content fields mapped to the outputs of the earlier OpenAI steps.\n\n\nThe takeaway is that a draft pipeline is three field mappings, not an authentication layer you build yourself.\n\n\nEach step's input and output stays visible after a run. When a host, plugin or security layer rejects the call, you can see which step failed and what came back.\n\n\n### Prebuilt actions versus custom API call\n\n\nFor the common cases, such as creating a post, the prebuilt actions need no knowledge of routes or request bodies.\n\n\nWhen you need an endpoint they don't expose, a custom API call action lets you send a request to any REST route on your site, reusing the same connection. That covers most one-off gaps without leaving the builder.\n\n\nCode is still the better choice in three situations:\n\n\n- Bulk migrations, where you want batching, retries and checkpoints you control.\n- Custom routes with bespoke logic, which belong in a plugin you version and test.\n- High volume, where WordPress has no built-in rate limit and you need to throttle requests yourself to protect your host.\n\n\nFor the rest, a flow is faster to build and easier to hand to a colleague.",
+  "published_at": "2026-12-03T20:51:37+00:00",
+  "first_seen_at": "2026-12-04T00:38:42.858641+00:00",
+  "content_hash": "sha256:64bcb1c857a1e8feb61304daec49e1ec891752de469e72cd9267801d1e748911"
+}

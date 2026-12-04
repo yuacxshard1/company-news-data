@@ -37,7 +37,7 @@
       "first_seen_at": "2026-11-04T03:29:29.365373+00:00",
       "published_at": "2026-11-10T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "What Claude Code dangerously-skip-permissions turns off, what still applies, and how to run YOLO mode with egress policy and keys kept off the machine.",
+      "summary": "Claude Code dangerously-skip-permissions drops every prompt but deny rules. What still applies, and how to run YOLO mode with egress policy and no keys.",
       "title": "dangerously-skip-permissions: Run It Safely"
     },
     {
@@ -67,7 +67,7 @@
       "first_seen_at": "2026-11-04T03:29:29.365373+00:00",
       "published_at": "2026-11-10T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "The Claude Code sandbox limits writes and domains, but reads ~/.ssh by default and doesn't inspect TLS. How we add egress rules and key injection.",
+      "summary": "How to turn on the Claude Code sandbox, what it still lets through (reads of ~/.ssh, pushes to allowed hosts, unread TLS) and the egress rules we add.",
       "title": "Claude Code Sandbox: Setup and Blind Spots"
     }
   ],

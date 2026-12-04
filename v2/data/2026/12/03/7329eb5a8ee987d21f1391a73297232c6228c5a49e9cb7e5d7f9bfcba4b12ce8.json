@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "7329eb5a8ee987d21f1391a73297232c6228c5a49e9cb7e5d7f9bfcba4b12ce8",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/minimax-m4-review-2026-price-and-speed-tested",
+  "canonical_url": "https://www.activepieces.com/blog/minimax-m4-review-2026-price-and-speed-tested",
+  "title": "MiniMax M4 Review (2026): Price and Speed Tested",
+  "summary": "MiniMax M4 is a newly released Chinese AI model that could affect your pricing strategy for client work billed by task or usage.",
+  "body_markdown": "## What Activepieces offers for trying MiniMax M4\n\n\nYou can put a new model like MiniMax M4 into a workflow without rebuilding anything: the triggers and app connections around the AI step are among the 751 integrations in the MIT-licensed core of[Activepieces](https://www.activepieces.com/pieces) , and they stay as they are while only the model changes.\n\n\nPrice is the cost side of your test. This is the plumbing that lets you run it. A platform that bundles its own model has already picked which one you test and what it costs before you open the product.\n\n\n[Activepieces](https://www.activepieces.com/) leaves the choice with you: on your own AI keys the model cost goes to your own provider bill, so the M4 trial is billed at your rate.\n\n\nYou can also reach it from Claude, ChatGPT, Cursor or any MCP client.\n\n\n### MiniMax M4 OpenAI-compatible support and release date\n\n\nIn that one pull request, six providers were added at once: MiniMax, xAI, DeepSeek, Z.ai, Qwen and Moonshot AI. All of them use the OpenAI wire format, meaning they accept the same request shape as the OpenAI API.\n\n\nSo the model you run today and MiniMax M4 can sit in the same workflow with only the provider and model name changed. That keeps the comparison fair, because the prompt, trigger and downstream steps stay identical and only the model differs.\n\n\nIt is the dated record.\n\n\n### Connecting it in a workflow today\n\n\nThe open Select Step panel has a search field, and the same search is how you find other integrations, such as the spreadsheet ones listed for \"sheet\".\n\n\nTake from it that a test flow is small: a trigger, one model step, and somewhere to write results.\n\n\nBuild the flow around your current model first. Then duplicate it and point the copy at MiniMax. Log the date, the task, the time taken and the tokens used into a spreadsheet step.\n\n\nIf the provider setup doesn't cover a step you need, call MiniMax's API through an HTTP request step, since the OpenAI-style format means the request body will look familiar. Check the endpoint and key handling against MiniMax's own documentation.",
+  "published_at": "2026-12-03T19:38:16+00:00",
+  "first_seen_at": "2026-12-04T00:38:42.858641+00:00",
+  "content_hash": "sha256:d63617dbd25809f8389ef9a048978b11529ae19a2f938c99c6ccec7fc44fe641"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "b3f1e6442cfbd65f8c091a9c202e0dfbc507ee294b28147cf17fecc32764972f",
+  "company_key": "unity-software-inc-common-stock",
+  "company_name": "Unity Software Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "rss",
+  "url": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
+  "canonical_url": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
+  "title": "Designing Greak 2: Alliance of the Storms for solo, local, and online co-op",
+  "summary": "Discover how Navegante uses Unity and Photon Fusion to build Greak 2 for solo, local, and online co-op, with shared systems and optimized performance.",
+  "body_markdown": "### **Bringing the architecture online with Photon Fusion**\n\n\n*Greak 2: Alliance of the Storms* is Navegante’s first online multiplayer game. To support it, the team uses Photon Fusion in a Host/Client topology. The host has state authority over both characters, while each player retains input authority over their own character. Client-side prediction lets players move locally without waiting for each host response.\n\n\nTo keep the data flow simple, Timothee says, “everything that is interaction-based is networked by network variables that are changed by the simulation.” That keeps the game state rollbackable, and the team limits remote procedure calls (RPCs) to UI interactions rather than immediate input device actions.\n\n\nNavegante also separates gameplay-critical simulation data from presentation: The team networks character, entity, and enemy state, including positions and health points, while particle effects, animation, and audio run locally.\n\n\nIn Unity, that split follows the model-view-controller pattern. Game logic that touches networked state runs in the FixedUpdateNetwork() method of Photon Fusion’s NetworkBehaviour, a C# class developers inherit from much like[MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) , while visual feedback runs in Update() or Fusion’s Render().\n\n\nIn a typical single-player game, an animation with root motion can drive a character’s position, but in multiplayer, the position belongs to the simulated network state. So the team bakes root motion data at edit time, applies it deterministically in the simulation, and plays the in-place animation in` Update()` . That lets prediction hide latency for the remote player while animation still renders at whatever frame rate each machine can run.\n\n\nThe same logic applies to cutscenes built with[Timeline](https://docs.unity3d.com/Packages/com.unity.timeline@1.7/manual/index.html) . An internal networked manager tells both players they’re in a cutscene, but, as Rodrigo notes, “it’s not critical to know which part of the cutscene is being played,” so each player handles playback locally. The networked manager tells the client only when the cutscene ends, and the client hides the sequence once it has played to the very end locally.",
+  "published_at": "2026-12-03T00:00:00+00:00",
+  "first_seen_at": "2026-12-04T03:29:49.985462+00:00",
+  "content_hash": "sha256:e6eb7cd13d0fd4e9f60153f74018f82340b0b0ca13a6e3a5e879b77fa606d482"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "46c8ecf155d9406a58bf8a627168dfcf4622b8f622d378931e2f984177d3d3a2",
+  "company_key": "yc-voosh",
+  "company_name": "Voosh",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.voosh.ai/blogs/uber-eats-menu-price-reverts-pos-france",
+  "canonical_url": "https://www.voosh.ai/blogs/uber-eats-menu-price-reverts-pos-france",
+  "title": "Uber Eats Menu Price Keeps Reverting? Check Which System Publishes It",
+  "summary": "If an Uber Eats menu price reverts at a restaurant in France, verify whether the POS integration or Menu Maker owns the change before editing again.",
+  "body_markdown": "If a price you changed shows the old amount again, verify which system publishes the menu before editing a second time. For a POS-integrated Uber Eats menu, start with the restaurant’s POS or menu integration owner, not another edit in Menu Maker. A reverting price is a clue to check that setup, not proof that a specific sync caused it.\n\n\n## Check what is actually wrong\n\n\nPull up the storefront the customer used. Note the restaurant location, item, selected size or variation, price shown and when you saw it. Compare the item with the current approved price for that same location and ordering mode. If the comparison is between different branches or one is a larger serving, you don’t yet have evidence that a price reverted.\n\n\n## Make the correction in one place\n\n\nUber’s[menu editing guide for merchants in France](https://help.uber.com/fr-FR/merchants-and-restaurants/article/modifier-votre-menu?nodeId=156909ff-4025-44c7-a200-20b339f9fa93) says not to submit menu changes in Menu Maker when the POS controls the menu. Use the Uber Eats Menu API through your menu integration and contact your Technical Account Manager if you need help. If the restaurant is integrated, give the team that controls the menu feed the exact location, menu item and variation, expected price, displayed price and time observed. Ask them to confirm when the correction has been published.\n\n\nIf the menu is not POS-integrated and the location uses Menu Maker, correct the item there. Keep the change limited to the affected item and location. Don’t change an entire menu or the main store hours to fix a price.\n\n\n## Verify as a customer, then document the fix\n\n\n1. Reopen the same customer storefront after the update is confirmed. Select the same variation and verify its price before completing any order.\n2. Check one nearby location that should not have changed. If a test is for one restaurant, an unexpected change elsewhere is something to investigate, not a reason to edit that store too.\n3. If the displayed price is still wrong, send the integration owner or Uber support the exact storefront and observations. Share the minimum needed and no customer information.\n\n\nFor related checks, use Voosh’s[delivery listing audit](https://www.voosh.ai/blogs/delivery-app-listing-audit) . If keeping tabs on many marketplaces and stores is a repeat problem,[book a demo with Voosh](https://meetings.hubspot.com/bilal-k-s/meeting-with-bilal) . This is an operator checklist, not a claim that Voosh edits Uber Eats menus.",
+  "published_at": "2026-12-03T00:00:00+00:00",
+  "first_seen_at": "2026-12-04T01:48:58.787975+00:00",
+  "content_hash": "sha256:a038374c9dd573ef598aaaace5e0bf96f5a0a1b43a7ce77a964a990832e148fc"
+}

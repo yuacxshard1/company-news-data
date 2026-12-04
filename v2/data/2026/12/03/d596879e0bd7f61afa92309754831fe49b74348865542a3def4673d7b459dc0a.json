@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d596879e0bd7f61afa92309754831fe49b74348865542a3def4673d7b459dc0a",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-get-an-attio-api-key-and-make-a-first-call",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-get-an-attio-api-key-and-make-a-first-call",
+  "title": "How to Get an Attio API Key and Make a First Call",
+  "summary": "Attio API requires bearer token authentication. You'll create one in workspace settings and test it with your first API request.",
+  "body_markdown": "## Understand Attio API rate limits, quotas and pricing\n\n\nRetry a job and you spend quota twice as well. Attio allows 100 read requests per second and **25 write requests per second** , per its[rate-limiting guide](https://docs.attio.com/rest-api/guides/rate-limiting) , checked 3 December 2026.\n\n\n**Writes are the tighter budget** , so a bulk import is the job that hits the ceiling first.\n\n\n### Documented request limits\n\n\nAgainst two rival CRMs, HubSpot and Pipedrive, the chart shows Attio's read limit well above theirs; its write limit is the one to plan around.\n\n\nWhere Attio's API rate limits sit against peers\n\n\n100 reads per second is Attio's limit, against 40 on Pipedrive Platinum, 20 on Pipedrive Growth and 10 on Pipedrive Lite. HubSpot's top plan allows 19, and Pipedrive's search endpoint allows 5.\n\n\nIf you port code from either rival, it won't throttle on reads, but a sync built around Attio's 25 writes per second can stall if it's moved to a lower-limit system. Every figure in this paragraph comes from the same Attio guide.\n\n\nWhen you exceed a limit, Attio answers with HTTP 429. Read the retry header on that response and wait that long. A loop that retries immediately turns one rejected call into a burst of them.\n\n\nThere is no price per request in the rate-limiting guide, only limits, and we found no per-call charge on it. Cost therefore doesn't scale with call volume; the constraint is how many requests per second you may send.\n\n\nCheck your plan's terms before assuming that holds for your account.\n\n\n### Attio API pagination and result limits\n\n\nSince the confirmed figures here don't include a maximum page size, this guide states none. What matters is that every page is a request. Pulling a large list in pages draws on the same 100-per-second read budget as everything else your integration does.\n\n\nFetch pages sequentially, and filter on the server rather than downloading records to discard them. A filtered query that returns 200 records costs a handful of reads, where a full export costs as many pages as you have records to cover.\n\n\nIf you'd rather not write that paging loop, Activepieces is an open-source AI automation platform that lets you use Attio in flows without code, and if an endpoint you need is missing, you can generate a integration with AI and add it privately to your own instance.\n\n\nThe integration is one of 751 in the open source monorepo, a count taken directly from` packages/pieces/community` under an MIT-licensed core, so what it covers is readable source, not a feature list.",
+  "published_at": "2026-12-03T16:30:35+00:00",
+  "first_seen_at": "2026-12-04T00:38:42.858641+00:00",
+  "content_hash": "sha256:bd4f5c15fbf899b0bb09085887b9cb24e8f587172fa4cc1f9d167b29478a07f2"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8052f45a028a8755b45bdfdb81fa94c1fdbe1e269d0f40e8bb134177f331d1f6",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/service-now-api-how-to-use-the-rest-apis-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/service-now-api-how-to-use-the-rest-apis-2026-guide",
+  "title": "Service Now API: How to Use the REST APIs (2026 Guide)",
+  "summary": "Service Now API calls target your instance directly, not a central server. Set up authentication, stay within rate limits, and resolve API errors.",
+  "body_markdown": "## Call ServiceNow endpoints without code using Activepieces\n\n\nActivepieces has **751 integrations in its MIT-licensed core** , and when the one you need is missing you can generate it with AI and add it privately to your instance, which means you're never blocked by what's not on that list.\n\n\nYou describe the process in its chat and get a flow you can run and inspect without writing client code.\n\n\nNeither one changes who's in charge: every call still lands on your instance's REST endpoints, under your admin's access rules and rate limits.\n\n\nYou enter credentials once, in the connection the step uses, and you should treat that connection as a real service account. Give it a dedicated ServiceNow user with only the roles the flow needs.\n\n\nThen an over-broad token is the admin's problem to catch in review, not something buried in a flow nobody remembers.\n\n\nMoving to another instance means re-pointing the flow, because a connection also ties it to that one instance's configuration.\n\n\n### Create and update records with the integration\n\n\nTake a form submission that opens an incident, the usual example, since the ServiceNow step covers creating and updating records such as incidents.\n\n\nA form trigger feeds the fields into a create-incident step, and the run trace shows the exact values sent and the response returned.\n\n\nWhen a call fails, the trace tells you whether your instance rejected the request, for instance on a missing role, or whether the flow built it wrong.\n\n\nCheck the step list in the integration itself before planning around a specific table or action, because coverage is narrower than the whole API.\n\n\nStructured automation in Activepieces has retries and schedules, and run history shows what happened to each submission; it sets no limit on how many flows you build, with unlimited flows on every plan including free.\n\n\n### Call other ServiceNow API endpoints with HTTP\n\n\nWhen the integration lacks an action, the HTTP step calls any endpoint path on your instance directly, using the same connection credentials.\n\n\nYou pick the method, path, headers and body, so you keep full reach of the Table API and anything custom your admin has exposed.\n\n\nNow you own the request shape: field names, query filters and error handling are yours, and you should filter on indexed fields to avoid timeouts.\n\n\nKeep these calls few and explicit, so the flow stays easy to audit and easy to move elsewhere if you leave.",
+  "published_at": "2026-12-03T18:24:08+00:00",
+  "first_seen_at": "2026-12-04T00:38:42.858641+00:00",
+  "content_hash": "sha256:223c769e1a5e06a29f5e8a6e99c1fcb988cba0af193dd60ed26381346de25997"
+}

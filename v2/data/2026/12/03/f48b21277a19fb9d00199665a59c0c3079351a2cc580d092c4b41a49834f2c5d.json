@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f48b21277a19fb9d00199665a59c0c3079351a2cc580d092c4b41a49834f2c5d",
+  "company_key": "stratasys-ltd-ordinary-shares-israel",
+  "company_name": "Stratasys Ltd. Ordinary Shares (Israel)",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://www.stratasys.com/en/resources/blog/fdm-toolpath-simulation/",
+  "canonical_url": "https://www.stratasys.com/en/resources/blog/fdm-toolpath-simulation/",
+  "title": "Same Geometry, Different Part: Why FDM Simulation Has to Start With the Toolpath",
+  "summary": "Same geometry, material and printer, yet six times the deflection. Discover why FDM toolpath simulation is essential for predicting 3D printed part strength.",
+  "body_markdown": "## What this means for FDM simulation\n\n\nMost FEA tools treat a 3D printed part as a uniform solid with one set of material properties. These results show why that falls short: stiffness and strength in an FDM part are set by the toolpath, so an accurate simulation has to read the toolpath.\n\n\nNoviPath simulates FDM parts using the actual toolpath data from Stratasys printers, so the model reflects the part as it will be built rather than the idealized CAD geometry. In published results, NoviPath helped cut the weight of an automotive assembly-line riser by 35% while maintaining required safety factors, with accuracy against physical testing in the 5 to 18% range. Read more in our earlier post on FDM simulation. \\[link to June blog\\]\n\n\n## From repeated testing to predictable parts\n\n\nA simulation is only as trustworthy as the material data behind it. That is why the Novineer and Stratasys program is building toward 1,500 physical tests across three materials, three printers and multiple toolpath strategies, each cross-checked against simulation.\n\n\nThe goal is practical. Today, qualifying a 3D printed part often means starting the testing over every time the material, the machine or the design changes. With a validated, toolpath-aware model, engineers can predict how a new combination will perform and confirm it with a handful of tests instead of a full program. That is how FDM moves from prototypes to production parts that ship with a performance record you can trust.",
+  "published_at": "2026-12-03T00:00:00+00:00",
+  "first_seen_at": "2026-12-04T04:20:52.115092+00:00",
+  "content_hash": "sha256:a8aff5fe01d267c011428166a01bb39ee8d92e12ad7c19fd43f783298e3339c1"
+}

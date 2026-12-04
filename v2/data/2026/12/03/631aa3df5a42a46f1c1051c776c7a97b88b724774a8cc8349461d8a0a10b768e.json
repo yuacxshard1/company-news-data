@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "631aa3df5a42a46f1c1051c776c7a97b88b724774a8cc8349461d8a0a10b768e",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/oracle-database-pricing-license-cost-guide-2026",
+  "canonical_url": "https://www.activepieces.com/blog/oracle-database-pricing-license-cost-guide-2026",
+  "title": "Oracle Database Pricing: License Cost Guide (2026)",
+  "summary": "Oracle database pricing uses a per-core model across three editions. See costs for Express, Standard Edition 2, and Enterprise to find the right license.",
+  "body_markdown": "## What to do before Oracle renewal\n\n\n**Count what you actually run, compare it to what your contract lets you run, and only then ask for a renewal price.** Skip the count and an Oracle auditor will do it for you, on their timetable and with their reading of the rules.\n\n\nDo them in order:\n\n\n1. Inventory the processor cores where Oracle Database is deployed.\n2. List every paid option and pack that is switched on.\n3. Compare both lists to your entitlements, meaning what the contract says you may run.\n4. Price three scenarios before renewal.\n5. Get every quote in writing.\n\n\n### Inventory cores and enabled options\n\n\nStart with a plain list of every server that runs the database, including test machines, disaster-recovery copies and virtual machines. For each one, record how many processor cores the database can reach.\n\n\nIn a virtual setup that can mean the whole physical cluster, not the slice you assigned, so ask your infrastructure team how Oracle's rules apply to your hosting.\n\n\nThen ask the database itself which paid options are enabled. Options are the add-on features, such as partitioning or advanced security, that carry their own licence fee.\n\n\nSome get switched on by a developer or an installer who never knew they cost extra. Each one you find is either covered by your contract or a bill you haven't received yet.\n\n\nNone of this changes what Oracle charges, but the recurring chores, such as collecting the usage export, re-running the options check and alerting the owner of each gap, can be automated.\n\n\nActivepieces's public pricing page lists \"unlimited flows\" on every plan from Free through Ultimate, while Zapier bills a task per action and Make a credit per module. So each of those chores can be its own small flow without adding to the meter.\n\n\n### Price three scenarios before renewal\n\n\nWith the gaps marked, price the cheapest honest versions of your next term:\n\n\nFirst, renew as is: pay for exactly what you hold, and fix or switch off anything uncovered. Second, shrink: retire unused options and consolidate servers so you license fewer cores. Third, move: price the same workload on a cloud service or a different database.\n\n\nAsk your Oracle representative to put each quote in writing, with the metric, the core count and the options named.\n\n\nA verbal figure disappears the moment the person who gave it changes jobs, and a written one is what you point to in the next audit.",
+  "published_at": "2026-12-03T12:41:05+00:00",
+  "first_seen_at": "2026-12-04T00:38:42.858641+00:00",
+  "content_hash": "sha256:92fa75dbf5806046feed993c6b86453a4361ee63f7971e39227f9e0ced0377eb"
+}

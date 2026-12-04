@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "53fc4d0601420ae4f87c9dcf3e19e2e87c234619551ce13336d9a9865a4ec473",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/aws-server-pricing-2026-what-ec2-lightsail",
+  "canonical_url": "https://www.activepieces.com/blog/aws-server-pricing-2026-what-ec2-lightsail",
+  "title": "AWS Server Pricing 2026: What EC2, Lightsail",
+  "summary": "AWS server pricing depends on the service you choose and how you use it. Compare EC2, Lightsail, and Fargate rates to calculate your expected bill.",
+  "body_markdown": "## What Activepieces does about this\n\n\nThe problem in this article is that the bill is made of meters nobody is watching: egress, orphaned EBS volumes, idle public IPv4 addresses, a NAT gateway left running. Activepieces doesn't lower any of those rates.\n\n\nWhat it does is turn the weekly routine above into something that runs without you remembering it. You build a scheduled flow that pulls yesterday's spend from Cost Explorer, groups it by usage type, and posts anything unusual to Slack or email.\n\n\nUsage types such as` PublicIPv4:IdleAddress` ,` EBS:SnapshotUsage` and` NatGateway` are the ones worth checking for a jump.\n\n\nThe pricing model suits a habit of checking often.\n\n\nA flow run is one credit however many steps it has, so a daily report uses about 30 of the 1,000 credits a month on the free plan, and splitting it into several small checks (one for volumes marked \"available\", one for idle addresses, one for budget threshold) doesn't change the meter.\n\n\nPer-task and per-module billing penalises that kind of splitting. This one doesn't.\n\n\nThe licence matters if the flow touches billing data you'd rather keep inside your own account. Activepieces is open source under the MIT licence for its community edition, so you can self-host it on the same EC2 instance or Lightsail bundle you're already pricing.\n\n\nRun it that way and the flow's cost becomes one more line in your estimate: a small instance, its disk and its public IPv4 address, which you can put into the Pricing Calculator like any other.\n\n\nIt stays a reporting layer. It won't enforce a budget, rightsize a server or delete a volume unless you build a flow that does, and I'd keep deletion manual until you trust the report.\n\n\nBudgets and Compute Optimizer remain the authority on what you owe and what to change. The flow just makes sure you read the numbers while they're still cheap to fix.",
+  "published_at": "2026-12-03T22:15:39+00:00",
+  "first_seen_at": "2026-12-04T00:38:42.858641+00:00",
+  "content_hash": "sha256:a763f756a9122d19aa5e39b7398dbe36de7f52f44c722ee7297d8513d901c605"
+}
