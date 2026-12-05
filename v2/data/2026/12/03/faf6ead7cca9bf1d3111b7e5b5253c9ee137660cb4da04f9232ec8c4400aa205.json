@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "faf6ead7cca9bf1d3111b7e5b5253c9ee137660cb4da04f9232ec8c4400aa205",
+  "company_key": "yc-teleport",
+  "company_name": "Teleport",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://goteleport.com/blog/post-quantum-cryptography-support/",
+  "canonical_url": "https://goteleport.com/blog/post-quantum-cryptography-support/",
+  "title": "Update on Post-Quantum Cryptography Support in Teleport",
+  "summary": "Teleport is aware of recent NSA guidance and joint statements from frontier AI labs encouraging accelerated transition to post-quantum cryptography.",
+  "body_markdown": "Teleport is aware of recent NSA guidance and joint statements from frontier AI labs encouraging accelerated transition to post-quantum cryptography.\n\n\n## What Teleport supports today\n\n\nTeleport currently supports post-quantum key establishment with ML-KEM hybrid algorithms in TLS and SSH connections. This protects your traffic from harvest-now-decrypt-later attacks. These algorithms are the default for most connections established through Teleport.\n\n\n## What we are adding\n\n\nWe are adding a post-quantum signature suite based on ML-DSA to our available signature suite options, as well as enhanced strength options for RSA and ECDSA in line with the updated guidance.\n\n\nWe are also adding configuration options to enforce the use of post-quantum algorithms and disable classical fallbacks where possible for customers who wish to take a strict approach.\n\n\n## Timeline\n\n\nFeature Delivery Date Status\n\n\nPost-quantum key establishment for TLS and SSH connections for non-FIPS mode by default. 2025 Completed. Default in all supported Teleport versions.\n\n\nPost-quantum key establishment for TLS and SSH connections for FIPS mode by default. Q4 2026 Released in v19.0.0. Backport to v18 in progress.\n\n\nML-DSA based signature algorithm suite` pqc-v1` for all Teleport-managed certificate authorities for standard and FIPS modes. Q1 2027 In progress\n\n\nStrengthened` balanced-v2` signature algorithm suite that will use ML-DSA where it's well supported by protocols or third-party systems such as TLS and SSH. ECDSA P-384 and RSA-4096 will be supported otherwise. Will be available for standard and FIPS modes. Q1 2027 In progress\n\n\nTeleport cloud supports switching to post-quantum web certificates. 2027 We are working with web CA partners on establishing an ETA.\n\n\n## When and how we will share updates\n\n\nPlease subscribe to our Trust Center at[https://trust.goteleport.com](https://trust.goteleport.com/) for updates. We will be posting updates there. You can also track[https://goteleport.com/roadmap](https://goteleport.com/roadmap) for more fine-grained updates with release dates and estimates.\n\n\nIf you have questions about how Teleport is supporting the new guidance, please reach out to[\\[email protected\\]](https://goteleport.com/cdn-cgi/l/email-protection#e497818791968d909da4838b90818881948b9690ca878b89) .",
+  "published_at": "2026-12-03T00:00:00+00:00",
+  "first_seen_at": "2026-12-04T18:43:44.107453+00:00",
+  "content_hash": "sha256:238a7190ebc6a558c01d84deb16b95a2e1e6dd38d7a802544e3b1f66a8148140"
+}

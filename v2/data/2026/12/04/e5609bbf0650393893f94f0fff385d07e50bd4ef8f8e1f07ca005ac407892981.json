@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e5609bbf0650393893f94f0fff385d07e50bd4ef8f8e1f07ca005ac407892981",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/charles-pricing-2026-proxy-licence-cost-trial-limits",
+  "canonical_url": "https://www.activepieces.com/blog/charles-pricing-2026-proxy-licence-cost-trial-limits",
+  "title": "Charles Pricing 2026: Proxy Licence Cost, Trial Limits",
+  "summary": "Charles pricing begins with a free trial before moving to per-user licensing. The costs and trial limits are on charlesproxy.com.",
+  "body_markdown": "## The cutoff's cost to the team\n\n\n**$240 covers all six seats of the licence** that would have prevented it, while the cutoff cost the team an afternoon of engineering time. So the comparison is the price of a few hours against the price of a meal.\n\n\n### Hours and release delay\n\n\nWhen the trial stopped mid-session, the capture was gone, and the engineers had to reproduce the failing traffic from scratch. That's the real line item: hours spent reproducing, multiplied by each engineer's loaded hourly rate, which is salary plus overhead rather than pay alone.\n\n\nOn top of that sits the release delay. It's not priced here, but it means the reproduction hours were spent on the critical path, not on spare capacity.\n\n\n### Licence bill at 6, 20 and 50 seats\n\n\n$50 each for 1-4 licences, $40 each for 5 or more, and $30 each for 10 or more: those are the three per-licence prices Charles publishes on its[licence purchase page](https://www.charlesproxy.com/buy/purchase-charles-licenses/) , so total cost is determined solely by headcount.\n\n\nAssuming the tier price applies to every licence in the order, the six-person team pays $240, since six seats clear the 5+ threshold, which means anyone pricing Charles for a six-person team works with this monthly figure.\n\n\nA 20-seat organisation pays $600, and 50 seats cost $1,500.\n\n\nBecause the $30 rate starts at ten seats, consolidating purchases under one owner is cheaper than letting each team buy its own set of four at $50.\n\n\nBeside those three bills, the chart sets one bar for the lost afternoon, calculated as hours lost times loaded hourly rate.\n\n\n### What the licence cost versus the afternoon\n\n\nHold the afternoon against the six-seat bill of $240, so the tool is justified only if preventing that downtime is worth more than the monthly fee.\n\n\nDivide $240 by your own loaded hourly rate and you get the hours of lost work at which the licence would have paid for itself, and your team must verify this monthly hour-savings target is realistic.\n\n\nMost teams pass that threshold well inside a single incident.\n\n\nAt 20 and 50 seats the same test applies, where the bill grows but the per-seat cost falls, while an incident still costs whatever the affected engineers cost per hour.",
+  "published_at": "2026-12-04T12:41:15+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:ac65c004388f29713702e20e51d4bf304c7ffd36ca2dfa02b85743bce34a0bba"
+}

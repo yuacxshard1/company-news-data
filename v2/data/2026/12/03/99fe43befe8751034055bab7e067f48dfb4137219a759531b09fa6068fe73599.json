@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "99fe43befe8751034055bab7e067f48dfb4137219a759531b09fa6068fe73599",
+  "company_key": "yc-inventive-ai",
+  "company_name": "Inventive AI",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.inventive.ai/blog-posts/ai-rfp-software-security-data-residency",
+  "canonical_url": "https://www.inventive.ai/blog-posts/ai-rfp-software-security-data-residency",
+  "title": "Where Is My RFP Data Stored, and Is AI RFP Software Secure?",
+  "summary": "Know how Inventive AI stores RFP data, regional hosting options, SOC 2 Type II, encryption and why customer data isn't used to train models.",
+  "body_markdown": "Inventive AI isSOC 2 Type II compliant, encrypts data with AES-256 at rest and TLS 1.2 in transit, and doesn't use customer data to train models. It's delivered as SaaS hosted in the US, with regional hosting available on request.\n\n\n## What should SOC 2 cover for RFP software?\n\n\nSOC 2 tests controls against the AICPA's five[trust services criteria](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022) : security, availability, processing integrity, confidentiality and privacy. The Type II report matters most, because it[tests how controls work over months](https://cloud.google.com/security/compliance/soc-2) , while a Type I report checks their design on a single date. Inventive AI is SOC 2 Type II compliant and audited against all five criteria.\n\n\n## How is RFP data encrypted?\n\n\nCurrent baselines are[AES-256](https://csrc.nist.gov/pubs/fips/197/final) at rest and TLS 1.2 or higher in transit. Inventive AI meets both, isolates each customer's data in dedicated production and staging environments, and scrubs sensitive fields from encrypted logs.\n\n\n## Where is my RFP data stored?\n\n\nInventive AI is a SaaS platform hosted in the US, with each customer's data isolated.\n\n\n## Can my RFP data stay in the EU or my region?\n\n\nRegional hosting is available on request. GDPR doesn't require EU-only storage: Chapter V allows[international transfers](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/rules-international-data-transfers_en) under adequacy decisions or standard contractual clauses. Buyers usually ask for region-pinning to simplify transfer assessments.\n\n\n## Is my data used to train AI models?\n\n\nNo. Inventive AI doesn't use customer content to train models.\n\n\n## How do users sign in?\n\n\nThrough SAML SSO with Google, Microsoft or Okta. The full list of controls is on[Inventive AI security](https://www.inventive.ai/security) .\n\n\n**Pro tip:** ask for the full SOC 2 Type II report, since a badge on a website proves very little.",
+  "published_at": "2026-12-03T17:56:31+00:00",
+  "first_seen_at": "2026-12-04T16:19:20.712878+00:00",
+  "content_hash": "sha256:4876fc158cd83963ebae933a7439afb6b3c52eec472d467a199cf7406e457122"
+}

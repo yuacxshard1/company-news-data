@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2d3329452cc4c062610838ce3714438368f21a62981cb3a4b8fe2932636ca98c",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/qwen4-35b-a3b-release-specs-and-pricing-2026",
+  "canonical_url": "https://www.activepieces.com/blog/qwen4-35b-a3b-release-specs-and-pricing-2026",
+  "title": "Qwen4 35B A3B: Release, Specs and Pricing (2026)",
+  "summary": "Qwen4 35B A3B timing and official source location. Point your release automation at the Qwen team announcement, not blog posts or social media echoes.",
+  "body_markdown": "## Frequently asked questions\n\n\nWhether Qwen4 35B A3B is open-weight and can be used commercially is unconfirmed until someone reads the license on the maker's model page.\n\n\n**Commercial terms differ from release to release** , so have whoever signs off on vendor terms read it before the trial touches customer data. Do that before anyone builds a plan on it.\n\n\n### Can I run Qwen4 35B A3B on my own hardware?\n\n\nPossibly, but settle it during the trial rather than assuming it. The \"A3B\" in the name points to a mixture-of-experts design, where only a small share of the parameters work on each token.\n\n\nThat usually helps speed, but the full set of weights still has to sit in memory. So **memory, not speed, sets your hardware bill** .\n\n\nStart on a hosted endpoint, measure cost and latency there, and only then price a self-hosted setup.\n\n\n### Does Qwen4 35B A3B replace GPT or Claude models in a workflow?\n\n\nNot on the strength of the maker's figures alone. Run it beside your current model on one step at a time, and keep the incumbent as the fallback.\n\n\nStart with high-volume, low-risk steps like tagging, extraction and short summaries; they are the best first candidates. Leave steps where a wrong answer costs money or customer trust on the current model until your own side-by-side results say otherwise.\n\n\nYou will usually not need to write code to use it in an automation. Pointing an existing AI step at a new model's a settings change: an endpoint, a key and a model name.\n\n\nCode enters if you self-host and have to run the serving layer, or want custom retries and logging. The harder part's getting the flow's owner to log both models' outputs side by side every week.",
+  "published_at": "2026-12-04T13:39:53+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:03f3b52665428f528ca3587e51889d5b27ea70022cadae89c53a0a0a342cd556"
+}

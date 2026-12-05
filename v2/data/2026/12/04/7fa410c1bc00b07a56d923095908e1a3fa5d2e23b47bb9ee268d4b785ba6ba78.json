@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "7fa410c1bc00b07a56d923095908e1a3fa5d2e23b47bb9ee268d4b785ba6ba78",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/amazon-ergo-mcp-explained-before-you-install-anything",
+  "canonical_url": "https://www.activepieces.com/blog/amazon-ergo-mcp-explained-before-you-install-anything",
+  "title": "Amazon Ergo MCP Explained Before You Install Anything",
+  "summary": "Amazon Ergo MCP lacks official documentation or confirmation on AWS sites as of late 2026, so verify its legitimacy before installation.",
+  "body_markdown": "## Connect agents to Amazon tasks with Activepieces\n\n\nIf the real task is an agent triggering Amazon-related actions, such as Selling Partner API calls or order handling, Activepieces fits it, though it isn't Amazon Ergo MCP.\n\n\nConnect a integration in a project once and an agent can call it: Claude, ChatGPT,[Cursor](https://www.activepieces.com/pieces/cursor) or one you built yourself reaches it through that project's MCP server.\n\n\nNothing gets published to a separate catalog and nothing is exported, because the integration action in packages/pieces of the open source repo is the same one that runs as a flow step and is exposed as a tool, across 751 integrations.\n\n\nA catalog you had to re-integrate for agents would be a second migration, and an official AWS server connected directly never asks for one.\n\n\nMCP access is included on the Free plan, and every plan can run on Activepieces Cloud or on-prem, with the core under the MIT licence. MoneyGram, Moneypenny, Alan and FundingSocieties run Activepieces in production.\n\n\nThe published price is Free $0 with 1,000 credits or Team $200 a month, so anyone needing more than 1,000 credits must pay $200 monthly.\n\n\nConnect an official AWS server directly and the agent gets whatever the attached AWS role permits. Approvals are set by your client and AWS policy, hosting is something you run, and the price follows the AWS services it calls.\n\n\nBefore anyone commits to Team at $200 a month, the free tier lets you prove one workflow to a skeptical reviewer. Confirm both figures on the pricing page the day you buy.\n\n\n### Keep the MCP server tool list short\n\n\nWhen an AI client needs to discover and call tools, MCP, the Model Context Protocol, is the standard way. A server lists the tools, and the agent calls them.\n\n\nThe design question is therefore how short that list is. An agent that can only run three reviewed workflows is easier to defend than one holding a broad role.\n\n\nI haven't found an Amazon or AWS page that names a product called Ergo MCP. Treat the phrase as a search term, then read AWS's own list of MCP servers and pick the one matching your task.\n\n\nBecause Ergo is a common product name, the search returns third-party repositories and unrelated tools. A name match says nothing about who maintains the code. Installing one hands it your credentials, which is the costly mistake here.",
+  "published_at": "2026-12-04T12:15:10+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:d3757dc5ac0f3b3b610496ee9c4d59c65035be2eaf7be1191e91ab4f2e29774d"
+}

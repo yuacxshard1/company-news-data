@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f97e9d24100d1f90ef393996424295ae6ea6c4253db98b6cf6cc2e23b9c39d1d",
+  "company_key": "apple",
+  "company_name": "Apple",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+  "canonical_url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+  "title": "FastFrames: Video Generation at Interactive Latency",
+  "summary": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive…",
+  "body_markdown": "[View publication](https://arxiv.org/abs/2611.23226)\n\n\n[View dataset (GitHub)](https://github.com/apple-aiml-research/ml-fastframes)\n\n\nAutoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a family of fast autoregressive video diffusion models that achieves interactive latency without compromising quality. We profile the inference pipeline of state-of-the-art models and find that operations often treated as fixed implementation details, such as VAE decoding and KV cache updates, in fact account for over half of end-to-end inference latency. We challenge the assumption that these components are indispensable and replace them with lightweight alternatives. Our 1.3B variant runs at 36 ms per frame, or 28 responses per second (RPS), on a single B200 GPU while matching the generation quality of a state-of-the-art model that is nearly 8× slower. Our 14B variant runs at 45 ms per frame, or 22 RPS, on an 8× B200 GPU node and yields significantly better visual quality and realism. We show that FastFrames enables real-time interaction in applications such as camera-conditioned and physics-conditioned video generation.\n\n\nSee[this page](https://apple-aiml-research.github.io/ml-fastframes/) for videos, code, and model weights.\n\n\n- [FastFrames-S (Hugging Face)](https://huggingface.co/apple/FastFrames-S)\n- [FastFrames-L (Hugging Face)](https://huggingface.co/apple/FastFrames-L)\n\n\n- † Cornell University\n- ** Work done while at Apple",
+  "published_at": null,
+  "first_seen_at": "2026-12-04T19:27:22.810737+00:00",
+  "content_hash": "sha256:eed10708e90d5ba7a259339871c4b7cf7403bfb6e11ca03e648d42033dad2f1b"
+}

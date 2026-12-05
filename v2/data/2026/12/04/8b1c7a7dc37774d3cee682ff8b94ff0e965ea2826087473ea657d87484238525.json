@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8b1c7a7dc37774d3cee682ff8b94ff0e965ea2826087473ea657d87484238525",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/airtable-webhook-how-to-set-it-up-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/airtable-webhook-how-to-set-it-up-2026-guide",
+  "title": "Airtable Webhook: How to Set It Up (2026 Guide)",
+  "summary": "Airtable webhooks notify external systems when records change. Configure webhook access, understand payloads, check limits, and resolve errors.",
+  "body_markdown": "## What Activepieces does about this\n\n\nThe work this article describes is the pull step, the cursor, the 429 back-off and the renewal before day seven. Activepieces has an Airtable trigger, so you don't write that plumbing yourself.\n\n\nYou describe the outcome you want, for example \"when a record in this table changes, update the CRM and post to Slack\", and the built-in chat publishes a live flow in your account.\n\n\nCheck the Airtable integration's documentation for exactly how it handles the fetch and the renewal. I haven't confirmed those details here, and you should verify them before you rely on them.\n\n\nWhat you can inspect is the run trace. Every run records what the trigger received and what each step did with it, so a silent stop shows up as a gap you can read rather than a quiet base you have to guess about.\n\n\nThat makes the go-live checklist above shorter, because you are checking a trace instead of building a refresh job and an alert for it.\n\n\nThe platform reaches 751 integrations, counted from an MIT-licensed core you can read on GitHub, so the integrations are real, not marketing inflation. If you want to see how a trigger behaves, you can read the code instead of trusting a description of it.\n\n\nIf you want to own the whole thing, you can self-host it.\n\n\nThe generic Webhook trigger is still there, and it leaves you the fetch step and the seven-day renewal, so use it only when you want that control. If the result stays inside the base, Airtable's own automations are the simpler fit.\n\n\nFor events that have to reach other systems, start with the Airtable trigger, make one test edit, and read the trace.",
+  "published_at": "2026-12-04T14:57:24+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:0d2bea0900375245b9c1bc8a00502214d5f534940da41d28d834c9b523d8769c"
+}

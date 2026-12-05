@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d12873065f474aca667a081b4fb38d6cc67c14c9f7ab7f0e8dcd3282898bba2f",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/notion-webhook-guide-setup-payloads-limits-errors",
+  "canonical_url": "https://www.activepieces.com/blog/notion-webhook-guide-setup-payloads-limits-errors",
+  "title": "Notion Webhook Guide: Setup, Payloads, Limits, Errors",
+  "summary": "Notion webhooks notify you when database entries, pages, or views change. See what event data they send, rate limits, and common errors to avoid.",
+  "body_markdown": "## Receive Notion events in Activepieces without code\n\n\nTo catch the Notion webhook, Activepieces uses its generic Catch Webhook trigger. Then you verify the signature and fetch the page with a separate step, so the failures above stay in the steps where a retry is safe.\n\n\nThe free plan's 1,000 credits a month and unlimited flows are enough to run all of this against a test workspace.\n\n\nIt doesn't make the payload any richer: the event is still a doorbell.\n\n\n### When the Notion API or built-in automations are enough\n\n\nIf the whole job is \"when a page changes, update another property or send a notification inside Notion\", Notion's own database automations do it with nothing to host.\n\n\nIf you only need to read data on a schedule and can tolerate delay, polling the API directly is simpler than any webhook.\n\n\nReach for Activepieces when the reaction crosses into another tool, one of its 751 integrations, and you want to see each run, ensuring the tool you're targeting is probably already integrated.\n\n\nDescribe that flow to the built-in chat (a Catch Webhook trigger, a Get Page fetch, a Slack message) and it publishes a live flow in your account, the same artifact you would have assembled by hand, with a run trace showing exactly what happened on each delivery.\n\n\nThat flow sits under the same RBAC and audit logs as every other flow in the workspace, and MoneyGram, Moneypenny, Alan and FundingSocieties run Activepieces in production.\n\n\n### Use the Catch Webhook trigger for Notion\n\n\nI can't point you to a Notion-specific event trigger I've verified, so use Catch Webhook. It gives you a URL to register as the subscription endpoint in Notion.\n\n\nThe first request carries a verification token you paste back into Notion. After that, check the signature header against that token before anything else runs.\n\n\nActivepieces has no signature check built in for this, so that step is a short code step running the HMAC check shown earlier. It's the one place \"no code\" bends.\n\n\n1. Catch Webhook receives the event.\n2. A code step verifies the signature and stops the run if it fails.\n3. Notion's Get Page action fetches the page by the ID in the event.\n4. Slack's send message action posts the title and link to a channel.\n\n\nIn the screenshot, the same builder shape appears with Discord as the source: a trigger, then actions, with a Publish button and a warning that changes are unpublished.\n\n\nTake the warning seriously, because an unpublished flow won't receive events. Next comes making step 4 survive duplicates.",
+  "published_at": "2026-12-04T15:00:18+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:fd2b690a535a2247520d676e88facc6fdd98fcaed73276923af9f62f648defec"
+}

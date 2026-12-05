@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e472bac4e3643dab16a38f9eca6f3140ca6726b1b2f4a3a83617fe00e9bfa5ef",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/github-mcp-server-setup-and-security-guide-2026",
+  "canonical_url": "https://www.activepieces.com/blog/github-mcp-server-setup-and-security-guide-2026",
+  "title": "GitHub MCP Server: Setup and Security Guide (2026)",
+  "summary": "GitHub's official MCP server is an AI connector that grants automated tools direct access to repositories, issues, pull requests and Actions.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Is the GitHub MCP server free to use?\n\n\nYes, the server itself costs nothing: it's open source and you can run it without paying GitHub for it.\n\n\nWhat you still pay for is everything around it, meaning the AI client you connect it to and whatever plan your GitHub account or organization is on.\n\n\nWhen it makes API calls, they count against your account's normal GitHub rate limits, so a chatty agent can run into those. Source and docs are in the[github/github-mcp-server repository](https://github.com/github/github-mcp-server) .\n\n\n### Does the GitHub MCP server work with GitHub Enterprise Server?\n\n\nYes, through the local server, which you point at your own GitHub host with a configuration setting instead of the default github.com. Don't assume the hosted remote server does the same job for a self-hosted instance.\n\n\nIf your code lives on Enterprise Server, plan on running the server yourself, and check the repository README for the exact host setting before you rely on it.\n\n\n### Can I use it with ChatGPT or Claude Desktop?\n\n\nClaude Desktop, yes: it runs local servers, so the usual setup is the local server started from its config file with a token you supply. ChatGPT is the harder one, because it connects to remote servers over HTTP, not to a process on your laptop.\n\n\nThe hosted remote server is the realistic path there, and the available connection options depend on your ChatGPT plan. Whichever client you pick, the token it holds can write to repositories, so scope it before you paste it in.\n\n\n### Is the remote or local server better for a team?\n\n\nThe remote server is easier for most teams, because nobody has to install or update anything and authorization can go through OAuth instead of a long-lived token on each machine.\n\n\nThe local server earns its place when you need your own host, such as Enterprise Server, or tighter control over what runs where.\n\n\nEither way, the controls from earlier in this article apply: limited toolsets, a narrow token, and a human approving anything that changes a repository.",
+  "published_at": "2026-12-04T08:56:56+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:15efa8a8c228c32175c3dd6ee82490a8b65c5e58fee25350970dbac0f0c15740"
+}

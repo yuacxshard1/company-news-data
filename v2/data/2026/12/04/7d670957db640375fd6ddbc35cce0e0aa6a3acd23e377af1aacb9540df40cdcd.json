@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "7d670957db640375fd6ddbc35cce0e0aa6a3acd23e377af1aacb9540df40cdcd",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/stripe-webhook-setup-register-verify-and-handle-events",
+  "canonical_url": "https://www.activepieces.com/blog/stripe-webhook-setup-register-verify-and-handle-events",
+  "title": "Stripe Webhook Setup: Register, Verify and Handle Events",
+  "summary": "Stripe webhooks are HTTPS notifications Stripe sends when events occur.",
+  "body_markdown": "## Stage 3: Receive Stripe events in Activepieces\n\n\nYou do not need a server of your own to receive Stripe events in Activepieces: use its Stripe trigger, one of 751 integrations counted in its open source monorepo, or a Catch Webhook URL pasted into Stripe's dashboard.\n\n\nNeither replays events you missed, so the reconciliation above still applies.\n\n\nCreate a flow, choose the Stripe integration as the trigger, and connect your account. The integration registers the webhook endpoint in Stripe for you, so you pick the event (here` invoice.payment_failed` ) instead of copying URLs between tabs.\n\n\nUse a restricted key where Stripe allows it, since the connection holds a credential.\n\n\n### Or paste a Catch Webhook URL into Stripe\n\n\nStart the flow with Catch Webhook instead, copy its URL, and add it as an endpoint in Stripe's webhook settings, selecting the same event. The generic trigger accepts any POST sent to that URL.\n\n\nI can't point to a built-in check of the` Stripe-Signature` header there, so treat the URL as a secret and assume unsigned requests would be accepted.\n\n\n### Build the failed-payment alert workflow\n\n\nThree steps make up the workflow: catch the event, read the stored connection, and message the person who owns the account in Slack. The screenshot below shows that shape with the Slack step selected.\n\n\nThe Connection field points at \"2. Read Connection\", and \"Test Step\" runs it against sample data before anything is live.\n\n\nAfter the Slack step, add one more step that writes a row to a table with the customer, invoice ID and amount. That row's your own record to reconcile against if an alert never arrives.\n\n\nYou pay by credits.[Activepieces](https://www.activepieces.com/pricing) lists 1,000 credits at $0 a month, so a small account's failed-payment alerts can run free. At 10,000 credits the price's $20 a month, which covers a modest customer base.\n\n\nAt 50,000 credits it's $200, ten times the price for five times the credits, so a high-volume account should price this before committing.\n\n\n### When your own endpoint is the better choice\n\n\nWrite your own endpoint when you need to verify the signature against the raw request body, return a 2xx before slow work, or deduplicate on the event ID.\n\n\nA no-code flow gives you less control over each of those, and they're the three checks this article puts ahead of business logic.\n\n\nKeep Activepieces for the alert and the row, which cost 1 credit a run however many steps they have, and let your endpoint handle money movement.",
+  "published_at": "2026-12-04T13:17:15+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:f56688a7e5acdc0ee11b47bfddb4180664650caee4585023fd2f675135fb8922"
+}

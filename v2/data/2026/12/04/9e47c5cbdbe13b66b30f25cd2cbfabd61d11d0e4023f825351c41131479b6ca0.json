@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9e47c5cbdbe13b66b30f25cd2cbfabd61d11d0e4023f825351c41131479b6ca0",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-connect-claude-to-linkedin-with-an-mcp-server",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-connect-claude-to-linkedin-with-an-mcp-server",
+  "title": "How to Connect Claude to LinkedIn With an MCP Server",
+  "summary": "LinkedIn MCP servers expose LinkedIn actions as tools Claude can use. Set up your server and understand the limits for 2026.",
+  "body_markdown": "## Fix LinkedIn posting from AI with Activepieces\n\n\nRun the LinkedIn integration through Activepieces and its actions are exposed as MCP tools on a per-project server that any MCP client can call, with the integration being one of the 751 in the MIT-licensed open source repo.\n\n\nIt runs on cloud or self-hosted, with the LinkedIn connection stored once on the Activepieces side instead of on each laptop. MoneyGram, Moneypenny, Alan and FundingSocieties run Activepieces in production, and for LinkedIn the fit is still narrow.\n\n\nIn the screenshot below, the Ice-cream demo integration stands in for LinkedIn, but the mechanics are the same. It shows a flow with one trigger step, \"1. new flavor created\", wired to an End node.\n\n\nIn the right panel, the Connection field points at a saved connection named \"ice-cream\", with a Reconnect button beside it.\n\n\nTake from it that the credential is a named object attached to the step, so the AI never sees it, and re-authorizing happens in that one place.\n\n\nWhat follows is where it stops. Activepieces doesn't make a session-driving server safe, and it doesn't widen what LinkedIn's sanctioned APIs permit. The AI can only do what the integration implements, and the LinkedIn integration's source is readable in` packages/pieces` in the repo.\n\n\n### Which LinkedIn actions the integration has\n\n\nBefore you plan a workflow around it, read the integration's action list in the Activepieces docs. It is the authority, and the AI gets those actions and nothing else.\n\n\nIf an action you want isn't there, no prompt will create it, and you're back to a community server and its account risk. I'm not listing actions here because the docs are the source that stays current.\n\n\n### Add approval before AI publishes to LinkedIn\n\n\nBecause posting is a write action, a prompt-injected page or a confused model can trigger it. Build the flow so the LinkedIn action sits behind an approval step that pauses until a human accepts.\n\n\nThe model drafts, you decide, and the publish runs only on your yes. This slows every post, which is the point. It doesn't stop a bad draft you approve without reading.",
+  "published_at": "2026-12-04T10:50:58+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:b9017487d002292660a5c548ce3eb3b2321af5e2590b10b9ff4f26d5b2f97c97"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "37b3636af40c65f56c66f3236ebaaf517e1f1d650a335b81e9f60df92ad57d27",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/makecom-self-hosted-options-and-alternatives-2026",
+  "canonical_url": "https://www.activepieces.com/blog/makecom-self-hosted-options-and-alternatives-2026",
+  "title": "Make.com Self Hosted: Options and Alternatives (2026)",
+  "summary": "Make.com self hosted doesn't exist in 2026—the platform only runs as a managed cloud service. Anything labeled as self-hosted Make is a different tool.",
+  "body_markdown": "## Self-hosted workflow automation options compared side by side\n\n\nApplied to that check, Make fails outright because it's cloud only, while n8n passes because you can self-host it under its Sustainable Use Licence.\n\n\n### Make versus n8n self-hosting compared\n\n\nMake doesn't allow self-hosting. It ships under proprietary cloud service terms and runs only on the vendor's infrastructure. n8n allows self-hosting under the Sustainable Use Licence and runs in your environment or the vendor's cloud.\n\n\nThose are the two requirements that decide the question, where the software may run and under what licence. n8n is not the only option that meets a self-hosting requirement, since Temporal and ZenML can also be self-hosted, and other[Make.com alternatives](https://www.activepieces.com/blog/make-alternatives) are worth comparing.\n\n\n[Activepieces](https://www.activepieces.com/) runs workflows on your own servers under an MIT-licensed core, and it doesn't hand you a reduced product for the stricter boundary.\n\n\nSingle sign-on, SCIM provisioning, custom roles, audit logs, release management and secret managers are the same list in the air-gapped build as in the managed cloud, so the choice between the two comes down to who runs the machine, not which features you get.\n\n\nMoneyGram, Moneypenny, Alan and FundingSocieties run Activepieces in production.\n\n\nConfirm price and SSO plan placement on each vendor's own pricing page on the day you buy, because both change often. A price you copy into a report is stale the moment you write it. The licence, not the feature list, needs the closer reading.\n\n\n### n8n licence limits on commercial self-hosting\n\n\n\"Self-hosting allowed\" isn't the same as \"unrestricted.\" The Sustainable Use Licence is source-available, not open source, and it limits how you may use the software commercially. Read the licence text itself and test your use case against each clause.\n\n\nInternal automation for your own business is the plainest fit. Reselling the product, or hosting it as a service for others, is where the restrictions bite. Until counsel has checked the use against the clause, call it \"permitted for this use,\" never simply \"compliant.\"\n\n\nIf no rule requires your data and execution to stay inside your own boundary, Make's cloud-only model costs you nothing on control. You also avoid patching, upgrades and uptime.\n\n\nThe trade is plain: when Make's cloud goes down, your workflows go down with it, and you have no environment of your own to fail over to.",
+  "published_at": "2026-12-04T12:11:22+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:9accefb7f1b8da0ae3cb913c488d26dc5eb58a765ca3a8669bec4930bf7a6a56"
+}

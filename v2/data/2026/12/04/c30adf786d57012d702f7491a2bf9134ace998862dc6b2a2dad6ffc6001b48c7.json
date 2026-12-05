@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c30adf786d57012d702f7491a2bf9134ace998862dc6b2a2dad6ffc6001b48c7",
+  "company_key": "apple",
+  "company_name": "Apple",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+  "canonical_url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+  "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+  "summary": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these…",
+  "body_markdown": "[View publication](https://arxiv.org/abs/2605.08254)\n\n\nAs foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continuous, interpretable control over the strength of a requested attribute. This limitation has driven interest in activation steering techniques that offer more stable and predictable control over model behavior. However, existing activation steering methods require per-concept optimization, which makes them ill-suited to deployment scenarios where the concept set is large, evolving, or only specified at request time: each new concept incurs at least minutes of optimization on the target model. We propose HyperTransport, a hypernetwork framework that amortizes this cost by mapping embeddings from a pretrained encoder (CLIP in our instantiation) directly to intervention parameters, trained end-to-end using an optimal transport loss. Once trained, HyperTransport produces each new intervention in a single hypernetwork forward pass, 3600–7000×faster than per-concept fitting. On concepts unseen during training, it matches the strongest per-concept baselines at inducing the target concept. By decoupling concept representation from intervention prediction, HyperTransport combines three capabilities that no existing approach offers as a set: amortized steering for open-ended concept sets, continuous interpretable strength control, and cross-modal conditioning where reference images can directly steer text-based generation. We validate HyperTransport on DMD2, Nitro-1-PixArt, and FLUX.2 \\[klein\\] across 158 held-out test concepts. In pairwise comparisons, both human and VLM judges prefer HyperTransport over prompting∼2× as often.",
+  "published_at": null,
+  "first_seen_at": "2026-12-04T19:27:22.810737+00:00",
+  "content_hash": "sha256:cd3b3d695511be81191859a7bd12890998e2a1592a86c1b8d0f446e941e89fe1"
+}

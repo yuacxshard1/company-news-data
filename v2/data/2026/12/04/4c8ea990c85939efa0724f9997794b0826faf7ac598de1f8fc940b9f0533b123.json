@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4c8ea990c85939efa0724f9997794b0826faf7ac598de1f8fc940b9f0533b123",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/figma-mcp-server-setup-and-limits-for-coding-tools",
+  "canonical_url": "https://www.activepieces.com/blog/figma-mcp-server-setup-and-limits-for-coding-tools",
+  "title": "Figma MCP Server Setup and Limits for Coding Tools",
+  "summary": "Figma MCP server setup covers configuration procedures, compatible tools, performance constraints, and mistakes to prevent when deploying.",
+  "body_markdown": "## Frequently asked questions\n\n\nRepeating that loop across a whole app tends to raise the same five questions. The answers below are short because Figma's own documentation is the source for each, so check it before you commit a team.\n\n\n### Is the Figma MCP server free?\n\n\nAccess isn't the same as usable volume. Figma offers the server on its free plan, but its docs tie rate limits to plan and seat type, so a free or view-only seat can run out of calls long before a real build session ends.\n\n\nRead the rate-limit page in Figma's developer docs before you pilot it on a Starter account and conclude the tool is broken.\n\n\n### Does the Figma MCP server work with ChatGPT?\n\n\nIt works with whichever clients Figma's setup guide lists, and that list changes, so don't assume ChatGPT is on it. Editors and coding agents such as Cursor, VS Code and Claude Code are the documented path.\n\n\nFor ChatGPT, the question is whether your plan and mode let you add a custom MCP connector at all. If they don't, no Figma setting will fix it.\n\n\n### Can the Figma MCP server edit my designs?\n\n\nIts core job is reading: it hands frames, variables and component details to the model so it can write code. Figma has been extending it toward writing back to the canvas, but treat that as a separate capability.\n\n\nConfirm in the current docs that your client and plan have it enabled, and don't build a workflow on the assumption that the AI can fix your file for you.\n\n\n### Do I need Dev Mode to use the Figma MCP server?\n\n\nIt depends on which server you run. The desktop server is started from Dev Mode in the Figma desktop app. The remote server connects over OAuth and doesn't need you to open Dev Mode, but your seat type still sets how many calls you get.\n\n\nIf a teammate on a view seat says it keeps failing, check the seat before the config.\n\n\n### Is the Figma MCP server safe for client files?\n\n\nIt reads only what the authenticated Figma account can already open, which makes the account the boundary. Use an account scoped to the one project, and read your client agreement before pointing any model at their file.\n\n\nText inside a design is also input the model will read, so a stray instruction in a layer name or comment can steer it. Review generated code before it merges, and be cautious about write access.",
+  "published_at": "2026-12-04T08:20:20+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:10d82f635a34dc16beb0d8de014052bcbc9774b48820350a9a4691dce2cb1e90"
+}

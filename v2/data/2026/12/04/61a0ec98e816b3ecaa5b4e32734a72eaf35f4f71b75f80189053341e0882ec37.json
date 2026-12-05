@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "61a0ec98e816b3ecaa5b4e32734a72eaf35f4f71b75f80189053341e0882ec37",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/what-is-mistral-multimodal-embed-a-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/what-is-mistral-multimodal-embed-a-2026-guide",
+  "title": "What Is Mistral Multimodal Embed? A 2026 Guide",
+  "summary": "What is Mistral Multimodal Embed 1B: Mistral's new embedding model released in November 2026. Understand its access options, pricing, and usage limits.",
+  "body_markdown": "## Use Mistral Multimodal Embed in Activepieces workflows\n\n\nWe found no Activepieces integration that names this model, so treat it as unsupported there until you find one yourself.\n\n\n### What has shipped and when\n\n\nWe haven't run the model inside[Activepieces](https://www.activepieces.com/pieces/mistral-ai) , and the` packages/pieces/community` directory in the MIT-licensed repository holds no integration or merged pull request we could find that names it.\n\n\nA missing entry here proves nothing about the future, but it does mean you can't assume a ready-made step exists.\n\n\nBefore building anything, search the integration selector for Mistral and look through` packages/pieces/community` , along with the repository's merged pull requests.\n\n\nIf an integration turns up, read its action list and see whether it exposes an embeddings call or only chat.\n\n\n### A first Mistral Multimodal Embed workflow to try\n\n\nStart with a small, low-stakes job: an hourly schedule that finds new rows in a spreadsheet of product descriptions. It sends each to the model through a Core step that makes a web request, and writes the returned vector back to the row.\n\n\nIn the screenshot, an \"Every Hour\" Schedule trigger shows a successful sample-data test, which is the scaffolding for this. The integration selector offers Google Sheets, Microsoft Excel 365, AITable and Retable with Find Rows and Update Row actions.\n\n\nThat tells you the trigger and the spreadsheet half are ordinary, and only the embedding call is unproven.\n\n\nNext, judge that call. Embed the same rows twice and confirm the vectors match, then hand-pick a few queries whose right answers you already know and see whether the nearest rows agree. Until that passes, we wouldn't call the setup reliable.",
+  "published_at": "2026-12-04T13:40:28+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:c93c3d451940ef77d463aea4fb87867f6bca221188b0f125cf0d9ed5267934be"
+}

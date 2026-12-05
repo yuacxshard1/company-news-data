@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "6976de3f76cb64e256547186e5b4d19051c1ceb88de6ad7ed8de7c9bc42365a8",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/mistral-multimodal-embed-1b-specs-and-features-2026",
+  "canonical_url": "https://www.activepieces.com/blog/mistral-multimodal-embed-1b-specs-and-features-2026",
+  "title": "Mistral Multimodal Embed 1B: Specs and Features (2026)",
+  "summary": "Mistral Multimodal Embed 1B combines image and text embedding capabilities. Review its specifications and consider it for integration into your workflows.",
+  "body_markdown": "## What Activepieces has already shipped for this model\n\n\n**Zero mentions of the model by name** :[Activepieces](https://www.activepieces.com/pieces/mistral-ai) lists a Mistral AI integration, but nothing on its page names Multimodal Embed 1B.\n\n\nFor this model the support isn't shipped as far as we can point to. The chart that follows breaks those same parameters down by component only for the provider, not the model.\n\n\n### The shipped support and its date\n\n\n**With 6 actions and 0 triggers** , the integration is described on the[Activepieces catalog page](https://www.activepieces.com/pieces/mistral-ai) as offering language models for text generation, embeddings and reasoning.\n\n\nThe page shows version 0.5.0, released 2026-10-25. Zero triggers means a workflow can call it but it can never start one.\n\n\nAgainst the other providers,[OpenAI has 19 actions](https://www.activepieces.com/pieces/mistral-ai) , Google[Gemini](https://gemini.google/subscriptions) 11, Anthropic[Claude](https://claude.com/pricing) 3 and Cohere 2.\n\n\nA model this new will not have a dedicated action, and we would not assume the integration's embeddings action exposes it. We have not run the model ourselves.\n\n\n### Connecting it in a workflow today\n\n\nWhen no action exists, the HTTP request step is the fallback: you set the method, URL, headers and body yourself, so no integration update is needed.\n\n\nThe workflow below, which revokes a Square payment-platform token when an instance stops, shows the shape. A trigger feeds one HTTP step set to POST, with an Authorization header and a body, and the run details show both steps passing.\n\n\nSwap in Mistral's embeddings endpoint and your API key, and the structure holds. What follows is the part that matters: feed the step a sample of your own documents and images, and check what comes back before trusting any figure from the maker.",
+  "published_at": "2026-12-04T11:57:28+00:00",
+  "first_seen_at": "2026-12-04T19:04:19.211279+00:00",
+  "content_hash": "sha256:4c384cb905fea85eed3708d1b706929381906e8a51daa9e6ae072e1ec4701098"
+}

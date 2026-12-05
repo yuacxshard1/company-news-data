@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9c165325a284c99420cbd9a4a983ce3573567bf1eb1be316d16454dd28c913d6",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
+  "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+  "summary": "Discover more about what's new at AWS with Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+  "body_markdown": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It gives you accurate, verified answers to networking questions in minutes, at the scale of your entire network, so they can resolve issues faster and prevent future ones.\n\n\nUntil now, AWS Ops Agent answered networking questions by gathering resource configuration by making individual AWS API calls, and correlating with AWS CloudTrail changes, metrics, and logs. With the networking specialist, AWS Ops Agent improves the accuracy, efficiency, and confidence of its reasoning. It does so by applying AWS networking runbooks and best practices learned from real AWS networking incidents, builds a topology of your network ahead of time to answer faster across thousands of Amazon Virtual Private Clouds (Amazon VPCs) across accounts and Regions, and uses automated reasoning to verify paths rather than infer them.\n\n\nYou can ask questions such as:\n\n\n- \"Why did payments slow down after the routing change?\" The specialist uses networking runbooks to find that a firewall had expired idle connections, so requests retried, a cause a route check would miss.\n\n\n- \"Can any of my AWS WAF WebACLs be bypassed?\" The specialist analyzes your network to raise findings for firewall configurations that don't meet AWS best practices and prioritizes them based on Internet reachability.\n\n\n- \"Is my development VPC isolated from my production VPC?\" Automated reasoning checks every path between them and shows where isolation breaks or confirms that it holds, so the answer is verified.\n\n\nAWS Ops Agent for networking is available in preview at no charge in select[AWS Regions](https://docs.aws.amazon.com/network-manager/latest/ops-agent-networking/ops-agent-networking-supported-regions.html) . To get started, add the Networking specialist to your Agent Space in the AWS Ops Agent[console](https://us-east-1.console.aws.amazon.com/aidevops/home?region=us-east-1) .",
+  "published_at": "2026-12-02T15:00:00+00:00",
+  "first_seen_at": "2026-12-04T19:12:07.930025+00:00",
+  "content_hash": "sha256:abf1d15131672f6f044e36384556613a24afd205616cb999328f67a2cdd2548a"
+}
