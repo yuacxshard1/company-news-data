@@ -33,6 +33,16 @@
     {
       "company_key": "yc-notte",
       "company_name": "Notte",
+      "doc_id": "d87c89f6ffaf7bfbf27673568a579bd5d611efd0c041266445859667fdf14af1",
+      "first_seen_at": "2026-12-15T21:20:44.062542+00:00",
+      "published_at": "2026-12-15T00:01:00+00:00",
+      "source_kind": "html",
+      "summary": "Agents running in sandboxes, on smol machines or any other provider, need browsers, and the obvious move is to run Chromium inside the sandbox. We measured what that costs on a smol machine: 20 Chromium browsers filled a 4 GB machine, took all of its CPU and slowed the agent's own work from 0.3 seconds to 40, and most sites blocked them anyway. Notte browsers driven from the same machine left it idle and got through on 79 of 81 page loads, against 7.",
+      "title": "smol machines run the agent, Notte runs the browser"
+    },
+    {
+      "company_key": "yc-notte",
+      "company_name": "Notte",
       "doc_id": "dbd9cb271a8e716e9f5c601bfee2b3ae0b79067c67d058084b06979065b70943",
       "first_seen_at": "2026-12-15T07:08:25.815407+00:00",
       "published_at": "2026-12-12T09:00:00+00:00",

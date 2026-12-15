@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ce27fa53ea60567f5890af304f8640269347c89b43a1b1a017f42290d94d95a8",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/what-is-an-n8n-webhook-setup-auth-and-limits-2026",
+  "canonical_url": "https://www.activepieces.com/blog/what-is-an-n8n-webhook-setup-auth-and-limits-2026",
+  "title": "What Is an n8n Webhook? Setup, Auth and Limits (2026)",
+  "summary": "An n8n webhook creates an HTTP endpoint that triggers workflow runs automatically. You can set one up with proper authentication and understand the limits.",
+  "body_markdown": "## Where n8n webhooks are used in practice\n\n\nWhere an outside system pushes an HTTP request to you and no ready-made n8n trigger exists for it, the Webhook node suits the job. Where one does exist, the native trigger is usually the better pick.\n\n\nThat split decides most of the choices below, and it matters because every webhook you add is another public URL you now have to secure.\n\n\n### Receiving events from SaaS tools\n\n\nWhen something happens in a service, it sends a request, and that is the common case. Stripe posts payment events, GitHub posts pushes and pull request activity, and a form tool posts a submission.\n\n\nEach one needs only a URL to call, so the Webhook node receives it and the workflow carries on from there.\n\n\nBecause these senders choose the payload shape, you inspect the body in a test run first and build against what actually arrives.\n\n\nFor systems with no native n8n integration, the same node also connects them. You can usually configure an internal tool, an older application or a niche vendor product to call a URL, and that's enough to bring it into a workflow.\n\n\nHere the node is often the only practical way in, short of writing a custom node.\n\n\n### Acting as a lightweight API endpoint\n\n\nIt can also work as a small API endpoint. Another service sends a request, the workflow does the work, and a Respond to Webhook node returns a result to the caller.\n\n\nFor a small internal lookup, a button in another application, or a script that needs to start a job, the pattern suits.\n\n\nIt stops suiting you when the endpoint needs strict versioning, heavy traffic or detailed error contracts, because the workflow engine then becomes your API server.\n\n\n### When a native trigger is the better choice\n\n\nUse the Webhook node for systems with no native integration and for a small API endpoint. Use a native trigger for Stripe events, GitHub events, and form submissions from tools n8n supports directly, wherever one exists.\n\n\nWith a native trigger, registration of the subscription is handled for you, and it often manages credentials and signature checks, so there's less to configure and less to leave open.\n\n\nReach for the Webhook node when n8n doesn't support the sender or you need control over the request and response.",
+  "published_at": "2026-12-15T18:15:46+00:00",
+  "first_seen_at": "2026-12-14T22:40:39.099504+00:00",
+  "content_hash": "sha256:754a0a1a88dabd088c08399743e2346ad97a97d8dc0302c3d15be94ecb15c333"
+}

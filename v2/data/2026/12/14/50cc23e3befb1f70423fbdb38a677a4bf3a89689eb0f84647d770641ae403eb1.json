@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "50cc23e3befb1f70423fbdb38a677a4bf3a89689eb0f84647d770641ae403eb1",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/",
+  "title": "Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge",
+  "summary": "Discover more about what's new at AWS with Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge",
+  "body_markdown": "[Amazon Elastic Kubernetes Service (Amazon EKS)](https://aws.amazon.com/eks/) now publishes events to Amazon EventBridge when you create, update, or delete a cluster, and when Amazon EKS updates your cluster’s platform version or automatically upgrades its Kubernetes version. These events help cluster administrators and platform teams monitor cluster changes, alert the right owners, and respond automatically, without polling Amazon EKS APIs.\n\n\nAs part of managing your cluster’s control plane, Amazon EKS regularly rolls out new platform versions with security fixes and enhancements, and automatically upgrades clusters that reach the end of standard or extended support. With these events in EventBridge, you can now track these updates alongside the cluster changes you make. For example, when you troubleshoot an issue, this enables you to see platform version updates and other cluster changes next to your application changes, so you can quickly narrow down the cause. As another example, you can automatically notify your security team when a cluster update changes security settings, such as endpoint access or logging.\n\n\nThese events are available in all commercial AWS Regions and the AWS GovCloud (US) Regions where Amazon EKS is available. Amazon EKS publishes these events automatically to Amazon EventBridge at no additional cost. To get started, create a rule in Amazon EventBridge that matches Amazon EKS events. To learn more, see[Cluster lifecycle events](https://docs.aws.amazon.com/eks/latest/userguide/eks-events-cluster-lifecycle.html) and[Managed update events](https://docs.aws.amazon.com/eks/latest/userguide/eks-events-managed-update.html) in the Amazon EKS User Guide.",
+  "published_at": "2026-12-14T22:30:00+00:00",
+  "first_seen_at": "2026-12-15T21:45:40.420715+00:00",
+  "content_hash": "sha256:915ea11f81c6ba147908d688b6b4b7aef91ed36c3dd401379e6934a33cb4ebb9"
+}
