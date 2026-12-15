@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "6e1c777e747fb1c073708c050bac7a264578fe772f71297c921089cbaecaa2be",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/calendly-to-snowflake-setup-guide-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/calendly-to-snowflake-setup-guide-without-code",
+  "title": "Calendly to Snowflake: Setup Guide Without Code",
+  "summary": "Calendly to Snowflake sync: write booking events to your data warehouse using no-code connectors. Use Activepieces and test with a single booking first.",
+  "body_markdown": "## Building the booking-to-row workflow step by step\n\n\nBuild it in four moves.\n\n\nAuthorize both accounts, point a trigger at new Calendly bookings, map the booking fields into a Snowflake action, then book a real slot and check the row.\n\n\n### Connect both accounts\n\n\nAdd the Calendly connection first and sign in with the account that owns the event types you want to capture, since the connection only sees what that user can see.\n\n\nFor Snowflake, use a dedicated user and role that can write to one target table and nothing else, so a bad mapping can damage only that table.\n\n\nYou don't hire for this flow; you describe it.\n\n\nIn a platform with a built-in chat builder, tell the chat that each new Calendly booking should become a row in your Snowflake table, and it builds and publishes the same flow a builder would have assembled by hand.\n\n\nBecause it is an ordinary flow, it runs under the same RBAC and audit logs as the human-built ones, and every run leaves a trace anyone on the team can read, no certification needed; MoneyGram, Moneypenny, Alan and FundingSocieties run a platform of this kind in production.\n\n\nOpen the chat, describe this one flow, and see what it publishes: a live flow in your account, with a run trace showing exactly what it wrote.\n\n\n### Set the Calendly trigger\n\n\nChoose the trigger the connector lists for a newly created booking, and pick the event type it should watch. Pick it from the list rather than from memory, because a trigger you assume exists won't appear on the canvas.\n\n\nWith the trigger set, load a sample booking so the later steps can see real field names.\n\n\n### Add the Snowflake action and map fields\n\n\nAdd a Snowflake step and choose the action the connector lists for writing data, then select your database, schema, and table.\n\n\nMap each column to a field from the sample booking: invitee name, email, event type, start time, and the booking's unique identifier. Keep that identifier, because it lets you spot a duplicate row later.\n\n\nIf a field you need isn't offered, leave it out of the mapping and send it through a plain HTTP request instead.\n\n\nBook a real slot on your own calendar, run the test, then query the table and compare the row with the booking field by field.\n\n\nCheck the time column in particular, since a timezone mismatch is the most likely quiet error. Publish only after the row matches.",
+  "published_at": "2026-12-15T15:20:54+00:00",
+  "first_seen_at": "2026-12-15T18:26:32.765656+00:00",
+  "content_hash": "sha256:5e5fe23632906b60b3ecb6b754e495be7af5936df0947588a922af8a1e26c2c2"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4dabd0284d1fcecdcf8e1f280b605c240be95f0c5160d77e52b81a7b6ebbde2a",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/hubspot-sage-intacct-integration-guide-for-2026",
+  "canonical_url": "https://www.activepieces.com/blog/hubspot-sage-intacct-integration-guide-for-2026",
+  "title": "HubSpot Sage Intacct Integration Guide for 2026",
+  "summary": "HubSpot Sage Intacct integration connects your CRM with accounting software.",
+  "body_markdown": "## Run HubSpot and Sage Intacct workflows with Activepieces\n\n\nActivepieces runs that customer ID search as an ordinary step in a visual flow, next to any of its 753 integrations, making ID searches available to virtually any workflow scenario, so you don't have to build custom connectors.\n\n\nIt adds open source code, optional self-hosting, and an HTTP escape hatch for anything the connectors don't list. These points were checked on 15 December 2026, so confirm them against the current docs before you commit.\n\n\n### Self-host HubSpot and Sage Intacct automations\n\n\nActivepieces publishes its source code, with the core under the MIT licence, so you can read what a connector does with a customer record before you let it write to your ledger.\n\n\nYou can also run it on your own servers. For a finance team, that means HubSpot deal data and Sage Intacct invoice data pass through infrastructure you control rather than a vendor's cloud.\n\n\nThe cost is that your team now owns uptime, upgrades and backups. If nobody can take that on, the hosted version is the more realistic choice, and a fully managed tool may suit you better than running a server for one integration.\n\n\n### HubSpot and Sage Intacct workflow pricing per run\n\n\nEvery Activepieces plan, including the free one, allows unlimited flows, and a run costs 1 credit however many steps it has.\n\n\nThat matters for this pairing because a safe write usually takes several steps: search for the customer ID, branch on whether it was found, create the customer if not, then post the record.\n\n\nOn a tool that meters steps, each of those checks adds to the bill.\n\n\nHere they don't, so you can keep the search-first pattern on every flow. Branching and AI steps, such as one that tidies a messy company name before the search, sit in the same flow.\n\n\nUse the Custom API Call action to send the request yourself when a HubSpot trigger or Sage Intacct action isn't listed. A webhook trigger receives events HubSpot can send.\n\n\nYou then handle authentication and the payload format, so read the Sage Intacct API documentation first. The gap stops blocking you, but that step is no longer point-and-click.",
+  "published_at": "2026-12-15T15:55:25+00:00",
+  "first_seen_at": "2026-12-15T18:26:32.765656+00:00",
+  "content_hash": "sha256:53050bef5a190b06f83c6e803e3ea55f814a3c867c81a96adc1dd5dbc60d38bf"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "641043dd126008de85a3a848e0ab1862c3388988a2a1b41679d632ee694b5c84",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/snowflake-to-mailchimp-integration-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/snowflake-to-mailchimp-integration-without-code",
+  "title": "Snowflake to Mailchimp Integration Without Code",
+  "summary": "Snowflake to Mailchimp automation runs scheduled queries and converts each row into audience segment updates through no-code platforms like Activepieces.",
+  "body_markdown": "## Frequently asked questions\n\n\nCan I connect Snowflake to Mailchimp without writing SQL? Almost: someone has to write the query once, but nobody needs to write application code.\n\n\nThe query defines who belongs in the audience, so a saved view in Snowflake can hold it and the workflow only reads the view. That means a marketer can change the audience rule without opening the workflow.\n\n\n### How often can the sync run?\n\n\nAs often as the schedule you set, but the practical ceiling is Mailchimp, not Snowflake. Large runs should go in batches of members rather than one call per contact, because single calls are slower and more likely to hit rate limits.\n\n\nOn a Free Mailchimp plan, the audience can hold only so many contacts, so a frequent sync of a big query result will stall at that cap. Start with a daily run on a small result, confirm it finishes cleanly, then tighten the schedule.\n\n\n### Can Mailchimp data flow back into Snowflake?\n\n\nYes, as a second workflow rather than an extension of the first. It reads campaign or member activity from Mailchimp and inserts rows into a Snowflake table.\n\n\nKeep it separate: the outbound flow can then be tested and rerun on its own, and a failure in the return trip never blocks an audience update.\n\n\nCheck first that the Mailchimp data you want is exposed by an available step; if it isn't, the answer to the last question below applies.\n\n\n### Can data connections run self-hosted?\n\n\nYes, it's open source and can run on your own infrastructure. The Snowflake and Mailchimp steps are configured the same way either way.\n\n\nThe practical difference is that you own the upgrades, the uptime and the network path to your warehouse, which matters if Snowflake is restricted to approved addresses.\n\n\n### What if the step I need is not in either integration?\n\n\nUse a generic API call step against Mailchimp's own API to cover the gap. It doesn't need custom code beyond the request details: the endpoint, the method and a JSON body.\n\n\nReach for it only after checking the built-in steps, because a built-in step handles authentication and errors for you, while a hand-built call leaves both to you. For the Snowflake side, a gap usually closes by changing the query rather than the workflow.",
+  "published_at": "2026-12-15T14:09:04+00:00",
+  "first_seen_at": "2026-12-15T18:26:32.765656+00:00",
+  "content_hash": "sha256:7600918c3dcc5d6281a2df433c535e78f325b44805e03623a39820ed374d26a4"
+}

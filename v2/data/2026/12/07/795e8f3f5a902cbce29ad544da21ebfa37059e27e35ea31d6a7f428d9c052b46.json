@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "795e8f3f5a902cbce29ad544da21ebfa37059e27e35ea31d6a7f428d9c052b46",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-buyer-eligibility-events/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-buyer-eligibility-events/",
+  "title": "AWS Marketplace launches Buyer Eligibility Level events for SaaS sellers",
+  "summary": "Discover more about what's new at AWS with AWS Marketplace launches Buyer Eligibility Level events for SaaS sellers",
+  "body_markdown": "AWS Marketplace now sends Buyer Eligibility Level events through Amazon EventBridge to software as a service (SaaS) sellers. When sellers have a better understanding of their customers, they can better protect against bad actors, mitigate transaction risk, or otherwise adjust access controls or service limits as they see fit. Buyer Eligibility Levels give sellers an additional account-level indicator. Sellers can use the level as one input when deciding how much initial access to provide and what service limits, rate limits, or monitoring to apply within their SaaS product.\n\n\nWhen a buyer creates an agreement, AWS Marketplace sends the Purchase Agreement Buyer Eligibility Updated - Manufacturer event. The event includes one of five levels, from lowest to highest: MINIMAL, BASIC, STANDARD, RECOGNIZED, or ESTABLISHED. The level can move up or down over time as AWS collects new information. AWS Marketplace sends another event whenever the level changes. The event is informational and does not block, restrict, or cancel the agreement. The level reflects the information AWS has gathered, not a determination about the buyer's commercial status or business intent.\n\n\nBuyer Eligibility Level events are available at no additional charge to AWS Marketplace SaaS sellers. AWS Marketplace delivers the events to the seller's default event bus in the US East (N. Virginia) Region. To get started, create an EventBridge rule for the event. To learn more, see[Buyer Eligibility Level notifications](https://docs.aws.amazon.com/marketplace/latest/userguide/saas-eventbridge-integration.html#saas-eventbridge-buyer-eligibility) in the AWS Marketplace Seller Guide.",
+  "published_at": "2026-12-07T08:00:00+00:00",
+  "first_seen_at": "2026-12-15T18:27:16.230477+00:00",
+  "content_hash": "sha256:61c5ebdec07724611f7b75b5a91dbdaecb396a8e4815d08a9e26ab85761c23e3"
+}
