@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "10c2207b98e169e513b28480c78c078a0e5ead4b827499c279ee81a245d545c4",
+  "company_key": "zscaler-inc-common-stock",
+  "company_name": "Zscaler Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://www.zscaler.com/blogs/product-insights/staying-course-post-quantum-cryptography-why-cryptographic-agility-matters",
+  "canonical_url": "https://www.zscaler.com/blogs/product-insights/staying-course-post-quantum-cryptography-why-cryptographic-agility-matters",
+  "title": "Staying the Course on Post-Quantum Cryptography: Why Cryptographic Agility Matters",
+  "summary": "What Anthropic’s latest lattice cryptography research means for post-quantum security, PQC migration, and the growing importance of cryptographic agility.",
+  "body_markdown": "## The importance of cryptographic diversity\n\n\nLattice-based cryptography is not the only approach to developing quantum-resistant cryptographic algorithms.\n\n\nNIST selected HQC, a key encapsulation mechanism based on error-correcting codes, for standardization as an alternative to ML-KEM. The two algorithms rely on fundamentally different mathematical foundations.\n\n\nAnthropic’s findings highlight the importance of having multiple standardized cryptographic algorithms based on diverse mathematical foundations. While ML-KEM remains suitable for deployment, accelerating the standardization and adoption of complementary algorithms will improve the resilience of the broader cryptographic ecosystem.\n\n\nZscaler will continue to work with regulators, standards development organizations, the cryptographic research community, and industry peers to evaluate emerging cryptographic algorithms and facilitate their adoption as appropriate.\n\n\n**Zscaler customers using Quantum Shield can seamlessly transition to future quantum-resistant algorithms within the service without requiring hardware replacement.**\n\n\nOur customers have invested in quantum resilience, not in specific cryptographic algorithms.\n\n\nAuthentication presents a separate and potentially more complex challenge. While organizations should continue their efforts to adopt ML-DSA for post-quantum digital signatures, the industry will keep exploring alternative digital signature schemes that meet not only security requirements but also the demanding computational and communication requirements of modern interactive protocols. Together with the broader industry, Zscaler will explore these alternatives, including ongoing research into KEM-based authentication mechanisms that could reduce reliance on digital signatures in secure communication protocols.\n\n\nZscaler’s substantial investment in preparing protocols, software libraries, and infrastructure for post-quantum cryptography will help accelerate the adoption of future cryptographic algorithms.",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "first_seen_at": "2026-12-15T03:30:03.350414+00:00",
+  "content_hash": "sha256:34c230d1f6f325b2c603425d1df45e70888da318f3e525bc793684b474b7a478"
+}

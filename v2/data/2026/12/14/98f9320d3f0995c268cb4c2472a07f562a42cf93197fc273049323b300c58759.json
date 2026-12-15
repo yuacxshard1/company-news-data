@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "98f9320d3f0995c268cb4c2472a07f562a42cf93197fc273049323b300c58759",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+  "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+  "summary": "Discover more about what's new at AWS with Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+  "body_markdown": "[Amazon Cognito](https://aws.amazon.com/cognito/) now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI agents, and microservices. Previously, you had to choose between an older version of the SDK, which doesn't support recent Amazon Cognito features, the AWS SDK, which requires you to call each API operation and manage tokens yourself, or AWS Amplify, which requires the Amplify framework.\n\n\nVersion 10 supports passkeys, choice-based authentication, email one-time passwords, multi-factor authentication with authenticator apps, and failover between multi-Region replicas. It also runs on servers with app clients that use a client secret, so a server-rendered web app can sign users in and keep their sessions in secure cookies.\n\n\nWhen you upgrade from version 6, your users stay signed in because the new SDK reads the sessions that version 6 stored. The new SDK has no dependency on the AWS SDK or Amplify, and its method names follow Amplify JavaScript v6, which makes it easier to move code written for Amplify. You can install the SDK from npm and use it with user pools in all[AWS Regions](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) where Amazon Cognito is available. To learn more, see[Amazon Cognito Identity SDK for JavaScript](https://github.com/aws/amazon-cognito-identity-js) on GitHub.",
+  "published_at": "2026-12-14T19:00:00+00:00",
+  "first_seen_at": "2026-12-15T05:31:44.465097+00:00",
+  "content_hash": "sha256:3e365b94042347869369f472ba22c98114a8a2938ff6df0ac86eb0783e71f71f"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "6554aebb61f613f24826ab00e3ee48c2b999cb2dffc470f85f0e8234c8d0d391",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+  "title": "AWS Network Firewall adds logical operators for container attribute filters",
+  "summary": "Discover more about what's new at AWS with AWS Network Firewall adds logical operators for container attribute filters",
+  "body_markdown": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so you needed a separate container association for each label combination. With OR and NOT, you can put several conditions in one container association.\n\n\nLogical operators let you write rules the way you think about your workloads. For example, \\`app=payments OR app=checkout\\` applies one policy to two related applications, and \\`!sys:cluster\\` excludes system workloads from a rule. This means you need far fewer container associations, firewall policies are simpler to manage, and coverage stays consistent as your container environments grow. You can also use logical operators with wildcard patterns, such as \\`app=payments-*\\`, to cover even more workloads with a single filter.\n\n\nLogical operators for container attribute filters are available in all AWS Regions where AWS Network Firewall supports container attribute-based inspection. For a full list of supported Regions, see the[AWS Region Table](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) .\n\n\nTo learn more, see the[AWS Network Firewall Developer Guide](https://docs.aws.amazon.com/network-firewall/latest/developerguide/container-associations.html) and the[AWS Network Firewall product page](https://aws.amazon.com/network-firewall/) .",
+  "published_at": "2026-12-14T08:00:00+00:00",
+  "first_seen_at": "2026-12-15T05:31:44.465097+00:00",
+  "content_hash": "sha256:a4ed9d4f647f7ee510418481a7f7a2ef7b4f5dc1c127ce41a99ad5b48127700c"
+}

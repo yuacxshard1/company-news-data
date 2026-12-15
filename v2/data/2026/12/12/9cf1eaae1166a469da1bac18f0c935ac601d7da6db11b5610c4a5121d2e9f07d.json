@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9cf1eaae1166a469da1bac18f0c935ac601d7da6db11b5610c4a5121d2e9f07d",
+  "company_key": "yc-promptless",
+  "company_name": "Promptless",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://promptless.ai/blog/product-updates/screenshots-with-your-agent",
+  "canonical_url": "https://promptless.ai/blog/product-updates/screenshots-with-your-agent/",
+  "title": "Your coding agent can now keep your docs screenshots current",
+  "summary": "Connect Claude Code, Codex, or another coding agent to Promptless. It checks your docs screenshots against your product and sends Promptless the new ones.",
+  "body_markdown": "# Your coding agent can now keep your docs screenshots current\n\n\n[← Back to Blog](https://promptless.ai/blog)\n\n\nPromptless keeps docs screenshots current by signing in to your product with a test account. Some products it can’t reach. They sit behind SSO, run on premises, or need test data that only your team has. For those, your coding agent can now take the screenshots.\n\n\n## How it works\n\n\nSection titled “How it works”\n\n\nYour agent runs where your product runs. It connects to the Promptless MCP server, asks which docs screenshots are due for a check, and compares each one with the product. It records whether each image matches. When you ask it to replace the ones that are out of date, it uploads a new capture for each.\n\n\nPromptless keeps the record: every docs image, the pages that embed it, and each check. It crops the new capture, puts it in your docs, and opens a suggestion for you to review. Promptless never signs in to your product. It receives only the screenshots and notes that your agent sends.\n\n\nA check that matches stays valid for 90 days, or until the image changes. If your policy allows only screenshot work, connect the agent to a URL that has only the screenshot tools and the tool that contacts support.\n\n\n*We regularly share actionable insights grounded in research, experiments, and real-world product learnings. Subscribe to get future posts in your inbox.*\n\n\n## Get started\n\n\nSection titled “Get started”\n\n\nAdd the Promptless MCP server to Claude Code:\n\n\nTerminal window\n\n\n```text\nclaude     mcp     add     --transport     http     promptless     https://api.gopromptless.ai/mcp\n```\n\n\nTo sign in, run` /mcp` and select **promptless** . Then start a new conversation and ask, “Check the docs screenshots that are due, and replace any that are out of date.” The[setup guide](https://promptless.ai/docs/for-docs/automate/screenshots-with-your-agent) covers Codex, the screenshot-only URL, and capture limits.\n\n\n## More from the blog\n\n\n- [Load your term base, and Promptless checks every suggestion against it](https://promptless.ai/blog/product-updates/term-base) Product Updates\n\n\n- [Your agents can now look up who's who](https://promptless.ai/blog/product-updates/whos-who-for-agents) Product Updates\n\n\n- [Say what your docs are for, in a report leadership reads](https://promptless.ai/blog/product-updates/docs-goals) Product Updates\n\n\n[← Back to Blog](https://promptless.ai/blog)",
+  "published_at": "2026-12-12T00:00:00+00:00",
+  "first_seen_at": "2026-12-15T03:25:41.852962+00:00",
+  "content_hash": "sha256:bde5d85bf21eb1d5dec2517d14985ad944fade36fe5167763c8e25be9563e14f"
+}

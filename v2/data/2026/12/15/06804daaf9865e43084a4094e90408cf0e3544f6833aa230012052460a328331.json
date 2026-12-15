@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "06804daaf9865e43084a4094e90408cf0e3544f6833aa230012052460a328331",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/google-calendar-microsoft-teams-integration-how-to-sync",
+  "canonical_url": "https://www.activepieces.com/blog/google-calendar-microsoft-teams-integration-how-to-sync",
+  "title": "Google Calendar Microsoft Teams Integration: How to Sync",
+  "summary": "Google Calendar Microsoft Teams integration automatically displays calendar events in Teams. You'll know how to build this connection using workflow tools.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Is there a native Google Calendar integration inside Microsoft Teams?\n\n\nPartly. Microsoft's Teams add-on for Google Calendar covers meeting links, and calendar sharing covers a shared view, as described above.\n\n\nFor channel posts and custom triggers, this flow doesn't depend on a native bridge: you connect both apps through the builder's own Google Calendar and Teams connectors, so the logic lives in one place.\n\n\nNative add-ins are built for their own narrow purpose, so they won't give you the custom trigger and action pairing you set up on Monday. If a meeting link is all you need, they may be the simpler choice.\n\n\n### Can I connect a personal Google account to a work Teams account?\n\n\nYes, in most setups, because each connector authorises its own account separately. Your Google connection signs in with the Google account that owns the calendar, and your Teams connection signs in with your work login.\n\n\nThe usual obstacle is on the Microsoft side: if your organisation's admin restricts consent for third-party apps, you may need them to approve the connection before the Teams step will authorise.\n\n\n### Does the workflow run when my computer is off?\n\n\nYes, if the builder is hosted in the cloud, since the flow runs on the provider's servers and your laptop plays no part once it's published. Draft and test it from anywhere, then switch it on and leave it.\n\n\n### Can I self-host this workflow?\n\n\nIt depends on the builder you chose, not on the workflow itself. Some automation builders ship a version you can run on your own server, and others are cloud-only.\n\n\n### What if the step I need isn't available in the connector?\n\n\nAdd an HTTP request step that calls the app's own API directly. Connectors only expose the triggers and actions their makers chose to ship, but the underlying service usually offers more through its API.\n\n\nYou supply the endpoint, the method, the authentication and the body, and the step behaves like any other in the flow.\n\n\nYou don't have to write that step yourself, because an AI builder can draft it from a plain description, including the URL and the JSON payload, which saves you reading the API reference line by line.\n\n\nTest it on a single event first and check the response before you let it run unattended.",
+  "published_at": "2026-12-15T00:42:16+00:00",
+  "first_seen_at": "2026-12-15T05:31:34.530058+00:00",
+  "content_hash": "sha256:726cae411f5b69dffbba3b466996a925bd339139d1cc3934f8e4e040e416c0b3"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ccc93d8fd08ad75bc3bfd5d5b7e51af115652434bdec876b6a2479a6782aae83",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/service-now-webhook-how-to-set-it-up-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/service-now-webhook-how-to-set-it-up-2026-guide",
+  "title": "Service Now Webhook: How to Set It Up (2026 Guide)",
+  "summary": "Service now webhook configuration differs by direction: outbound uses Business Rules, inbound uses REST APIs. Choose which approach fits your needs.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Does ServiceNow have a built-in webhook feature?\n\n\nNot under that name; a webhook is built from one of two routes. For outbound events, a Business Rule fires a REST Message when a record changes. For inbound events, you expose a Scripted REST API for the sender to call.\n\n\nThe Table API can stand in for the inbound route when the sender only needs to create or update records, since it doesn't need a custom endpoint.\n\n\n### Can I send a ServiceNow webhook without writing a script?\n\n\nYes, for the outbound route. Flow Designer can trigger on a record change and call a REST Message you have already defined, so the trigger doesn't need a Business Rule script. Which steps are available depends on your licence.\n\n\nInbound, the Table API works without scripting, but a Scripted REST API is the route when you need to shape the payload yourself.\n\n\n### How do I secure a ServiceNow webhook?\n\n\nUse HTTPS everywhere and give each direction its own least-privilege credentials. Inbound, create a dedicated integration user with only the roles the endpoint needs, and authenticate with OAuth or basic auth. Add ACLs on the Scripted REST API so a valid login alone isn't enough.\n\n\nOutbound, keep secrets in a credential record rather than in the script.\n\n\nIf the receiver verifies signatures, compute the signature in your script, because ServiceNow doesn't add one for you. Rate limit rules can cap inbound traffic, and the limit is one you set, so check what your instance has configured rather than assuming a default.\n\n\n### Why does my ServiceNow webhook fire twice?\n\n\nUsually the Business Rule runs on both insert and update, or the record is updated more than once in a single transaction.\n\n\nNarrow the condition to the field change you care about, and pick the timing deliberately: an async rule runs after the transaction commits, so it sees the final state.\n\n\nAlso send the record's` sys_id` or a change identifier so the receiver can discard duplicates. ServiceNow doesn't retry on its own, so a repeat from a sender is more likely your own rule than a retry.\n\n\n### Does a ServiceNow webhook work on a personal developer instance?\n\n\nYes, both routes work on a personal developer instance, and it's a good place to test. Outbound calls reach any public HTTPS endpoint, and inbound calls hit the instance's public URL.\n\n\nA MID Server is only needed when the receiver sits inside a private network that the instance can't reach directly. **An idle personal instance can hibernate** , so wake it before expecting an inbound call to land.",
+  "published_at": "2026-12-15T01:59:39+00:00",
+  "first_seen_at": "2026-12-15T05:31:34.530058+00:00",
+  "content_hash": "sha256:6e719ca0f1c0088bf179a74b77c9807104ceb339acedf26400fba086b1a0644f"
+}

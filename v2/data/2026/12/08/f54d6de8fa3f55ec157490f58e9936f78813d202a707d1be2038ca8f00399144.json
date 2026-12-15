@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f54d6de8fa3f55ec157490f58e9936f78813d202a707d1be2038ca8f00399144",
+  "company_key": "yc-mastra",
+  "company_name": "Mastra",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://mastra.ai/blog/introducing-static-outbound-ips",
+  "canonical_url": "https://mastra.ai/blog/introducing-static-outbound-ips",
+  "title": "Introducing Static Outbound IPs for Mastra Platform",
+  "summary": "Control which parts of your infrastructure Mastra can access.",
+  "body_markdown": "Mastra Enterprise customers can now give their deployed projects a dedicated set of static outbound IP addresses. Add them to your allow lists to decide which parts of your infrastructure Mastra can access.\n\n\nYour browser does not support the video tag.A workflow, tool, and agent in a Mastra project each send a request through the project's three outbound IPs to ACME's infrastructure, where Orders API and Postgres accept the IPs on their allowlists and return 200 OK, and Payroll rejects the agent's request with 403 Forbidden.\n\n\nAgentic applications are most useful when they can reach real systems: an orders API, a customer database, a CRM. Those systems usually sit behind a firewall, and security teams decide what gets access by allowlisting IP addresses.\n\n\n## How static outbound IPs work\n\n\nEach Mastra project gets its own set of **three IPv4 addresses** in one region. The set **ONLY** belongs to your project, and won't change between deploys.\n\n\nEvery request your agents, workflows, and tools make will use one of these addresses. Staging, production, and any other environments in the project share the same set. New environments aren't added automatically and will need to be added to the set by the Mastra team.\n\n\nStatic IPs control network access only. Keep your existing authentication and permissions in place to control what Mastra can do once it's connected.\n\n\nConfigure allowlists for each of your internal services, for example:\n\n\n### Postgres\n\n\npg_hba.conf\n\n\n```text\nhostssl  orders  mastra  203.0.113.10/32  scram-sha-256\nhostssl  orders  mastra  203.0.113.11/32  scram-sha-256\nhostssl  orders  mastra  203.0.113.12/32  scram-sha-256\n```\n\n\n### nginx API\n\n\nnginx.conf\n\n\n```text\nlocation /orders/ {\nallow 203.0.113.10;\nallow 203.0.113.11;\nallow 203.0.113.12;\ndeny all;\n}\n```\n\n\n## Connect to AWS without stored keys\n\n\nStatic outbound IPs often go hand in hand with[AWS OIDC](https://mastra.ai/pricing) , another Mastra Enterprise feature. Instead of storing long-lived AWS access keys as environment variables, your deployed project assumes an IAM role in your own AWS account. You control what that role can access, and there are no keys to rotate or leak.\n\n\n## Get set up\n\n\nStatic outbound IPs are part of Mastra Enterprise and are set up for you by the Mastra team:\n\n\n1. Book a call and tell us which region you'd like the IP configured.\n2. We'll send you the IP addresses, and OIDC details if you need them.\n3. Add all three IP addresses to your allowlists.\n4. Let us know when you add a new environment.\n\n\n## Book a call\n\n\nTo start using static outbound IPs,[book a call](https://calendly.com/josh-mastra/static-outbound-ips?month=2026-12) with our Enterprise team and we'll get you set up.",
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "first_seen_at": "2026-12-15T01:11:48.763439+00:00",
+  "content_hash": "sha256:0dd5b075c0ce4643b191a9c79ac11e03002a5dbe4dc44fb02829f413c12d85f2"
+}

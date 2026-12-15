@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8e764a12abeb21a40cf8c0832a22ed44faa92196ec7844f7ee45c62968462b11",
+  "company_key": "yc-flycode",
+  "company_name": "FlyCode",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.flycode.com/blog/mastercard-merchant-advice-codes",
+  "canonical_url": "https://www.flycode.com/blog/mastercard-merchant-advice-codes",
+  "title": "Mastercard Merchant Advice Codes: What Each Code Means and When to Retry",
+  "summary": "Mastercard issuers send a Merchant Advice Code with many declines to say whether and when to retry. Here is what each code means for subscription billing and how to act on it.",
+  "body_markdown": "When a Mastercard payment is declined, the response code says what went wrong. The Merchant Advice Code (MAC) says what to do next. For subscription businesses that retry failed renewals, it is the most direct guidance an issuer gives, and ignoring it costs fees and approval rate.\n\n\n## The codes that matter for recurring payments\n\n\n-\n\n\n**01, new account information available:** the issuer has updated details for this card. Fetch them through Mastercard’s account updater or a network token before charging again, instead of retrying the old credential.\n\n\n-\n\n\n**02, try again later:** a temporary condition. A retry can work, just not straight away.\n\n\n-\n\n\n**03, do not try again:** the issuer will not approve this credential. Stop retrying it and ask the customer for another payment method.\n\n\n-\n\n\n**21, payment cancellation:** the cardholder cancelled the recurring payment with their bank. Stop charging and treat it as a cancellation, not a failure to recover.\n\n\n-\n\n\n**24 to 30, retry after a set wait:** 24 means retry after 1 hour, 25 after 24 hours, 26 after 2 days, 27 after 4 days, 28 after 6 days, 29 after 8 days and 30 after 10 days. Issuers mostly send these with insufficient funds declines, and the wait is the issuer telling you when the money is more likely to be there.\n\n\n## Why the codes come with fees\n\n\nMastercard counts declines per card under its Transaction Processing Excellence program. More than 10 declines on one card in 24 hours, or 35 in 30 days, draws excessive-attempt fees, and retrying after a do-not-retry code can draw a fee of its own. The fees are billed to your acquirer and passed on to you.\n\n\n## How to use advice codes in a retry strategy\n\n\n-\n\n\nRead the advice code on every Mastercard decline, not just the response code.\n\n\n-\n\n\nStop all retries on 03 and 21, and send the customer to update their payment method.\n\n\n-\n\n\nRespect the wait on 24 to 30. A retry before the stated time is wasted and still counts toward the limits.\n\n\n-\n\n\nCount attempts per card across every system that can retry: your processor, your billing platform and any recovery tool.\n\n\nFlyCode reads Merchant Advice Codes on every Mastercard decline and counts attempts per card across your stack. Its per-merchant models are trained on Mastercard network data through our partnership with Mastercard, so they place retries where the issuer is likely to approve.[See how FlyCode works with Mastercard](https://www.flycode.com/mastercard)",
+  "published_at": "2026-12-13T00:00:00+00:00",
+  "first_seen_at": "2026-12-15T03:13:48.194270+00:00",
+  "content_hash": "sha256:53108fa81c659119506a57f51853ac25c6c30f6337d8d865b2f231ef4cf12636"
+}

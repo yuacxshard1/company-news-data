@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "22e6460a79bba7b795cc0fefb5e4b86e409e43cb16a737acc94241614733de19",
+  "company_key": "yc-supabase",
+  "company_name": "Supabase",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://supabase.com/changelog/supabase-terraform-provider-beta",
+  "canonical_url": "https://supabase.com/changelog/supabase-terraform-provider-beta",
+  "title": "[Beta] Supabase Terraform provider",
+  "summary": "[Beta] Supabase Terraform provider",
+  "body_markdown": "## What's new\n\n\nThe Supabase Terraform provider is now maintained by the Supabase SDK team, and it is in Beta. v1.12.0 is the first feature release published under Supabase ownership.\n\n\nThe provider lets you manage Supabase projects, settings, branches, API keys, and Edge Functions as code. Community contributors built it and have kept it going since v1.0.0 in February 2024. Thank you to everyone who wrote code, filed issues, and reviewed pull requests.\n\n\n## What Beta means\n\n\nThe provider keeps its 1.x version numbers and its history of more than 20 releases. Beta describes the level of support and quality from here on.\n\n\n- Nothing breaks. The Registry address (` supabase/supabase` ) and the repository stay the same, and existing configurations keep working unchanged.\n- We are working to make the provider more stable. We plan to ship breaking changes only in the next major version.\n- The next major version is the one we will call General Availability. We don't have a date to share yet.\n- Report bugs and ask questions in[GitHub issues](https://github.com/supabase/terraform-provider-supabase/issues) .\n- We still accept contributions. While we do foundational work, reviews may be slow. Open an issue first so we can talk through the change before you open a pull request.\n\n\n## How to use it\n\n\nTo pick up v1.12.0, set your version constraint to` ~> 1.12` and upgrade the provider in your lock file:\n\n\n`\n_10\n\n\nterraform {\n\n\n_10\n\n\nrequired_providers {\n\n\n_10\n\n\nsupabase = {\n\n\n_10\n\n\nsource = \"supabase/supabase\"\n\n\n_10\n\n\nversion = \"~> 1.12\"\n\n\n_10\n\n\n}\n\n\n_10\n\n\n}\n\n\n_10\n\n\n}\n\n\n`\n\n\n`\n_10\n\n\nterraform init -upgrade\n\n\n`\n\n\nSee the[provider documentation](https://registry.terraform.io/providers/supabase/supabase/latest/docs) for every resource and data source. v1.12.0 also includes fixes and improvements. The[release notes](https://github.com/supabase/terraform-provider-supabase/releases/tag/v1.12.0) list them.",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "first_seen_at": "2026-12-15T03:46:18.352453+00:00",
+  "content_hash": "sha256:3278d03649fe2e489544a3f3b63cc1aac17f3c748830995b9239fdd678e63592"
+}

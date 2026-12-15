@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "7d722449d17d9332abb1a38beb3cda913ce9d42141f236cb3fbbcb9c929c3cc8",
+  "company_key": "yc-iomete",
+  "company_name": "IOMETE",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://iomete.com/resources/blog/kubernetes-lakehouse-component-ownership",
+  "canonical_url": "https://iomete.com/resources/blog/kubernetes-lakehouse-component-ownership",
+  "title": "Who Runs What in an IOMETE Kubernetes-Native Lakehouse?",
+  "summary": "Trace an order from source to BI in a Kubernetes-native lakehouse. See what IOMETE packages, what you supply, and which OpenShift versions it has tested.",
+  "body_markdown": "FAQ\n\n\n## Frequently asked questions\n\n\nQuestion not covered here?[Talk to a data architect](https://iomete.com/contact-us?ref=faq&cta=faq-contact)\n\n\n###\n\n\nStart with a cluster that has capacity for the workload, reachable object storage, and a database for platform metadata.\n\n\nFor a self-hosted IOMETE deployment, you supply Kubernetes, object storage, and PostgreSQL. Name an operator for each and test recovery before the first production load.\n\n\n###\n\n\nA supported version range tells you which releases qualify; a validation record names a combination that was tested together.\n\n\nFor example, the IOMETE guide lists OpenShift 4.18 and later as supported and names OpenShift 4.22 with Operator 1.0.0 as validated. Compare those versions with your planned installation.\n\n\n###\n\n\nFirst check whether the application is still queued or its driver pod already exists and is waiting for a node.\n\n\nFor a queued application, inspect priorities and available resources in the IOMETE Job Orchestrator. For a pending driver pod, check Kubernetes scheduling events and node placement constraints.",
+  "published_at": "2026-11-26T00:00:00+00:00",
+  "first_seen_at": "2026-12-15T03:34:10.672090+00:00",
+  "content_hash": "sha256:aca89e806072b02f2aa06346061f1c691dc716a95dfd69805c67a72fa5509693"
+}

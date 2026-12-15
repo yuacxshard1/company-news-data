@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2323b67697f5c0db0d9849c45b74b227f495580a33eb97ac88dbadbd34a102a0",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+  "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+  "summary": "Discover more about what's new at AWS with Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+  "body_markdown": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs as a blue/green deployment in Amazon Managed Service for Apache Flink. A new job is prepared on new infrastructure while your current job keeps processing data. Your current job then stops and hands its state to the new job, which picks up where the current job left off with the same processing semantics, including exactly-once.\n\n\nThe reduced downtime applies automatically to applications running Flink version 2.2 and later on Amazon Managed Service for Apache Flink, and requires no changes to your application code or configuration. It is available in all AWS Regions where Amazon Managed Service for Apache Flink is available.\n\n\nTo learn more, see the Amazon Managed Service for Apache Flink[Developer Guide](https://docs.aws.amazon.com/managed-flink/latest/java/what-is.html) .",
+  "published_at": "2026-12-14T22:31:00+00:00",
+  "first_seen_at": "2026-12-15T05:31:44.465097+00:00",
+  "content_hash": "sha256:83add1b170146371f1b8ec9c66ac19d292541b6789c3fd7179e87a29a1e43626"
+}

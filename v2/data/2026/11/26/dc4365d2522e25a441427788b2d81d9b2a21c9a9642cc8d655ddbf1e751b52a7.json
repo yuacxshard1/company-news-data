@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "dc4365d2522e25a441427788b2d81d9b2a21c9a9642cc8d655ddbf1e751b52a7",
+  "company_key": "yc-iomete",
+  "company_name": "IOMETE",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://iomete.com/resources/blog/iomete-iceberg-rest-catalog-interoperability",
+  "canonical_url": "https://iomete.com/resources/blog/iomete-iceberg-rest-catalog-interoperability",
+  "title": "Choosing and Testing an Apache Iceberg Catalog in IOMETE",
+  "summary": "Choose an Apache Iceberg catalog in IOMETE. Trace metadata and storage, compare managed and external catalogs, and test reads and writes from a second engine.",
+  "body_markdown": "FAQ\n\n\n## Frequently asked questions\n\n\nQuestion not covered here?[Talk to a data architect](https://iomete.com/contact-us?ref=faq&cta=faq-contact)\n\n\n###\n\n\nThe rows live in data files, so backing up the catalog database alone won't recover the table.\n\n\nFor an IOMETE managed REST catalog, protect both the warehouse objects, including Iceberg metadata files, and the catalog state in PostgreSQL. Test that a restored catalog points to files you can still read.\n\n\n###\n\n\nHave both clusters commit through one authoritative catalog, rather than registering the same table independently in two catalogs.\n\n\nWith the IOMETE managed REST catalog, each cluster needs compatible clients, table permissions, and access to the warehouse. Append a row from each cluster and check that a fresh read sees both commits.\n\n\n###\n\n\nChoose a catalog with a supported external interface for the engines and operations you need.\n\n\nIOMETE documents external reads and writes through its managed Iceberg REST catalog. Its multi-format Enterprise Catalog is still in preview for internal workloads; don't assume it exposes the same interface.\n\n\n###\n\n\nListing a table tests catalog access; reading its rows also requires access to the data files in storage.\n\n\nAn external engine using the IOMETE REST catalog must reach the warehouse endpoint with suitable storage permissions. Test a row read with the intended identity before testing a write.",
+  "published_at": "2026-11-26T00:00:00+00:00",
+  "first_seen_at": "2026-12-15T03:34:10.672090+00:00",
+  "content_hash": "sha256:88cacda226d8e09e241946502bea5163590773848a5ad72d226e80cb04cfe242"
+}

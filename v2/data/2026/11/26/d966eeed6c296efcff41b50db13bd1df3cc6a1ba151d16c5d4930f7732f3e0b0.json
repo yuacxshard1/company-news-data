@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d966eeed6c296efcff41b50db13bd1df3cc6a1ba151d16c5d4930f7732f3e0b0",
+  "company_key": "yc-iomete",
+  "company_name": "IOMETE",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://iomete.com/resources/blog/query-federation-or-iceberg-ingestion",
+  "canonical_url": "https://iomete.com/resources/blog/query-federation-or-iceberg-ingestion",
+  "title": "Query Federation or Iceberg Ingestion for a Shared Report?",
+  "summary": "Choose between query federation and Iceberg ingestion for a reporting workload. Compare two SQL paths and test freshness, source load, access, and availability.",
+  "body_markdown": "FAQ\n\n\n## Frequently asked questions\n\n\nQuestion not covered here?[Talk to a data architect](https://iomete.com/contact-us?ref=faq&cta=faq-contact)\n\n\n###\n\n\nUse a copy when repeated reads strain the source or the dashboard must survive a source outage, provided the last refresh is recent enough.\n\n\nYou can compare those paths in IOMETE using a JDBC proxy and an Iceberg table loaded from the same rows. Measure source load and data age alongside query time.\n\n\n###\n\n\nA cross-catalog join identifies tables in different catalogs; the connector for each table determines where the rows come from.\n\n\nIn IOMETE, a join between two Iceberg tables reads their data files, whereas a join to a JDBC proxy reads the connected database. Check each input before estimating source load.\n\n\n###\n\n\nYou can remove that dependency if direct queries reproduce the report's results, freshness, and access controls.\n\n\nFor an IOMETE JDBC proxy, check which identity the source database sees, then run the report as both an allowed and a restricted user. Matching totals alone won't reveal a permissions mismatch.",
+  "published_at": "2026-11-26T00:00:00+00:00",
+  "first_seen_at": "2026-12-15T03:34:10.672090+00:00",
+  "content_hash": "sha256:48f6a126b7fb281c8bbd8c3beb8945f75ed85fce5dd7f5b8c77210317c4c6929"
+}

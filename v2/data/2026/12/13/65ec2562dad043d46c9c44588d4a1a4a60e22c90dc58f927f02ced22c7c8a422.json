@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "65ec2562dad043d46c9c44588d4a1a4a60e22c90dc58f927f02ced22c7c8a422",
+  "company_key": "yc-flycode",
+  "company_name": "FlyCode",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.flycode.com/blog/card-credential-updates-account-updater-network-tokens",
+  "canonical_url": "https://www.flycode.com/blog/card-credential-updates-account-updater-network-tokens",
+  "title": "Visa Account Updater, Mastercard ABU and Network Tokens for Subscriptions",
+  "summary": "When a customer gets a new card, the old details start to decline. Account updaters and network tokens let the networks pass the new details to you, so the renewal goes through without asking the customer.",
+  "body_markdown": "Cards get replaced all the time: a lost card, a bank moving customers to a new card program, fraud on the account. Each replacement can turn a working subscription into a failed renewal unless the merchant learns the new details. Visa and Mastercard both run services that pass updated credentials to merchants.\n\n\n## Visa Account Updater\n\n\nVisa Account Updater (VAU) lets merchants, through their acquirer or processor, check stored Visa cards for updated account numbers and status. Participating issuers report changes, and the merchant gets the new details or a notice that the account is closed.\n\n\n## Mastercard Automatic Billing Updater\n\n\nMastercard Automatic Billing Updater (ABU) does the same for Mastercard. When a decline comes back with Merchant Advice Code 01, Mastercard is telling you new account information is available, so fetch it before charging again.[More on Merchant Advice Codes](https://www.flycode.com/blog/mastercard-merchant-advice-codes)\n\n\n## Network tokens\n\n\nA network token stands in for the card number and is issued by the network itself. When the card behind it is replaced, the network can keep the token working, so the merchant keeps charging the same token. Many processors, including Stripe, can use network tokens for stored cards.\n\n\n## Where updates stop\n\n\nUpdaters and tokens fix one cause of failure: outdated card details. They do nothing for insufficient funds, which is often 50 to 70 percent of failed subscription payments, or for generic declines. Those need retries placed at the right time, inside the network rules.\n\n\nFlyCode recovers those failures with per-merchant models trained on Visa and Mastercard network data.[See the 2026 recovery benchmark](https://www.flycode.com/benchmarks/the-state-of-failed-payment-recovery-in-2026-benchmarks)",
+  "published_at": "2026-12-13T00:00:00+00:00",
+  "first_seen_at": "2026-12-15T03:13:48.194270+00:00",
+  "content_hash": "sha256:47a4d0971bd69bc21d877e7935765cd7efc3a14957d3a9c975deb15be1aad5c2"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "5c0953fe5335a539bd54e438c80ea306e018bac2658937f48495aecdf6fa74c0",
+  "company_key": "yc-superagent",
+  "company_name": "Superagent",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.superagent.sh/blog/introducing-site-guard",
+  "canonical_url": "https://www.superagent.sh/blog/introducing-site-guard",
+  "title": "Introducing Site Guard",
+  "summary": "Meet Site Guard. It deploys decoys to catch AI agents probing your web app and lets you block follow-up requests through your existing Cloudflare connection.",
+  "body_markdown": "An adversarial AI agent can sign up for your app like any customer, then try to break in and steal customer data or secrets. Your first clue might be a fake signup that leaves an alert in your inbox and an account to clean up. Then the request logs fill up, and it's hard to tell how far someone got.\n\n\n## How hackers are using AI agents to attack\n\n\nAttackers are using AI tools like ARTEX and Cairn to automate parts of an intrusion.[Google Threat Intelligence has seen multiple groups use ARTEX](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks) , including in cases involving data theft and extortion. In October 2026,[CrowdStrike tracked a campaign](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/) that used ARTEX against more than 200 organizations. Over 11 days, CrowdStrike saw attacks from a single system running ARTEX against organizations in at least 14 countries.\n\n\n[Palo Alto Networks' Unit 42 tracked attackers using Cairn](https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/) in 25 operations against at least 19 organizations in August and September 2026. Unit 42 confirmed unauthorized access or data retrieval at 10 of those organizations.\n\n\nWhile a developer is piecing together what one visitor tried, the same operator can have agents probing other apps. The CISO needs to find out whether customer data was exposed, and customers still need to be able to sign in and use the service.\n\n\n## Why we built Site Guard\n\n\nWe built[Site Guard](https://www.superagent.sh/products/site-guard) to plant decoys hackers look for, like fake admin pages. Regular visitors have no reason to open them. When someone takes the bait, you can block them at Cloudflare's edge.\n\n\nUse your existing Cloudflare DNS and[start in Shadow mode](https://www.superagent.sh/docs/products/site-guard) to preview who would be blocked.",
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "first_seen_at": "2026-12-15T03:51:36.718221+00:00",
+  "content_hash": "sha256:02246607c555d62561c802490104fef2426024b0d1c31bcf7563a4407debbf0e"
+}
