@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a6769f9196df1197fb33b27b6b2726c7010938b26d6fe76c65cccdd2d84c3370",
+  "company_key": "yc-decentro",
+  "company_name": "Decentro",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://docs.decentro.tech/changelog/flow-release-notes-version-398",
+  "canonical_url": "https://docs.decentro.tech/changelog/flow-release-notes-version-398",
+  "title": "Flow Release Notes | Version 3.9.8",
+  "summary": "Release Notes : UPI AutoPay | Automatic re-presentation now available for Daily mandates Deployment Date : 10th Nov’2026 Daily frequency mandates can now use re-presentation, both auto and manual. Earlier daily frequency mandates were kept outside of this functionality but now we have added the dail…",
+  "body_markdown": "[Back to All](https://docs.decentro.tech/changelog)\n\n\n##\n\n\nRelease Notes : UPI AutoPay | Automatic re-presentation now available for Daily mandates\n\n\n###\n\n\nDeployment Date : 10th Nov’2026\n\n\nDaily frequency mandates can now use re-presentation, both auto and manual. Earlier daily frequency mandates were kept outside of this functionality but now we have added the daily frequency mandates as well to the auto re-presentation flow.\n\n\n###\n\n\nWhat’s new :\n\n\nSome debits fail for technical reasons, such as a temporary issue at the bank or in the UPI network. When a Daily mandate debit fails this way, it can now be re-presented, just like debits on other mandate frequencies.\n\n\n###\n\n\nHow it works :\n\n\n- After a technical failure, a Daily debit can be retried up to 2 more times (3 attempts in total).\n- Every retry happens on the scheduled debit date, so a debit is never moved to the next day. If there isn’t enough time left in the day for another retry, the debit is closed as failed straight away.\n- If you created the pre-debit notification with` auto_represent_on_failure` =` true` , Decentro retries automatically and manual re-presentation requests for that debit will be rejected. Otherwise, you can trigger re-presentation yourself, within the same debit date.\n- Only the eligible error codes can be retried as specified by NPCI.\n- If you have several pre-debit notifications active on one mandate (for different debit dates), a retry on one of them doesn’t affect the others.\n\n\n###\n\n\nWhat the merchant need to do :\n\n\n- Nothing, as long as the merchant already read` remaining_representation_attempts` in the failure callback. The callback format is unchanged.\n- ` remaining_representation_attempts` > 0: a retry may still happen for this debit.\n- ` remaining_representation_attempts` = 0: this debit is closed. To debiting again, send a new pre-debit notification for a future debit date.\n\n\nFor further assistance you may reach out to us.",
+  "published_at": null,
+  "first_seen_at": "2026-12-15T06:24:39.662251+00:00",
+  "content_hash": "sha256:e0d9a871be11ad0a6189ba910f0b367894c2b376b3d64830e14da233e41ee39f"
+}
