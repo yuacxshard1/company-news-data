@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2730e663cbf92bfbf052f47e3bb46f284676a0970b656eec3eb20166a47c8566",
+  "company_key": "yc-blink-new",
+  "company_name": "Blink",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://blink.new/blog/cve-2026-34425-openclaw-rce-shell-bleed-fix-2026",
+  "canonical_url": "https://blink.new/blog/cve-2026-34425-openclaw-rce-shell-bleed-fix-2026",
+  "title": "CVE-2026-34425 OpenClaw: RCE Shell-Bleed Fix Guide",
+  "summary": "CVE-2026-34425 OpenClaw bypass skips exec preflight on pipes, $(), subshells. Patch npm ≥2026.4.2 or commit 8aceaf5; verify versions and harden.",
+  "body_markdown": "CVSS measures both exploitability conditions and impact scope. CVE-2026-34425 requires authentication (` PR:L` ), has limited confidentiality and integrity impact (` C:L / I:L` ), no availability impact (` A:N` ), and is scoped to the affected component (` S:U` ). These constraints pull the score down from the high or critical range that is typical for unauthenticated, full-system-compromise RCEs. The EPSS probability (~0.054% as shown on GHSA-fvx6-pj3r-5q4q at time of publication) also indicates exploitation has not been widely observed in the wild. \"Medium\" is accurate given those constraints — but it does not mean the vulnerability is harmless in environments with untrusted users who have exec access.",
+  "published_at": "2026-04-10T05:13:55+00:00",
+  "first_seen_at": "2026-12-14T21:54:53.069169+00:00",
+  "content_hash": "sha256:f96e6fe22238b783e0187fd93f88e1ae7647a4cd1704c65a57424fc1909031a5"
+}

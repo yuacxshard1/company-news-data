@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f3e3dfef20404cff4bde2eb77762bfc8a0e919ddfde1dd0eaccb3f17f2a9197e",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+  "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+  "summary": "Discover more about what's new at AWS with Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+  "body_markdown": "[Amazon DynamoDB](https://docs.aws.amazon.com/dynamodb/) now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you can adopt MRSC for an existing application without creating a replacement table, building a data migration pipeline, or moving application traffic.\n\n\nAfter the conversion completes, MRSC provides strongly consistent reads across Regions and a recovery point objective (RPO) of zero for acknowledged writes. This supports applications such as user profile management, inventory tracking, and order state management that require strong consistency and high availability across Regions. When a conversion begins, the table starts operating with the higher write and strongly consistent read latency of an MRSC global table, so you can validate your application against the MRSC latency profile before conversion completes.\n\n\nThis capability is available in all 15 commercial AWS Regions where MRSC is supported, including US East (N. Virginia, Ohio), US West (Oregon), Canada (Central), Europe (Ireland, London, Paris, Frankfurt, Stockholm, Spain), and Asia Pacific (Tokyo, Seoul, Osaka, Mumbai, Singapore).\n\n\nTo get started, use the AWS Management Console, AWS CLI, or DynamoDB API. For prerequisites, conversion steps, and latency considerations, see[Converting a single-Region table to MRSC](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/global-tables-mrsc.html#global-tables-mrsc.conversion) in the Amazon DynamoDB Developer Guide.",
+  "published_at": "2026-12-14T17:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:0c100e458b681a2fb031d4c7c9eac17c4a3d1732072626594bc5db70b89794a4"
+}

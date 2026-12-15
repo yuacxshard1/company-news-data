@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "cbf52d4971677af4fedcb5c3095ceead8c24482a2e365164aff1d386729dc863",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+  "title": "AWS Transform now validates modernized .NET applications (Preview)",
+  "summary": "Discover more about what's new at AWS with AWS Transform now validates modernized .NET applications (Preview)",
+  "body_markdown": "Today, AWS announced the preview of validation capabilities for .NET modernization in[AWS Transform](https://aws.amazon.com/transform/windows/net/) . AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and functional validation. When AWS Transform finds a difference, it updates the code to resolve it. The transformation report includes each validation result, so you can review evidence of how the transformation was verified.\n\n\nCode completeness validation confirms that all of the original code has an equivalent in the transformed code, with no missing code or stubs. To run UI and functional validation, select the Run and validate applications option when you start a job in Visual Studio or in the AWS Transform web experience. For jobs started in the web experience, validation runs in Visual Studio. After AWS Transform verifies the build locally, it launches the original and transformed applications and compares them. For web front ends, UI validation opens each page, captures before-and-after screenshots, and resolves differences in appearance or layout. For Web API back ends, functional validation calls each endpoint, compares the before-and-after responses, and resolves differences. The transformation report shows the screenshots and responses side by side.\n\n\nThese capabilities are available at no additional cost in the following AWS Regions: US East (N. Virginia), Canada (Central), Asia Pacific (Mumbai), Asia Pacific (Seoul), Asia Pacific (Sydney), Asia Pacific (Tokyo), Europe (Frankfurt), and Europe (London).\n\n\nTo learn more, refer to[Testing and validation](https://docs.aws.amazon.com/transform/latest/userguide/dotnet-testing-and-validation.html) in the AWS Transform User Guide.",
+  "published_at": "2026-12-09T17:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:6540daae36332920d2f3fb9c34dfb7866283063da4bf942eb4bb869f1d641a0a"
+}

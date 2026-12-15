@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "13874d8cbd3b65c2ce6d1e39d0afd7fd840eca1ec570f99516877561dd109346",
+  "company_key": "yc-blink-new",
+  "company_name": "Blink",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://blink.new/blog/openclaw-workspace-channel-shadow-cve-fix-2026",
+  "canonical_url": "https://blink.new/blog/openclaw-workspace-channel-shadow-cve-fix-2026",
+  "title": "OpenClaw workspace channel shadow vulnerability fix (2026)",
+  "summary": "OpenClaw GHSA-2qrv-rc5x-2g2h fix: upgrade npm openclaw to ≥2026.4.2. Older builds ran untrusted workspace plugins during channel setup.",
+  "body_markdown": "Review your` .openclaw` configuration directory and any` plugins` block in your config. List all workspace plugins that register channel catalog entries. Cross-reference against your explicit trust list in` plugins.allow` . Any plugin not in` plugins.allow` should be treated as untrusted and will now be excluded from built-in channel setup resolution — which is the correct behavior.",
+  "published_at": "2026-04-11T04:56:46+00:00",
+  "first_seen_at": "2026-12-14T21:54:53.069169+00:00",
+  "content_hash": "sha256:6fa425ad6f7bfe610f43b8c3c15fe35384132aab78c4889cb8edd44c14de6132"
+}

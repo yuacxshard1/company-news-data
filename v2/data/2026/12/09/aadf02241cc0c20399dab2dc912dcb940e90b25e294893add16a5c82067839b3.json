@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "aadf02241cc0c20399dab2dc912dcb940e90b25e294893add16a5c82067839b3",
+  "company_key": "yc-litellm",
+  "company_name": "LiteLLM",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://docs.litellm.ai/blog/lens-prompt-management",
+  "canonical_url": "https://docs.litellm.ai/blog/lens-prompt-management",
+  "title": "Prompt Management in LiteLLM Lens",
+  "summary": "Save prompts and model settings in Lens, then promote or roll back the version your application uses.",
+  "body_markdown": "With a connected LiteLLM Gateway, Prompt Management in Lens lets you save prompts and model settings together, then promote or roll back the version your application uses without redeploying it. Your application needs to resolve and use the settings at runtime.\n\n\nPrompt Management has not shipped in a LiteLLM or Lens release. To try this preview, use a LiteLLM Gateway and Python SDK built from[LiteLLM PR #57389](https://github.com/BerriAI/litellm/pull/57389) with Lens built from[Lens PR #352](https://github.com/BerriAI/lens/pull/352) .\n\n\n## Start with a prompt or a trace​\n\n\nOpen Lens in **Developer** view and create a named prompt in **Prompt Management** . Pick a gateway model, set its runtime parameters, and declare the variables your template uses. You can start from scratch. If you link a traced agent, you can import a captured system prompt from a recent run.\n\n\n## Edit, review, and promote​\n\n\nChange the structured fields directly or ask the draft assistant to rewrite the template and adjust a setting. The assistant shows what changed in the draft without saving or promoting it. Save a version, review the diff against staging or production, and enter a reason before confirming deployment. If approval is enabled, request approval from another eligible proxy admin. To roll back, move the environment label to an earlier version. Lens records who moved the label, when, and between which versions.\n\n\n## Use the active version from Python​\n\n\nThe LiteLLM SDK resolves the production version by default and validates variables before rendering. Call it when your application starts a request or an agent run so it can pick up label changes.\n\n\n```text\nimport   litellm       config   =   litellm  .  get_agent_config  (  name  =  \"card-status\"  )     system_prompt   =   config  .  prompt  (  \"system\"  )  .  render  (  customer_name  =  \"Sam\"  ,   card_tier  =  \"gold\"  )\n```\n\n\nUse the resolved model and rendered prompt in LangGraph or the Claude Agent SDK. For a LiteLLM completion, use` config.completion_kwargs(\"system\", customer_name=\"Sam\", card_tier=\"gold\")` to include the saved completion settings. With Lens tracing configured, the configuration ID and version let you see which revision a model call used.\n\n\nFollow the[Prompt Management guide](https://docs.litellm.ai/docs/proxy/lens/prompt-management) to connect your gateway, create a prompt, and try staging and rollback.",
+  "published_at": "2026-12-09T09:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:29:49.468988+00:00",
+  "content_hash": "sha256:6cfb4f1385ce13eb3ab6ad4a21f5bbd52255aacc0966ba75670d0524ea39e125"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "064ca8a391f14b99de13b1c65222c17f2213efeda2a687846cada012eb5cc098",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+  "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+  "summary": "Discover more about what's new at AWS with AWS HealthOmics introduces custom S3 prefixes for run outputs",
+  "body_markdown": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes.[AWS HealthOmics](https://aws.amazon.com/healthomics/) is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.\n\n\nBy default, HealthOmics organizes run outputs under additional prefixes, including a run identifier, within the Amazon S3 output URI you specify when you start a run. This prevents runs that share the same output URI from overwtiting one another.'s outputs. With custom output prefixes, you can choose to omit these default prefixes, so outputs land exactly where your pipelines and analysis tools expect them.\n\n\nCustom output prefixes is available across all three supported workflow languages: Nextflow, WDL, and CWL and in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, visit the[AWS HealthOmics run outputs](https://docs.aws.amazon.com/omics/latest/dev/workflows-run-outputs.html) documentation.",
+  "published_at": "2026-12-07T17:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:0e7f9d6b66e96a7f71f31d67f5d96ff540cf3d0cf9e3635b88867b171c20dc2a"
+}

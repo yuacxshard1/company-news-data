@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "eaa38b58e63fd329147ec3f3c951d2b7179a143c21f761f9c2cf54e0abbdf843",
+  "company_key": "yc-windmill",
+  "company_name": "Windmill",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.windmill.dev/changelog/generic-http-secret-store",
+  "canonical_url": "https://www.windmill.dev/changelog/generic-http-secret-store",
+  "title": "Generic HTTP secret store backend",
+  "summary": "Read Windmill secrets from any secret store with an HTTP API, read-only, authenticated with a static header, a token file or a TLS client certificate.",
+  "body_markdown": "### [Generic HTTP secret store backend](https://www.windmill.dev/changelog/generic-http-secret-store)\n\n\n[Enterprise](https://www.windmill.dev/pricing)\n\n\nInstance settings\n\n\n[v1.854.0](https://github.com/windmill-labs/windmill/releases/tag/v1.854.0)\n\n\n[Docs](https://www.windmill.dev/docs/core_concepts/variables_and_secrets#generic-http-store-backend)\n\n\nRead Windmill secrets from any secret store with an HTTP API, read-only, authenticated with a static header, a token file or a TLS client certificate.\n\n\n#### New features\n\n\n- Fourth external secret backend, next to HashiCorp Vault, Azure Key Vault and AWS Secrets Manager.\n- Secret variables with an empty value reference a key in the store, derived from the workspace id and the variable path.\n- Authentication with a static header, a bearer token file or a TLS client certificate, re-read from disk when they rotate.\n- Read-only: Windmill never writes to the store, and existing database secrets keep working.\n- Test connection and one-way migration from the store to the database.",
+  "published_at": "2026-10-30T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:54:39.562514+00:00",
+  "content_hash": "sha256:10e63881bc4c48297f4c82b8a0908da2b15662a896acdbd5345056d70ea6a1e9"
+}

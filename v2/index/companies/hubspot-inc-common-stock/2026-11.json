@@ -7,7 +7,7 @@
       "first_seen_at": "2026-11-10T00:10:34.611585+00:00",
       "published_at": "2026-11-09T21:30:20+00:00",
       "source_kind": "rss",
-      "summary": "Discover how HubSpot improved HDFS read latencies by implementing hedged reads for erasure-coded data, dramatically reducing tail latency and enhancing performance.",
+      "summary": "Erasure coding halves the disk our HBase data needs, but every byte lives on one DataNode. Hedging slow reads by rebuilding the slow cell from its stripe's parity cut slow-read host-minutes on our case-study cluster by 98%.",
       "title": "Hedging Erasure-Coded Reads in HDFS"
     },
     {
@@ -17,7 +17,7 @@
       "first_seen_at": "2026-11-11T01:35:48.896455+00:00",
       "published_at": "2026-11-10T20:17:40+00:00",
       "source_kind": "rss",
-      "summary": "Discover how HubSpot's feature store unifies fragmented data, streamlining machine learning model training and inference while enhancing collaboration across teams.",
+      "summary": "HubSpot's feature store gives ML teams one place to find and serve features, whether they're ingested into it or left where the data already lives: a CRM property, a team's own service, or a team's Iceberg table.",
       "title": "From Data Silos to Feature Serving: How We Unified Fragmented Data for Training, Inference, and Reuse"
     },
     {
@@ -37,7 +37,7 @@
       "first_seen_at": "2026-11-11T01:35:48.896455+00:00",
       "published_at": "2026-11-10T20:20:53+00:00",
       "source_kind": "rss",
-      "summary": "HubSpot faced a CRM outage on August 11, 2026, due to a permissions issue. Learn about the incident, its impact, and our steps for future prevention.",
+      "summary": "A change to a service's team-ownership metadata cut its new instances off from a cache, and a rollback restarted every instance, so CRM record pages failed for 18 minutes on August 11. What happened, and what we're changing.",
       "title": "HubSpot Incident Report: August 11, 2026"
     }
   ],

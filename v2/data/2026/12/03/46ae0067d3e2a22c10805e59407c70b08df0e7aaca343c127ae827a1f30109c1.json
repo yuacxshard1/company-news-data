@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "46ae0067d3e2a22c10805e59407c70b08df0e7aaca343c127ae827a1f30109c1",
+  "company_key": "yc-inventive-ai",
+  "company_name": "Inventive AI",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.inventive.ai/blog-posts/rfp-knowledge-base-stale-duplicate-answers",
+  "canonical_url": "https://www.inventive.ai/blog-posts/rfp-knowledge-base-stale-duplicate-answers",
+  "title": "How Does AI RFP Software Keep a Knowledge Base Current and Stop Stale or Duplicate Answers?",
+  "summary": "How Inventive AI keeps an RFP library current: conflict flags across sources, section-level archiving and recency rules, with little manual upkeep.",
+  "body_markdown": "Inventive AI keeps the content library current without heavy manual upkeep. Its AI Content Manager scans connected sources, flags answers that conflict or have gone out of date, and resolves conflicts at the section level, so one stale paragraph doesn't sink a whole document.\n\n\nWhen a library holds two different answers to the same question, the AI can draw on either one.[Research on contradictory retrieved content](https://arxiv.org/abs/2511.06668) links disagreement between sources to less accurate and less consistent answers. Exact-copy detection misses most of the problem, because duplicates are usually the same answer reworded over the years.[Semantic deduplication](https://arxiv.org/abs/2303.09540) finds content that means the same thing even when the wording differs.\n\n\n## How does Inventive AI find stale and conflicting content?\n\n\nThe[AI Content Manager](https://www.inventive.ai/products/ai-rfp-software/features/ai-content-manager) continuously scans connected sources, including SharePoint, Google Drive, Confluence and Notion, and flags outdated or conflicting content before it reaches a proposal. Conflicts between systems surface on their own, without a scheduled review.\n\n\n## What happens when two documents contradict each other?\n\n\nInventive AI flags the two passages that disagree, shows both, and lets the content owner pick the one that stands. The rest of each document stays usable.\n\n\n## Can I archive just the outdated part of a document?\n\n\nYes. Section-level archiving retires one outdated section without removing the whole file. That matters for long documents, such as security policies, where only one control changed.\n\n\n## Does Inventive AI prefer the most recent source?\n\n\nYes. When two sources disagree and neither is archived, Inventive AI gives priority to the more recent one, and the conflict still shows up for review.\n\n\n## Can knowledge software reduce duplicate questions?\n\n\nYes. Semantic matching recognizes the same question worded differently, so one approved answer gets reused instead of a new one being written each time.\n\n\n**Pro tip:** find one question in your current library that has three different answers. That's the conflict any tool you evaluate should catch on day one.",
+  "published_at": "2026-12-03T14:02:29+00:00",
+  "first_seen_at": "2026-12-14T20:14:39.967832+00:00",
+  "content_hash": "sha256:9e5e30a0ce06b5dcfa84fbbc1ff6a5a816c9feef478ddf2c73b358ea7dcb625b"
+}

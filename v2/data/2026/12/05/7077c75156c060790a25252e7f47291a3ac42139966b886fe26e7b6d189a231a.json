@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "7077c75156c060790a25252e7f47291a3ac42139966b886fe26e7b6d189a231a",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/what-is-qwen4-35b-a3b-specs-price-review-2026",
+  "canonical_url": "https://www.activepieces.com/blog/what-is-qwen4-35b-a3b-specs-price-review-2026",
+  "title": "What Is Qwen4 35B A3B? Specs, Price, Review 2026",
+  "summary": "What is Qwen4 35B A3B: Alibaba's language model with 35 billion parameters. See how it compares on key specs, cost, and industry benchmarks.",
+  "body_markdown": "## Frequently asked questions\n\n\nWhere I haven't confirmed a point, I say so and name the line to check, since each answer below sits on the maker's model page.\n\n\nWhether Qwen4 35B A3B is open source is not settled here. \"Open source\" and \"open weights\" are different claims: weights you can download may still carry restrictions on use or redistribution.\n\n\nRead the licence file on the model page. If it isn't an established open-source licence, treat the model as open weights, because that changes what you can modify and ship.\n\n\n### Can I run Qwen4 35B A3B on my own hardware?\n\n\nPossibly, but I haven't confirmed that the weights are downloadable. If they are, memory is the limit that decides this.\n\n\nEven though only a fraction is active per token, a mixture-of-experts model like this one has to hold all its weights in memory. Speed may suit modest hardware, while the footprint may not.\n\n\nCheck the published file sizes for the quantised version you would use, then compare them with your actual machine before you plan around it.\n\n\n### Is Qwen4 35B A3B free to use commercially?\n\n\nI can't say. Commercial terms live in the licence, and they can differ between downloading the weights and calling the maker's hosted API.\n\n\nPriced separately, hosted use is governed by the pricing page. If you plan to put the model inside a paid product, read the licence's clauses on commercial use and attribution before you build, because a wrong guess means rework later.\n\n\nOn tool calling, check the model page for a stated tool-calling or function-calling capability. Don't infer it from the model being \"agentic\".\n\n\nEven when it's stated, test it on your own tools: the failure that costs you is a malformed call that your code runs anyway, so validate arguments before anything is executed.\n\n\nAs for updates, I haven't found a published schedule. Look for a version history or changelog on the model page. Without one, assume the model can change under you and record the exact version you tested.",
+  "published_at": "2026-12-05T09:05:52+00:00",
+  "first_seen_at": "2026-12-05T13:06:24.262185+00:00",
+  "content_hash": "sha256:7996480b92ca407c27748704c7f77e4c0ca3e2504a813b610749fbb356599716"
+}

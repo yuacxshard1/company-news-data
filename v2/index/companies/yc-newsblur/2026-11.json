@@ -7,7 +7,7 @@
       "first_seen_at": "2026-10-06T19:54:12.256543+00:00",
       "published_at": "2026-11-26T11:27:20+00:00",
       "source_kind": "rss",
-      "summary": "See https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/ Will I still be able to see updates in my subreddits using Newsblur? If so, how?",
+      "summary": "yeah the push to make reddit mostly logged in could hit personal home feeds hard since they rely on that open access. the api proxy might still pull them but its hard to say how long it lasts with all the changes coming. https://newscrawler.org/en/e/reddit-become-primarily-logged-search-referrals-drop-over/",
       "title": "On November 13, Reddit is phasing out RSS feeds"
     },
     {
@@ -153,12 +153,12 @@
     {
       "company_key": "yc-newsblur",
       "company_name": "NewsBlur",
-      "doc_id": "53080d3991517722fbc38d97a82720e2ba19ced8bdcb355b5094344202e29dea",
-      "first_seen_at": "2026-11-26T02:58:12.529214+00:00",
-      "published_at": "2026-11-25T19:55:36+00:00",
+      "doc_id": "56233842fdafd0803a603b40338e568a3a247a189600db254175104675ba31a0",
+      "first_seen_at": "2026-11-21T20:16:42.948262+00:00",
+      "published_at": "2026-11-21T19:26:47+00:00",
       "source_kind": "rss",
-      "summary": "@samuelclay I see the web version got an update to dark mode recently. It went from having a dark gray background with off-white/light gray text to now a dark blue background with bright white text. This new change in contrast is hurting my eyes. Can you switch it back to the old dark mode, or maybe give us the option to customize a mode beyond just light/dark? Thanks. pk",
-      "title": "Turn down the brightness on the new dark mode for web"
+      "summary": "<p>In the middle of October, Reddit started refusing NewsBlur’s requests for subreddit feeds, and by early November every Reddit feed in NewsBlur had stopped updating. It <a href=\"https://forum.newsblur.com/t/13890\">came up on the forum</a> right away. Reddit is also retiring its RSS feeds.</p> Since November 10, NewsBlur gets Reddit posts from RedListen, a service that serves Reddit’s own listings. Subreddit, user, multireddit, comment, and search feeds all update again, and you don’t need t...",
+      "title": "Reddit RSS feeds are back on NewsBlur"
     },
     {
       "company_key": "yc-newsblur",
@@ -189,16 +189,6 @@
       "source_kind": "rss",
       "summary": "Not sure if this is related to this topic: All my reddit feeds as of yesterday were showing first Error 429 (API limit reached) now Error 404 (not found). If I manually paste one of these into a browser (example https://www.reddit.com/r/nvidia/hot/.rss ) it is able to load and shows content. Short term is there a fix? Long term: Is newsblur still using the RSS directly or does it actually use the API access on the backend and access will be able to continue?",
       "title": "Reddit RSS Feeds Error 429/Error 404"
-    },
-    {
-      "company_key": "yc-newsblur",
-      "company_name": "NewsBlur",
-      "doc_id": "6298f8cf7e0d7bb1a009537cbe4f0d04053d17c97b982874e512c21fd63a8982",
-      "first_seen_at": "2026-11-15T20:15:19.883651+00:00",
-      "published_at": "2026-11-15T17:32:23+00:00",
-      "source_kind": "rss",
-      "summary": "long reblog chains for tumblr posts are unreadable on mobile because of the nested blockquotes. this isn’t your fault, but they’re definitely not going to fix it. in my ideal world you’d automatically rewrite them to un-nest the blockquotes, but i don’t know how you feel about silently modifying the items. or how i’d feel about it if you did it to feeds i hadn’t explicitly requested, for that matter. so failing that, css that doesn’t make the quoted text one character per line would be great. ...",
-      "title": "Android: better format for tumblr"
     },
     {
       "company_key": "yc-newsblur",
@@ -284,8 +274,8 @@
       "company_key": "yc-newsblur",
       "company_name": "NewsBlur",
       "doc_id": "820d2854d57840d46ba1801cdb13813ae6da9110d261bd9e57cb522ebcbad024",
-      "first_seen_at": "2026-11-21T20:16:42.948262+00:00",
-      "published_at": "2026-11-21T19:26:47+00:00",
+      "first_seen_at": "2026-11-21T19:35:08.575087+00:00",
+      "published_at": "2026-11-24T05:14:04+00:00",
       "source_kind": "rss",
       "summary": "<p>In the middle of October, Reddit started refusing NewsBlur’s requests for subreddit feeds, and by early November every Reddit feed in NewsBlur had stopped updating. It <a href=\"https://forum.newsblur.com/t/13890\">came up on the forum</a> right away. Reddit is also retiring its RSS feeds.</p> Since November 10, NewsBlur gets Reddit posts from RedListen, a service that serves Reddit’s own listings. Subreddit, user, multireddit, comment, and search feeds all update again, and you don’t need t...",
       "title": "Reddit feeds are back on NewsBlur"
@@ -295,7 +285,7 @@
       "company_name": "NewsBlur",
       "doc_id": "88d135fbc4260ee7062d3b3c2497a046353f7e7c47e247ad99a9bb4a3f5ce182",
       "first_seen_at": "2026-11-27T22:00:27.112231+00:00",
-      "published_at": "2026-11-27T21:45:43+00:00",
+      "published_at": "2026-11-28T03:55:31+00:00",
       "source_kind": "rss",
       "summary": "2fa would strengthen newsblur’s security on user accounts. Hope it is implemented eventually.",
       "title": "Having 2fa for login would be great"
@@ -309,16 +299,6 @@
       "source_kind": "rss",
       "summary": "Dear Samuel, I’ve tried everything I can think of that I’ve done to resolve other sites, but this one has me stumped I’ve contacted the site and they’ve looked at their feed, but I’m the only one saying its not working. https://westseattleblog.com/feed/",
       "title": "Feed not fetching since 9/25 works on my Netnewswire"
-    },
-    {
-      "company_key": "yc-newsblur",
-      "company_name": "NewsBlur",
-      "doc_id": "8d4504070a5960e9969291de43012c7e39983a7836bf28e8642108d190ca0737",
-      "first_seen_at": "2026-11-18T09:32:37.446621+00:00",
-      "published_at": "2026-11-18T06:53:29+00:00",
-      "source_kind": "rss",
-      "summary": "Since yesterday, website feeds from x.com don’t show the text of the post anymore, just the title of the feed and a picture if posted. So you have to visit the site if you want to know what has been posted. Would love to have the former behavior back! 🙂",
-      "title": "X posts don't show text in feed"
     },
     {
       "company_key": "yc-newsblur",
@@ -503,16 +483,6 @@
     {
       "company_key": "yc-newsblur",
       "company_name": "NewsBlur",
-      "doc_id": "ec280032d69bc16d46aaf7a424ea28fb06dfc7bf2e60918e0235920af2f12b10",
-      "first_seen_at": "2026-11-26T02:58:12.529214+00:00",
-      "published_at": "2026-11-25T22:13:05+00:00",
-      "source_kind": "rss",
-      "summary": "I use the web for NewsBlur but wanted to give your apps a go. I view my feeds like this : So I only have 2 columns, the feed list and the content (in the above I have list style set) In the app for example I then have the feed list, story list and then the story itself. I only want the story content (far right column) if I click on the item. I can’t seem to figure this out - maybe I need more coffee? I’m sure it is simple (I hope anyway), but I’ve tinkered without success. One other s...",
-      "title": "How to get app view to look like web (and small bug?)"
-    },
-    {
-      "company_key": "yc-newsblur",
-      "company_name": "NewsBlur",
       "doc_id": "ee7d0e8e114ec01408c74b620bc6f5c7bd50abce7afd0e43d2e82c955a03051d",
       "first_seen_at": "2026-11-25T10:00:15.613+00:00",
       "published_at": "2026-11-25T08:02:31+00:00",
@@ -529,16 +499,6 @@
       "source_kind": "rss",
       "summary": "I have my Subscriptions setup like this. Topic1 Folder –English Folder –French Folder Topic2 Folder –English Folder –French Folder Topic3 Folder –English Folder –French Folder The issue is when I select a subscription and attempt to Change Folder, the app seems to be confused that the same folder name re-appears, the onyl way I have been able to change folders is by using the API endpoint",
       "title": "Found a potential Bug when using Folders"
-    },
-    {
-      "company_key": "yc-newsblur",
-      "company_name": "NewsBlur",
-      "doc_id": "fd0ccec2762e53dd5236ed097a136239936d6c82551bf684d6dccca3a159a2ce",
-      "first_seen_at": "2026-11-21T19:35:08.575087+00:00",
-      "published_at": "2026-11-21T22:35:41+00:00",
-      "source_kind": "rss",
-      "summary": "Hi, I’m trying to figure out if NewsBlur supports private, authenticated feeds? (using http basic auth) Does any one know if this works? Here’s an example feed which includes images: https://JuGm_xWWYF:P9tfN7N8bJ@demo.havenweb.org/rss Thanks! Matt",
-      "title": "Authenticated Feed Support"
     }
   ],
   "company_key": "yc-newsblur",

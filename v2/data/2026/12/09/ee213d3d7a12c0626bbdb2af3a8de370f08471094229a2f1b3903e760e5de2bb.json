@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ee213d3d7a12c0626bbdb2af3a8de370f08471094229a2f1b3903e760e5de2bb",
+  "company_key": "yc-dot",
+  "company_name": "Dot",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.getdot.ai/blog/snowflake-cortex-analyst",
+  "canonical_url": "https://www.getdot.ai/blog/snowflake-cortex-analyst",
+  "title": "Snowflake Cortex Analyst: What It Is & How To Use It In 2026",
+  "summary": "Snowflake Cortex Analyst turns questions into SQL over semantic views. How it works, setup steps, pricing per message, limits, and when to use it.",
+  "body_markdown": "**Snowflake Cortex Analyst is Snowflake's managed text-to-SQL service: it turns a plain-English question into SQL over a semantic view, a Snowflake object that names your tables, relationships, dimensions, facts and metrics in business terms.** You use it two ways. The standalone REST API returns the SQL for your own app to run, and bills per successful message. Or you add the semantic view as a Cortex Analyst tool on a Cortex Agent, which writes and runs the query and is what Snowflake CoWork (formerly Snowflake Intelligence) uses; that route bills AI Credits by tokens. Warehouse time bills either way, and since August 2026 Snowflake recommends the agent route for new work.\n\n\nOur[Snowflake Cortex guide](https://www.getdot.ai/blog/snowflake-cortex) covers the rest of the suite and how AI Credits work. This post covers Analyst alone.\n\n\n## How Cortex Analyst answers a question\n\n\n1. **Pick the view.** If you pass several views in` semantic_models` , Analyst picks the best fit ([Snowflake: Cortex Analyst REST API](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst/rest-api) ).\n2. **Check for a verified query.** If the question is close to a verified query (a question paired with SQL a person has checked), Analyst builds on that SQL.\n3. **Write SQL.** Otherwise it writes SQL from the view's names, descriptions, synonyms, relationships and custom instructions, joining only along declared relationships.\n4. **Return the SQL.** Your app runs it on its own warehouse and role. An ambiguous question gets suggested questions instead.\n\n\n**Custom instructions** are free text rules, such as \"fiscal year starts in February\", applied to every question. Analyst handles follow-ups, but answers one question with one query; it does not explain why a number moved.\n\n\n## Snowflake semantic views vs the legacy semantic model YAML\n\n\nAnalyst launched with semantic model YAML files on a stage. Snowflake recommends semantic views for new work ([Snowflake: semantic view YAML](https://docs.snowflake.com/en/user-guide/views-semantic/semantic-view-yaml-spec) ), and the managed MCP server supports only semantic views ([Snowflake: managed MCP server](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp) ). You can still create a view from a YAML file kept in version control.",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:42:20.074596+00:00",
+  "content_hash": "sha256:7bc8e94462d3b9b699dd52961ccd450777cd57078e7ac2f0554323699db4533d"
+}

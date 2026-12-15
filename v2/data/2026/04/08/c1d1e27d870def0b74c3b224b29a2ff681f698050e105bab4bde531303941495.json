@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c1d1e27d870def0b74c3b224b29a2ff681f698050e105bab4bde531303941495",
+  "company_key": "yc-blink-new",
+  "company_name": "Blink",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://blink.new/blog/openclaw-security-best-practices-2026",
+  "canonical_url": "https://blink.new/blog/openclaw-security-best-practices-2026",
+  "title": "OpenClaw Security Best Practices 2026: Protect Your Agent (138+ CVEs Tracked)",
+  "summary": "OpenClaw security best practices for 2026: 138 CVEs tracked, 42,000+ exposed instances. Here's how to harden your agent or skip the risk with managed hosting.",
+  "body_markdown": "The five most important OpenClaw security best practices for 2026 are: (1) Stay current on patches — as of April 2026, the latest version addresses 138 tracked CVEs including the critical CVSS 8.8 RCE in CVE-2026-25253. (2) Bind the WebSocket gateway to` 127.0.0.1` , not` 0.0.0.0` , and set a strong 64-character gateway token. (3) Block port 18789 at your firewall and use Tailscale for remote access instead of direct public exposure. (4) Audit every ClawHub skill before installation — read the source code, verify the publisher's GitHub, and sandbox unfamiliar skills before connecting real credentials. (5) Rotate all API keys and OAuth tokens immediately if you suspect any compromise. For users who want all of this handled automatically, Blink Claw managed hosting implements every best practice by default and auto-patches new CVEs within 24 hours.",
+  "published_at": "2026-04-08T04:53:25+00:00",
+  "first_seen_at": "2026-12-14T21:54:53.069169+00:00",
+  "content_hash": "sha256:520bf3659fc2804e135da3c229b52362812c861afed8d9348f1b9bb989dbea7b"
+}

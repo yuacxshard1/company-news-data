@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ddb6518f0321ebca5a6b88e24bec3d85f975f08d7751864371da627706c6ffa4",
+  "company_key": "yc-inventive-ai",
+  "company_name": "Inventive AI",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.inventive.ai/blog-posts/rfp-knowledge-base-management",
+  "canonical_url": "https://www.inventive.ai/blog-posts/rfp-knowledge-base-management",
+  "title": "How Does AI RFP Software Manage the Knowledge Base?",
+  "summary": "How to manage an RFP knowledge base: scoping, deduplication, owners, nested folders and labels, and retiring outdated claims across every channel.",
+  "body_markdown": "An RFP knowledge base is the set of approved answers, policies and documents that RFP software drafts from. In Inventive AI, it lives in the[Knowledge Hub](https://www.inventive.ai/features/knowledge-hub) , organized in nested folders with labels, and AI agents flag outdated or conflicting content so owners fix it once at the source.\n\n\n## What does managing an RFP knowledge base involve?\n\n\nFour jobs keep a knowledge base useful:\n\n\n- **Scoping:** limit which content a bid can use, so public sector answers don't show up in a commercial bid.[Irrelevant context makes answers worse](https://arxiv.org/abs/2302.00093) .\n- **Deduplication:** near-copies are usually the same answer reworded over time, so tools have to[match on meaning](https://arxiv.org/abs/2303.09540) .\n- **Updating:** retire answers that newer content contradicts, since[accuracy drops when sources disagree](https://arxiv.org/abs/2511.06668) .\n- **Ownership:** someone has to write the replacement.[Microsoft's RFP library](https://www.techtarget.com/searchcontentmanagement/feature/How-Microsoft-uses-AI-for-RFP-management) of roughly 20,000 documents was curated by a named team over five years.\n\n\nInventive AI's agents handle the flagging continuously instead of on a review schedule, and edits made during an RFP save back to the knowledge base.\n\n\n## Can I organize the RFP knowledge base in nested folders?\n\n\nYes. The Knowledge Hub supports nested folders, so content follows your own structure, for example Security, then Policies, then Encryption.\n\n\n## Do labels apply to everything in a folder?\n\n\nYes. A label set on a folder applies to everything inside it, so tagging a whole product line or region takes one step.\n\n\n## Can I archive and restore a whole folder?\n\n\nYes. Archive a folder when a product is retired and restore it if it comes back. Archived content stops appearing in drafts but isn't deleted.\n\n\n## How can teams retire outdated claims across RFP, web and field answers together?\n\n\nFix the claim at the source. Inventive AI drafts RFP answers and the cited answers reps get in Slack from the same knowledge sources, so correcting or archiving one passage changes every channel that draws on it. The same scans that catch[stale and duplicate answers](https://www.inventive.ai/blog-posts/rfp-knowledge-base-stale-duplicate-answers) flag the old claim wherever it still appears.\n\n\n**Pro tip:** name a content owner for each topic before rollout.",
+  "published_at": "2026-12-03T14:36:24+00:00",
+  "first_seen_at": "2026-12-14T20:14:39.967832+00:00",
+  "content_hash": "sha256:bb21cb6f8a89d213efea19c06ecdea714762ac0c6ddd7dc4f16e83f925629eff"
+}

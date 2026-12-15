@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "23020bb4382207eb8745654c00021aa287c6b9d82c1c2e4450342f7a410a4017",
+  "company_key": "yc-testrigor",
+  "company_name": "testRigor",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://testrigor.com/releases/native-macos-testing-access-management-cli-enhancements-and-qmetry-integration/",
+  "canonical_url": "https://testrigor.com/releases/native-macos-testing-access-management-cli-enhancements-and-qmetry-integration/",
+  "title": "testRigor Release: Native macOS Testing, Access Management, CLI Enhancements, and QMetry Integration",
+  "summary": "Access Management Dashboard testRigor has introduced a new Access Management Dashboard, allowing company administrators to centrally manage and control which users within their organization have access to specific test suites. To access this dashboard, navigate to Company → Access Management. MAC Testing on Native Desktop testRigor has expanded its native desktop testing capabilities to include ...",
+  "body_markdown": "Heather Brooks\n\n\n- [Releases](https://testrigor.com/blog/category/releases/)\n\n\n**Weekly Newsletter**\nReceive weekly testRigor newsletters packed with insights on test automation, codeless testing, and the latest advancements in AI.\n\n\n## Access Management Dashboard\n\n\ntestRigor has introduced a new **Access Management Dashboard** , allowing company administrators to centrally manage and control which users within their organization have access to specific test suites.\n\n\nTo access this dashboard, navigate to **Company → Access Management** .\n\n\n## MAC Testing on Native Desktop\n\n\ntestRigor has expanded its native desktop testing capabilities to include support for macOS. Users can now automate and validate native macOS applications using testRigor’s natural language commands, extending their test automation coverage across desktop operating systems. To get started with this new type of testing, create a new **Native Desktop** test suite and select **MAC** as the operating system during the test suite creation process.\n\n\n## Create test suites through CLI\n\n\nA new command has been introduced to the testRigor CLI, allowing users to create test suites directly from the command line. This enhancement simplifies test suite provisioning and facilitates integration with automated workflows and CI/CD pipelines.\n\n\n**Minimal usage:**\n\n\n```text\ntestrigor test-suite create \"New Suite Name\" --url SUITE_URL\n```\n\n\n**Usage with additional options:**\n\n\n```text\ntestrigor test-suite create \"New Suite Name\" --url SUITE_URL --set-default --type WINDOWS_CHROME_FOR_TESTING\n```\n\n\n## QMetry Support\n\n\ntestRigor now supports integration with QMetry, expanding its compatibility with test management platforms and allowing organizations to incorporate testRigor into their existing test management workflows.\n\n\nTo configure this integration, navigate to **Settings → Integrations** and enable the QMetry integration.",
+  "published_at": "2026-12-10T20:20:58+00:00",
+  "first_seen_at": "2026-12-14T21:18:06.412183+00:00",
+  "content_hash": "sha256:bea96aaa3e97e613205f4ce884720523806876013932d3009135fbd9aa2f44f3"
+}

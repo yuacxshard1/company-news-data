@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ff1786d7652bbd47cc507a049acbc8e6dc5c24d1acffc8b67fc408cf3788081c",
+  "company_key": "yc-lemonslice",
+  "company_name": "LemonSlice",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://lemonslice.com/blog/faster-response-times",
+  "canonical_url": "https://lemonslice.com/blog/faster-response-times",
+  "title": "We cut our response times by 40%",
+  "summary": "We made Flash and our standard model 40% faster: a 400ms median time-to-first-byte on the default model and 290ms on Flash.",
+  "body_markdown": "LemonSlice avatars now respond faster than ever. Our default model has a median time-to-first-byte of 400ms, about 40% faster than before, and our Flash model is down to 290ms, about 40% faster than when we[launched it in April](https://lemonslice.com/blog/lemonslice-flash) . Both improvements are live now, with no code changes needed.\n\n\nFlash is available on Ultra and Enterprise plans. To use it, set` model: \"flash\"` when you start a session.\n\n\n## How we measure it\n\n\nTime-to-first-byte is the time from LemonSlice receiving the first chunk of audio to sending the first frame of video. Both figures are medians across production sessions, not a controlled benchmark. End-to-end response time also depends on your speech-to-text, LLM and text-to-speech providers.\n\n\n## Update history\n\n\n**December 13, 2026:** A second round of improvements brought the default model to a 400ms median time-to-first-byte and Flash to 290ms.\n\n\n**December 8, 2026:** First release. The default model went to 470ms and Flash to 320ms, both about 30% faster.",
+  "published_at": "2026-12-13T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:49:29.052522+00:00",
+  "content_hash": "sha256:1cb80ba0a4ef4b03b0bd8d07296310e18c796e1a13ec6338c0bb518bf07efc77"
+}

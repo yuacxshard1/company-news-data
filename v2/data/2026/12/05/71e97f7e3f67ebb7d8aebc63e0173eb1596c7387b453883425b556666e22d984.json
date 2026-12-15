@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "71e97f7e3f67ebb7d8aebc63e0173eb1596c7387b453883425b556666e22d984",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/free-vps-providers-permanent-and-trial-options-2026",
+  "canonical_url": "https://www.activepieces.com/blog/free-vps-providers-permanent-and-trial-options-2026",
+  "title": "Free VPS Providers: Permanent and Trial Options, 2026",
+  "summary": "Which free VPS suits your project depends mainly on how long you need it: Oracle and Google have no expiration, AWS and Azure provide one year free.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Is there a free VPS with no credit card?\n\n\nExpect the big clouds to ask for a card at signup, even when they promise not to charge it, though some providers will give you a free server without one.\n\n\nThe card is how they verify you, and it's also how a paid charge reaches you if you step outside the free limits.\n\n\nRead the signup page before you start. If it asks for a card, assume that card is the billing path the moment a resource falls outside the free allowance.\n\n\nIf you can't or won't supply one, use a smaller provider whose trial states no card is needed, and check that trial's own terms for its limits and end date.\n\n\n### Is a free VPS good enough for production?\n\n\nFor a hobby project or a prototype, yes. For anything people depend on, be careful. A free tier ends at a limit or an expiry date, and production is exactly where you can't afford a surprise stop.\n\n\nThe risk isn't mainly performance. It's that the server can be reclaimed, throttled or billed when the clock runs out.\n\n\nIf the project must run for years, treat the free server as a staging area and plan the move to a paid plan before you have users.\n\n\nKeep your data and configuration backed up off the machine so the move is a restore rather than a rebuild.\n\n\n### What happens when a free VPS trial ends?\n\n\nIt depends on the provider's terms, so find them before you build. Typically the server is stopped or deleted, or it keeps running and starts billing the card you gave at signup.\n\n\nEither outcome costs you something: **downtime and possibly lost data** in the first case, an unexpected invoice in the second.\n\n\nPut the expiry date in your calendar, set a billing alert if the provider offers one, and export your data well ahead of the deadline. If you want to continue, move to the cheapest paid plan on purpose rather than by default.\n\n\n### Can I host a Discord bot or small website on a free VPS?\n\n\nYes, and these are the best fit. A Discord bot or a low-traffic site needs little memory and little CPU, so a small always-on server can carry it. What matters is the end date.\n\n\nWhen a trial lapses and a bot quietly disappears, your community is left with a dead command list, so choose a tier that runs as long as you need. Keep the code and settings in version control so you can redeploy elsewhere in minutes.",
+  "published_at": "2026-12-05T01:38:22+00:00",
+  "first_seen_at": "2026-12-05T13:06:24.262185+00:00",
+  "content_hash": "sha256:eb80b72224b84e146d4f24ad1a5e114319384b50e5a95940d5a761ade7f813ad"
+}

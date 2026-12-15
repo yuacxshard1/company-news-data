@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "70cfd6a6c4bc8cf43fec4a620c12c3fab17f1fcbe7c93d4c7617b2b23e642bc3",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+  "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+  "summary": "Discover more about what's new at AWS with Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+  "body_markdown": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud.\n\n\nElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose from two write options. Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss with single-digit millisecond write latency. Asynchronous writes persist data after responding to the client, keeping microsecond write latency at no additional cost. With asynchronous writes, up to 10 seconds of uncommitted data could be lost in a rare failure. Both options keep microsecond read latency. Customers can use durability for workloads such as long-term memory for AI agents, agent workflow state, retrieval-augmented generation (RAG) knowledge bases, payment tokenization, and real-time inventory management.\n\n\nDurability is supported for Valkey 9.0 and newer. You can enable it when you create a new cluster through the AWS Management Console, AWS SDK, or AWS CLI. To learn more, see the[ElastiCache durability documentation](https://docs.aws.eu/esc/latest/userguide/elasticache.html) and[Amazon ElastiCache pricing](https://www.aws.eu/elasticache/pricing/) .",
+  "published_at": "2026-12-07T14:35:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:c6cf53c9035253df1f20518d8e0b9e62a5f3188a1632226a9c928ab6ce978797"
+}

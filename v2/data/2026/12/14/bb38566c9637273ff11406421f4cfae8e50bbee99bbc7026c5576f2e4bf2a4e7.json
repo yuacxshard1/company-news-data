@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "bb38566c9637273ff11406421f4cfae8e50bbee99bbc7026c5576f2e4bf2a4e7",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+  "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+  "summary": "Discover more about what's new at AWS with The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+  "body_markdown": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any action. Users who already have full assistant permissions see no change.\n\n\nFor users without IAM permissions, the assistant doesn't access account resources or store conversation history on the server. For example, a user can ask \"How do I enable versioning on an Amazon S3 bucket?\" and get an answer with links to the relevant documentation and console page. However, if a user asks about their own resources, such as \"List my S3 buckets\", the assistant explains that it can't access account resources and gives steps so the user can find the answer themselves. To get full functionality, users can follow the \"Add permission\" link in the AWS assistant settings to set up permissions, or choose \"Copy request to admin\" to send a request to their administrator.\n\n\nThis capability is available to Management Console users in[all regions where the AWS assistant is available](https://docs.aws.amazon.com/assistant/latest/userguide/regions.html) . Prompts from users without IAM permissions are[processed in the US East (N. Virginia) Region](https://docs.aws.amazon.com/assistant/latest/userguide/cross-region-processing.html) . To learn more about AWS assistant permissions, see[Permissions reference for the AWS assistant](https://docs.aws.amazon.com/assistant/latest/userguide/permissions-reference.html) . To get started, see[Getting Started with the AWS assistant](https://docs.aws.amazon.com/assistant/latest/userguide/getting-started.html) .",
+  "published_at": "2026-12-14T08:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:4a82730e11befed8df9fe18cb1ffdef08298114b0c89933b40055dedd0c659c2"
+}

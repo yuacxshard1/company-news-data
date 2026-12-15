@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "be54286ef1a7572f6a7850e16152a7479696ff11d9a9da9b421389bf6060e43c",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/is-google-maps-api-free-per-product-monthly-limits",
+  "canonical_url": "https://www.activepieces.com/blog/is-google-maps-api-free-per-product-monthly-limits",
+  "title": "Is Google Maps API Free? Per-Product Monthly Limits",
+  "summary": "Google Maps API free usage includes $200 monthly credits across most services, though some features and usage tiers incur charges.",
+  "body_markdown": "## Frequently asked questions\n\n\nYes, you need a credit card to use the Google Maps API for free. Google ties every Maps Platform key to a billing account with a card on file, so the key won't work until you add one.\n\n\nThe card is charged only for usage above the free allowance on each product, so a prototype that stays inside the allowance should show nothing owed.\n\n\nThere's no separate personal tier for personal projects. A hobby project gets the same per-product allowance as a company, under the same billing rules and terms of service.\n\n\nBeing small protects you from nothing, which is why the cap you set before launch matters more than the size of the project.\n\n\n### What happens if I go over the free monthly limit?\n\n\nPast the free allowance, Google bills the excess at the paid rate for each product, and that rate differs from one product to the next. Nothing stops the calls by default.\n\n\nA looping flow or a public key someone else copies will keep running up the meter until you set a quota or disable the key. A budget alert only emails you, so treat a daily quota cap as the real brake.\n\n\n### Can I use OpenStreetMap instead of Google Maps for free?\n\n\nOften, yes. The underlying map data is open, and several services and libraries build on it. The free servers the project itself runs have usage policies that rule out heavy or commercial traffic, though.\n\n\nFor anything beyond light testing, either use a hosted provider with its own free terms or run your own tile and geocoding server. In both cases, read the provider's current terms before you build on them.\n\n\nTo check what you've been charged so far, open the billing section of the Google Cloud console for the project that owns your key. The reports can be broken down by product, so you can see which call is generating the cost.\n\n\nCheck it after your first real test run, not at the end of the month, and set a budget alert at the same time.",
+  "published_at": "2026-12-05T03:00:07+00:00",
+  "first_seen_at": "2026-12-05T13:06:24.262185+00:00",
+  "content_hash": "sha256:8e04865bf2aa6f9739768eceeeecbccb5f1bfed092a719af24c168415ae4ecbc"
+}

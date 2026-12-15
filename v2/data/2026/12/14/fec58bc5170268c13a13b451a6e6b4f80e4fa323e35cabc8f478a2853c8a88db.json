@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "fec58bc5170268c13a13b451a6e6b4f80e4fa323e35cabc8f478a2853c8a88db",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/airtable-netsuite-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/airtable-netsuite-integration-how-to-set-it-up-2026",
+  "title": "Airtable NetSuite Integration: How to Set It Up (2026)",
+  "summary": "Build an Airtable NetSuite integration to automatically sync finance records between your accounting system and team workspace using automation tools.",
+  "body_markdown": "## Frequently asked questions\n\n\nOnce more than one flow is running, a few questions come up, and each has a short answer.\n\n\nYes, by building two separate flows, one per direction, rather than one flow that does both. Each flow starts from its own app's trigger, so a change in Airtable and a change in NetSuite are handled independently.\n\n\nThe risk is a loop, where each write triggers the other flow. Avoid it by writing back only a small set of fields, such as status or notes, and by skipping any update that your own flow just made.\n\n\nBecause NetSuite stays the system of record, keep the fields it owns read-only in Airtable. Airtable's web API documentation and NetSuite's REST web services documentation describe the record operations both flows rely on.\n\n\n### Do I need a developer to connect NetSuite to Airtable?\n\n\nNot for flows built from each app's listed triggers and actions, which you configure by choosing fields. Someone with NetSuite administrator access does need to set up the integration credentials once.\n\n\nIf you add an HTTP request step, the work becomes reading API documentation and shaping JSON, which a technically minded operations person can do, but it is no longer pure point-and-click. NetSuite's help documentation covers token-based and OAuth 2.0 authentication.\n\n\n### Can I self-host the workflow so NetSuite data stays on my servers?\n\n\nYou can if you choose an automation platform that is open source and runs on your own infrastructure; hosted platforms can't offer this. Be clear about what it moves. It keeps the middle step, where records pass through, under your control.\n\n\nAirtable is itself a cloud service, so the data still ends up there. Self-hosting also makes you responsible for updates, uptime, and stored credentials.\n\n\n### What do I do when a NetSuite action I need is not available?\n\n\nUse the platform's HTTP request step, which in some tools is named Custom API Call, and call NetSuite's REST record API directly.\n\n\nFor reads that span several record types, NetSuite's SuiteQL query endpoint, described in its REST documentation, lets you ask for exactly what you need.\n\n\nThe HTTP request step then carries your own authentication and error handling, so keep it small and leave everything around it on the standard actions. If you find yourself adding many such steps, that is the signal to consider custom code.",
+  "published_at": "2026-12-14T14:26:39+00:00",
+  "first_seen_at": "2026-12-14T22:40:39.099504+00:00",
+  "content_hash": "sha256:7a0cbb25307fcb4f1f87fa8b8076dea9d86bc06929875d3567aa12c2a9015dd8"
+}

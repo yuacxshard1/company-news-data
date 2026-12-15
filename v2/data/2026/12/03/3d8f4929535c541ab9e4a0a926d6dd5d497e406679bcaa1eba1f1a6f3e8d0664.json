@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "3d8f4929535c541ab9e4a0a926d6dd5d497e406679bcaa1eba1f1a6f3e8d0664",
+  "company_key": "yc-inventive-ai",
+  "company_name": "Inventive AI",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.inventive.ai/blog-posts/rfp-portal-browser-extension",
+  "canonical_url": "https://www.inventive.ai/blog-posts/rfp-portal-browser-extension",
+  "title": "Is There a Browser Extension for Filling Out RFP Portals?",
+  "summary": "Inventive AI's Chrome extension answers RFP and security questionnaires inside web portals, follows cascading questions and syncs answers back.",
+  "body_markdown": "Yes. Inventive AI's Chrome extension answers RFP and security questionnaires inside web portals such as Coupa, Ariba and Jaggaer, using cited answers from your connected knowledge sources. Nobody copies questions into a spreadsheet and pastes answers back.\n\n\n## Why does a portal questionnaire need a browser extension?\n\n\nA portal questionnaire has no file to download, so automating it means reading and filling the page itself. Chrome extensions do this with[content scripts](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts) . Three technical points matter when choosing one:\n\n\n- **Permissions:** extensions need access per site, and asking for wider access[shows users a warning at install](https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions) .\n- **Updates:** under Manifest V3, extensions[can't load code remotely](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3) , so when a portal changes its layout, the extension needs a shipped update.\n- **Rollout:** IT can[install an extension for everyone by policy](https://chromeenterprise.google/policies/extension-install-forcelist/) .\n\n\n## Does the extension handle multi-page questionnaires?\n\n\nYes. It reads questionnaires that run across several portal pages, so long assessments get answered section by section.\n\n\n## Does it follow cascading or conditional questions?\n\n\nYes. When an answer opens follow-up questions, the extension answers those too. This is common in security portals, where a \"No\" triggers a request for compensating controls.\n\n\n## Can I bring portal answers back into my Inventive AI project?\n\n\nYes. Sync runs both ways: answers given in the portal come back into the project, so the record of what was submitted stays complete and reusable.\n\n\n## What if the extension doesn't detect a portal question?\n\n\nMap it by hand. Select the question on the page and link it to the right field, and the extension answers it like any other.\n\n\n## Does it detect custom dropdowns in a portal?\n\n\nYes. The extension recognizes custom dropdown fields and picks from the options the portal allows.\n\n\nQuestionnaires that arrive as files can be uploaded as Excel, Word or PDF instead, then exported back for submission. Both routes run through[Portal Answers](https://www.inventive.ai/features/portal-answers) .\n\n\n**Pro tip:** list the three portals your team actually submits through, and ask for a live run in each one.",
+  "published_at": "2026-12-03T14:11:03+00:00",
+  "first_seen_at": "2026-12-14T20:14:39.967832+00:00",
+  "content_hash": "sha256:8f1b1168f3673c33beb5fce35e4e4cf97edf5bd4828a4070674cfee11e45ea45"
+}

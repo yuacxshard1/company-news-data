@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ceea0ecc1a4be0621fac4c444da2b777dae1ab30d742b7d6fdd0ecd02dbe0d97",
+  "company_key": "yc-blink-new",
+  "company_name": "Blink",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://blink.new/blog/context-engineering-ai-coding-guide",
+  "canonical_url": "https://blink.new/blog/context-engineering-ai-coding-guide",
+  "title": "Context Engineering: The AI Coding Skill That Matters in 2026",
+  "summary": ">",
+  "body_markdown": "上下文工程意味着有意识地为 AI 代理提供正确的信息——关于你的代码库、约定和约束——以便它能产生准确、一致的输出。你不需要为每个请求精心设计提示，而是构建一个指导每次会话的持久上下文。\n\n\n提示工程侧重于单个请求的措辞。上下文工程侧重于代理在执行之前和期间所拥有的信息。对于代理式编码，上下文工程的影响更大，因为代理可以自主运行长时间任务——它们无法在每一步都被重新提示。\n\n\n包含：技术栈和版本、命名约定、测试框架、架构决策、禁止做什么（以及原因）、数据库模式和当前冲刺上下文。保持简洁——最好不超过 100 行。更长的文件不一定更好；相关性比长度更重要。\n\n\n每当你做出重大的架构决策、添加新的框架或库、建立新的约定，或者发现代理反复犯同样的错误时，就应更新它。一个 6 个月未更新的 CLAUDE.md 可能已经遗漏了上一季度做出的决策。\n\n\n是的，尽管机制有所不同。Copilot 在其代理模式下使用` .copilot/instructions.md` 来处理项目级指令。对于内联补全，上下文来自编辑器中打开的文件和最近的编辑。原则——清晰的范围、明确记录的约定、负空间决策——无论使用何种工具都适用。\n\n\n记录你决定不做什么以及为什么。“我们使用 REST 而不是 GraphQL，因为团队缺乏 GraphQL 专业知识。”这可以防止代理自信地建议你已评估并拒绝的方法。这是最被忽视的上下文工程技术。\n\n\n` /compact` 命令可以总结一个长会话中先前的对话，保留关键决策，同时为新指令腾出上下文空间。在长会话中每 60-90 分钟使用一次。它与` /clear` （完全清除上下文）不同——` /compact` 在压缩上下文的同时保留它。",
+  "published_at": "2026-04-14T17:43:50+00:00",
+  "first_seen_at": "2026-12-14T21:54:53.069169+00:00",
+  "content_hash": "sha256:9a58054f28cc2cddf36f283a0460c1bfca43274488491fc1f8d104fad9a4cec6"
+}

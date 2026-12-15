@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "97b8ab0a6a91687efbb92493a69697d9f9fc3cb7dd8aefdc20d71b3d3cd3987c",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+  "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+  "summary": "Discover more about what's new at AWS with Amazon EKS Cluster Insights now provides CA rotation worker node status",
+  "body_markdown": "[Amazon Elastic Kubernetes Service (Amazon EKS)](https://aws.amazon.com/eks/) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and upgrades. The new insight helps platform teams keep worker nodes connected during a cluster CA rotation.\n\n\nWorker nodes that don't trust the successor CA lose connectivity to the cluster when it is activated. AWS automatically updates Amazon EKS Auto Mode and AWS Fargate worker nodes so they stay connected, while you update the nodes you manage, such as managed node groups. The insight appears automatically when a CA rotation on your cluster requires action, and it shows the readiness status of each worker node, along with the activation date and a recommended next step.\n\n\nThe CA rotation worker node status insight is available in the Amazon EKS console and API at no additional cost, and there is nothing to enable. It is available in all AWS Regions where Amazon EKS CA rotation is available. To learn more, see[Rotate the EKS cluster certificate authority (CA)](https://docs.aws.amazon.com/eks/latest/userguide/certificate-authority-rotation.html) and[the cluster insights documentation](https://docs.aws.amazon.com/eks/latest/userguide/cluster-insights.html) .",
+  "published_at": "2026-12-09T08:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:49310fc8c9d04affe6898c0917420998a56b3a38e81bf196268a9b9686cd7764"
+}

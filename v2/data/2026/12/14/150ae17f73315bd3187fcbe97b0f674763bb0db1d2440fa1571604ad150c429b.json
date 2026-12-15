@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "150ae17f73315bd3187fcbe97b0f674763bb0db1d2440fa1571604ad150c429b",
+  "company_key": "yc-resend",
+  "company_name": "Resend",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://resend.com/changelog/feedback-api",
+  "canonical_url": "https://resend.com/changelog/feedback-api",
+  "title": "Product Feedback API",
+  "summary": "Agents and developers can now send feedback to Resend through the API, the CLI, and the MCP server.",
+  "body_markdown": "The people and agents building with Resend are the first to notice when a doc is missing a detail or a tool returns something confusing.\n\n\nTo make reporting those friction points easier, today we're announcing a new endpoint for **sending in feedback programmatically** .\n\n\nYou can send in feedback through the **API, the CLI, and the MCP server** .\n\n\n## Let your agent report it\n\n\nConnect your agent to the[Resend MCP server](https://resend.com/docs/mcp-server) and it can call the` submit-feedback` tool when a doc is unclear or wrong, or a Resend tool fails in a way that looks like a bug.\n\n\nYou can also ask it to send feedback for you:\n\n\n```text\nSend feedback to Resend  :   the Send Batch Emails docs should list the fields that batch sending ignores  .\n```\n\n\nThe best feedback mentions what you tried, what happened, and what you expected.\n\n\n## Send feedback with the API\n\n\nCall` POST /feedback` with a` message` of up to 10,000 characters. Optionally pass` metadata` , up to 8,192 bytes of JSON, with context that helps reproduce the problem, such as the endpoint, docs page, or error code.\n\n\nSubmitting feedback via the API, CLI, or MCP requires a full-access API key.\n\n\n```text\ncurl     -X   POST   'https://api.resend.com/feedback'     \\           -H     'Authorization: Bearer re_xxxxxxxxx'     \\           -H     'Content-Type: application/json'     \\           -d     '{     \"message\": \"Send Batch Emails should list the fields that batch sending ignores.\",     \"metadata\": {       \"page\": \"/api-reference/emails/send-batch-emails\"     }   }'\n\n\n```\n\n\nThe endpoint returns the ID of the feedback:\n\n\n```text\n{        \"object\"  :     \"feedback\"  ,        \"id\"  :     \"4ef9a417-02e9-4d39-ad75-9611e0fcc33c\"     }\n```\n\n\nDon't include API keys or other secrets. Resend redacts API keys it finds in` message` and` metadata` .\n\n\n## Conclusion\n\n\nEvery report goes to the Resend team and helps us improve the docs, the API, the CLI, and the MCP server.\n\n\nTo learn more, check out the[Submit Feedback API reference](https://resend.com/docs/api-reference/feedback/submit-feedback) .",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T23:41:43.474871+00:00",
+  "content_hash": "sha256:60e8f392260a840380fcb856d337a9fdaaf597b8ac2bbc3e4a96d09033cd8f97"
+}

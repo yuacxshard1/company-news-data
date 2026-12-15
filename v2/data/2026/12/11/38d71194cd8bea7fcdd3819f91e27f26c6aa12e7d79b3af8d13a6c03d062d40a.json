@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "38d71194cd8bea7fcdd3819f91e27f26c6aa12e7d79b3af8d13a6c03d062d40a",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+  "title": "Amazon S3 Vectors now supports server access logging",
+  "summary": "Discover more about what's new at AWS with Amazon S3 Vectors now supports server access logging",
+  "body_markdown": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files.\n\n\nWhen you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captures the requester, operation, vector bucket, vector index, response status, and request timing, using the same space-delimited format as S3 server access logs for general purpose buckets. Records for query requests also show whether the request included a query vector, query text, a metadata filter, or a pagination token. This lets you reuse your existing log analysis workflows to query S3 Vectors logs with any query engine of your choice such as Amazon Athena or DuckDB.\n\n\nServer access logging for S3 Vectors is available in all AWS Regions except for AWS GovCloud (US) Regions. You can enable it using the AWS Management Console, AWS CLI, or the S3 Vectors API. To learn more, visit the[S3 Vectors overview page](https://aws.amazon.com/s3/features/vectors/) and[S3 Vectors server access logging](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html) in the Amazon S3 User Guide.",
+  "published_at": "2026-12-11T14:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:21762c7d5cab932aaace63e4ca4495db949e7db1cfa3d1e63caf2df8840f5c90"
+}

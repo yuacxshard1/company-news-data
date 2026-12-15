@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "b90a4df0aa4ce429d8a63655252ba388e8cfeaabf202f51354f4635f9066b783",
+  "company_key": "yc-flick",
+  "company_name": "Flick",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://flick.art/blog/what-is-happywan",
+  "canonical_url": "https://flick.art/blog/what-is-happywan",
+  "title": "What Is HappyWan? Alibaba's AI Video Model Explained",
+  "summary": "What is HappyWan? Alibaba's video model makes long shots with sound. How it relates to Wan 3.0, what it costs in credits, and how to use it in Flick.",
+  "body_markdown": "### Who makes HappyWan?\n\n\nHappyWan is made available by Alibaba Cloud through its Model Studio platform, which describes it as an all-in-one reference video generation model. Flick runs it under the name HappyWan on its video nodes.\n\n\n### Is HappyWan Wan 4.0?\n\n\nAlibaba Cloud does not call it that: Model Studio lists HappyWan as its own series, separate from the Wan models, and its newest Wan release is Wan 3.0. Flick runs both, as separate models.\n\n\n### What is the difference between HappyWan and Wan 3.0?\n\n\nIn Flick, HappyWan runs longer single takes, up to 45 seconds against 30 for Wan 3.0, and takes up to 20 reference images in Omni Reference against 10, while Wan 3.0 costs less per second.\n\n\n### How much does HappyWan cost?\n\n\nIn Flick, a 5 second HappyWan shot costs 60 credits at 480p, 120 at 720p and 240 at 1080p, and the longest shot, 45 seconds at 720p, costs 1,080.\n\n\n### Does HappyWan make sound?\n\n\nYes. HappyWan makes sound with the picture in the same pass, including spoken lines written in quotes, and the price is the same with sound on or off.\n\n\n### Can I use HappyWan for free?\n\n\nHappyWan needs Flick's Casual plan or higher, from $5 a month. A new Flick account gets 100 credits, which you can spend on the image models that make start frames and reference images.\n\n\n### How long can a HappyWan video be?\n\n\nA HappyWan shot in Flick runs 2 to 45 seconds, in any whole second, made in one pass with its sound, and Extend Video continues a clip of 2 to 45 seconds past its last frame.",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:40:18.037899+00:00",
+  "content_hash": "sha256:2d404bdeee14b9426b1d4596391d79732102488cd21effaf841f9f72d5dc928a"
+}

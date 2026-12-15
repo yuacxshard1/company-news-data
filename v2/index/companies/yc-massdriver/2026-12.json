@@ -3,6 +3,16 @@
     {
       "company_key": "yc-massdriver",
       "company_name": "Massdriver",
+      "doc_id": "076cc6785789ac26a251bb0b94ef1bd4905db814ba41b94032863915016745ef",
+      "first_seen_at": "2026-12-14T20:47:03.086594+00:00",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "On Saturday, December 5, someone used two of HashiCorp's GitHub bot accounts to push malicious branches to 12 repositories, including Vault, Consul, Packer, and several of the most widely used Terraform providers.",
+      "title": "The HashiCorp CI Breach Is a Pipeline Problem"
+    },
+    {
+      "company_key": "yc-massdriver",
+      "company_name": "Massdriver",
       "doc_id": "1b51ca6c8ab9f61754c78519a8cdfb2149874948d1924540c2a7469b2e9ccaea",
       "first_seen_at": "2026-12-02T23:15:24.873326+00:00",
       "published_at": "2026-12-01T00:00:00+00:00",
@@ -23,12 +33,72 @@
     {
       "company_key": "yc-massdriver",
       "company_name": "Massdriver",
+      "doc_id": "5a60b8de408bd617d001eda5008ac102ce1efb61786b93ed4c368ba2ac25e82d",
+      "first_seen_at": "2026-12-14T20:47:03.086594+00:00",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "When a database, network, or cluster changes, the Terraform stacks that read its outputs go stale until someone applies them. How teams chain dependent deploys today, and how to deploy dependents in order from the dependency graph.",
+      "title": "How to Deploy Dependent Infrastructure in Order When Something Upstream Changes"
+    },
+    {
+      "company_key": "yc-massdriver",
+      "company_name": "Massdriver",
+      "doc_id": "84a9a091a557438827249fa9d8e1999d8f6d8eba08636de848d0d8fa053fbec8",
+      "first_seen_at": "2026-12-14T20:47:03.086594+00:00",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "Approving a Terraform apply means a trip to another tool. How to post each proposed infrastructure change to Slack and approve or reject it with a button.",
+      "title": "How to Approve a Terraform Apply from Slack"
+    },
+    {
+      "company_key": "yc-massdriver",
+      "company_name": "Massdriver",
+      "doc_id": "a15f8e99b43118ca7ae9f586381438a9437fb546ca381dbe62a5338825626375",
+      "first_seen_at": "2026-12-14T20:47:03.086594+00:00",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "Git history of tfvars shows what someone merged, not what was deployed. How to write the configuration of every successful deployment to GitHub, with secrets masked, so you can review, diff, and audit what actually runs.",
+      "title": "How to Keep an Audit Trail of Infrastructure Configuration in Git"
+    },
+    {
+      "company_key": "yc-massdriver",
+      "company_name": "Massdriver",
+      "doc_id": "a7e56485158cc69d0823ac51aad191ebda638a83d1f3ae792ebc7586fc227204",
+      "first_seen_at": "2026-12-14T20:47:03.086594+00:00",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "HashiCorp's CI bot accounts reportedly held release-signing credentials and registry tokens. Pipelines full of credentials are hard to secure. What changes when continuous delivery models the environment instead of a sequence of jobs.",
+      "title": "Continuous Delivery Should Model the Environment"
+    },
+    {
+      "company_key": "yc-massdriver",
+      "company_name": "Massdriver",
       "doc_id": "bceed61159dfb7027025236655020269cb4b87b1e9cf4224adf14f51db7b0872",
       "first_seen_at": "2026-12-02T23:15:24.873326+00:00",
       "published_at": "2026-12-02T00:00:00+00:00",
       "source_kind": "rss",
       "summary": "Terraform and OpenTofu have no rollback command. How teams roll back failed infrastructure deployments today, where those scripts break, and how to roll back to the last good deployment automatically.",
       "title": "How to Automatically Roll Back a Failed Terraform Apply"
+    },
+    {
+      "company_key": "yc-massdriver",
+      "company_name": "Massdriver",
+      "doc_id": "c05b9193e9dc4f7f14fb66914cba65f59a4591328f9095b62318b66bc493e34f",
+      "first_seen_at": "2026-12-05T05:43:16.628603+00:00",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "Change freezes for peak season, holidays, and weekends usually live in a calendar invite and a CI date check. How to enforce deploy freeze windows on every path to production, with exemptions and an emergency lift.",
+      "title": "How to Enforce a Change Freeze for Infrastructure Deployments"
+    },
+    {
+      "company_key": "yc-massdriver",
+      "company_name": "Massdriver",
+      "doc_id": "cd557224fd9c09ede7fe7133473faf13bfa9b19400d30ac162f2ae70c84078bf",
+      "first_seen_at": "2026-12-14T20:47:03.086594+00:00",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "A side-by-side look at the security models of pipeline-based and environment-based continuous delivery: where credentials live, what a stolen CI token gets, how changes reach production, and what you can answer after an incident.",
+      "title": "The Security Architecture of Environment-Based Continuous Delivery"
     }
   ],
   "company_key": "yc-massdriver",

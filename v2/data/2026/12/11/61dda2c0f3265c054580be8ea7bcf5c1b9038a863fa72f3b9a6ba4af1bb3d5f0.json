@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "61dda2c0f3265c054580be8ea7bcf5c1b9038a863fa72f3b9a6ba4af1bb3d5f0",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+  "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+  "summary": "Discover more about what's new at AWS with AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+  "body_markdown": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure.\n\n\nWhen you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to encrypt the Connection ID following the IETF QUIC-LB specification, so only NLB can decode the routing information it needs to maintain session stickiness. Observers on the network see only opaque CID values.\n\n\nKeys rotate automatically every 7 days by default, and you can adjust the schedule in Secrets Manager or rotate on demand. Up to six keys can be active at once, and the oldest key is retired automatically at each rotation. Targets can retrieve keys through Secrets Manager APIs, the Secrets Manager Agent, the Amazon EKS Secrets Store CSI Driver, or Secrets Manager caching libraries.You enable CID Encryption when you create a target group.\n\n\nQUIC CID Encryption is available at no additional charge in all AWS commercial, AWS GovCloud (US) and China Regions where NLB supports QUIC.[Standard Secrets Manager pricing](https://aws.amazon.com/secrets-manager/pricing/) applies. To learn more, see the[NLB User Guide.](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/quic-cid-encryption.html)",
+  "published_at": "2026-12-11T08:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:c6327a742e94cd8302488aab1496882d80be940bf2e43951e94edf3be83f3363"
+}

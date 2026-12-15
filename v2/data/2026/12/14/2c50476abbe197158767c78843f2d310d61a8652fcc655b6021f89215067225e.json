@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2c50476abbe197158767c78843f2d310d61a8652fcc655b6021f89215067225e",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-build-a-discord-to-zendesk-integration",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-build-a-discord-to-zendesk-integration",
+  "title": "How to Build a Discord to Zendesk Integration",
+  "summary": "Discord Zendesk integration can be set up without code in under an hour. You'll understand which triggers and actions to use and when to add HTTP requests.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Cost and hosting\n\n\nCan I connect Discord and Zendesk for free?\n\n\n**Usually only in part** . Discord costs nothing to connect, but Zendesk API access depends on your Zendesk plan, and most automation platforms cap runs or steps on their free tier.\n\n\nA low-volume test build can cost nothing. A live support queue'll probably hit one of those limits, so check your Zendesk plan and the platform's free tier before you build.\n\n\nCan I self-host a Discord Zendesk integration?\n\n\nYes, if the automation platform itself can be self-hosted. Discord and Zendesk are both reached over their public APIs, so nothing about the pair forces a hosted tool.\n\n\nSelf-hosting does move uptime, updates and a public address for incoming webhooks onto you. If the platform's hosted-only, the answer's no.\n\n\n### Threads and coding\n\n\nCan Zendesk tickets create Discord threads automatically?\n\n\nYes, with one caveat about how. Zendesk can fire a webhook when a ticket's created or updated, and that can hit a Discord webhook URL to post a message.\n\n\nPosting into an existing thread, or starting a post in a forum channel, is also possible with a webhook.\n\n\nStarting a thread from an existing message needs a bot, so if your platform has no thread action, use an HTTP request step against Discord's API. The same route carries later ticket updates back into that thread.\n\n\nTreat the channel as less private than your helpdesk. Anyone with access to it sees whatever you send, so post the ticket number, subject and a link, and leave email addresses and message bodies in Zendesk.\n\n\nDo I need to code to connect Discord and Zendesk?\n\n\nNo. The triggers and actions each app exposes cover the common flows, and you map fields by clicking.\n\n\nYou only touch anything code-like when a step's missing, and then it's a configured HTTP request or webhook with a URL, a method and a JSON body, not a program.\n\n\n### Troubleshooting\n\n\nWhy is my Discord trigger not picking up messages?\n\n\nAlmost always because the connection's a webhook, and a Discord webhook can only send messages, not read them. Reading a channel needs a bot that's been invited to your server. Once you have a bot, check these in order:\n\n\n1. The bot's in the server and can view the channel you selected.\n2. The bot's message content permission's switched on in the Discord developer settings, or messages arrive empty.\n3. The trigger points at the right channel, not a similarly named one.\n4. Your platform checks for new messages on a schedule, so a short delay's normal and doesn't mean it's broken.",
+  "published_at": "2026-12-14T07:12:03+00:00",
+  "first_seen_at": "2026-12-14T22:40:39.099504+00:00",
+  "content_hash": "sha256:f19c61f268c8dc8865a02aae3baeadc9a2fede75c72add8946f8340c3c949e8b"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "630301e102ec07862fc28d3843885a0f5a23b297d1b70e3f621091d3e5590379",
+  "company_key": "microsoft-corporation-common-stock",
+  "company_name": "Microsoft Corporation",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "rss",
+  "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
+  "canonical_url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
+  "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
+  "summary": "Dutch National Ballet pilots a new AI tool to improve accessibility for audiences with visual disabilities.",
+  "body_markdown": "Making something like ballet more accessible is complex, not least because people’s visual experiences and needs vary considerably.\n\n\nBrenda van Kranen and her partner, Frans Voskuijl, who live in Alkmaar, enjoy live performances, especially cabaret. Van Kranen has about 20% of her vision in one eye that is expressed as tunnel vision, and her other eye is artificial. Because of cataracts at birth, Voskuijl has about 20% of his vision, mostly for distance—with glasses he can see about a meter away. His right eye can see only light and dark.\n\n\n“It’s misunderstood,” van Kranen says. “Most people think you’re blind or you can see. It’s hard to explain what you can see or not.”\n\n\nFor van Kranen, one of the advantages of the system being developed is simplicity. The narration is delivered through discreet headphones with a small handheld controller to adjust the volume. “Otherwise I would use my cell phone to see what’s happening,” she says. “But you cannot do it here because people will have problems with the light of my phone.”\n\n\nWhile the score by Pyotr Ilyich Tchaikovsky is widely recognized, each choreographer and ballet company brings their own twist to the performance.\n\n\nThe story itself may differ depending on the ballet company. In fact, “Swan Lake” is head-spinning in its diversity—endings range from tragedy to happily ever after. In Dutch National Ballet’s version, the prince defies the sorcerer but drowns in the lake.\n\n\nThat means Axians’ work is tailored to Dutch National Ballet’s production. Axians uses[Azure OpenAI models in Microsoft Foundry](https://azure.microsoft.com/en-us/products/ai-foundry/models/openai) to analyze the video to produce narration. Based on samples of video frames at certain intervals in sequence, the AI can infer what is happening onstage, whether a dancer is turning left or right or jumping, or a change in the décor, explains Teun van de Laar, an AI and data engineer with Axians.\n\n\n“That is all turned into text, and the text is matched to whenever that frame was in the reference video,” he says. Then[Azure Speech](https://azure.microsoft.com/en-us/products/ai-foundry/tools/speech/) transforms the narration to audible speech, and “we check whether that piece of speech will fit in the range of time that we have for it.”",
+  "published_at": "2026-12-10T14:29:42+00:00",
+  "first_seen_at": "2026-12-14T20:28:10.190234+00:00",
+  "content_hash": "sha256:c9ae9318cb7071e75f2f06027497e8ddbe6d6bdb21756f59c381326fd642871c"
+}

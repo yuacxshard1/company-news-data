@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ea241af2264bc4bb6f0a3a5190e23254689e66da809cd7c07ec69161e242f723",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/discord-gitlab-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/discord-gitlab-integration-how-to-set-it-up-2026",
+  "title": "Discord GitLab Integration: How to Set It Up (2026)",
+  "summary": "Discord GitLab integration posts selected events to Discord, letting you filter which issues and pipelines reach your team with no code.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can I connect Discord and GitLab for free?\n\n\nYes for the basic notification flow: a Discord channel webhook costs nothing, and GitLab's built-in Discord integration only needs that webhook URL pasted into the project's integration settings. Check your GitLab tier's integration list before relying on it.\n\n\nEven where an automation tool offers a free plan, task or run limits differ, so a noisy project can exhaust one. Filter events first and the free tier goes further.\n\n\nOn self-managed GitLab, yes, provided your GitLab server can reach Discord and, if you use an automation tool, that tool's webhook address. Self-managed instances often sit behind firewalls or restrict outbound requests, so the usual failure's network policy, not configuration.\n\n\nIf notifications don't arrive, ask your administrator about outbound webhook rules before debugging the workflow itself.\n\n\n### Can I send GitLab alerts to a Discord thread or private channel?\n\n\nYes for a private channel, because a Discord webhook belongs to whichever channel you create it in and the channel's permissions decide who reads it.\n\n\nThreads are less direct. Discord's webhook API accepts a thread identifier, so a workflow that calls the webhook itself through an HTTP step can target one. Don't assume the native integration's single URL field offers the same control.\n\n\n### Can a Discord command create a GitLab issue?\n\n\nYes, but it needs more than a notification flow. A slash command sends an interaction to an endpoint you control, and that endpoint must acknowledge it quickly and then call GitLab's issues API with a token scoped to the project.\n\n\nIf it can receive and answer Discord interactions, an automation tool can serve as that endpoint. Otherwise a small bot's the sturdier choice. Start with the one-way notification and add this only when someone is actually copying details by hand.\n\n\n### What do I do if the integration lacks the step I need?\n\n\nFall back to a generic GitLab webhook feeding an automation tool, and call the missing API yourself. The native integration covers a fixed, smaller set of events, while generic webhooks cover more, including comments, jobs, releases, and milestones.\n\n\nTo reach any Discord or GitLab endpoint the built-in actions skip, use your tool's HTTP request step. That costs you some setup and ongoing maintenance, so use it for the specific gap and keep the native integration for everything it already handles.",
+  "published_at": "2026-12-14T07:16:27+00:00",
+  "first_seen_at": "2026-12-14T22:40:39.099504+00:00",
+  "content_hash": "sha256:f07b747082fe36c5a466d71e97051b62670996a04f3d0fb019535fc7544963ec"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "dc11ce6cfe790ccdf8607002731f58c8117b404adb5aac17f49790ca9a2a36c4",
+  "company_key": "yc-resend",
+  "company_name": "Resend",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://resend.com/changelog/identity-check-protection",
+  "canonical_url": "https://resend.com/changelog/identity-check-protection",
+  "title": "Identity Check Protection",
+  "summary": "Resend now asks you to confirm it's you before performing security-sensitive actions.",
+  "body_markdown": "Today, we're introducing **Identity Check Protection** to give you additional account security by default. Before doing certain security-sensitive actions, Resend asks you to confirm it's really you.\n\n\nEmail account takeovers are particularly dangerous. Email is **central to authentication and identity** in most applications and losing control endangers both you and your recipients.\n\n\nIf an outside party gains access to your account they not only **violate trust with your recipients** , but can also **damage your sending reputation** .\n\n\nIdentity check protection adds a layer of security to protect against these kinds of attacks.\n\n\n## Which actions are protected\n\n\nYou'll be asked to verify before you:\n\n\n- **Create an API key**\n- **Approve an OAuth app**\n- **Add an MFA device**\n- **Disable MFA**\n- **Generate new recovery codes**\n- **Invite a team member**\n\n\n## How you verify\n\n\nHow you verify depends on whether you have MFA turned on:\n\n\n- **MFA on** : enter the code from your authenticator app\n- **MFA off** : enter a 6-digit code Resend emails you (expires in 10 minutes)\n\n\nIf the email doesn't arrive and you signed up with GitHub or Google, you can sign in again with that account instead.\n\n\nIf you haven't turned on MFA yet, go to your[Profile](https://resend.com/profile/authentication) and click \"Enable MFA\".\n\n\n## When verification triggers\n\n\nWe don't want to slow down your day-to-day work. Once you verify, we remember that browser for 10 days. You'll only see the prompt on a **new or unrecognized browser** , which is exactly where a stolen session would come from.\n\n\n## Conclusion\n\n\nIdentity Check Protection is enabled for every account today.\n\n\nIf you have any questions,[please reach out](https://resend.com/help) to us and we'll be happy to help.",
+  "published_at": "2026-12-04T00:00:00+00:00",
+  "first_seen_at": "2026-12-05T05:58:42.919336+00:00",
+  "content_hash": "sha256:528eb672ee3fa4081f85d5dc4dbe553bf6ba175ee75ccab693ffe674280bf6e0"
+}

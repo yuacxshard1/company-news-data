@@ -9,9 +9,9 @@
   "url": "https://opentools.ai/news/chat-data-drive-imports-retrain-remove-source-copy",
   "canonical_url": "https://opentools.ai/news/chat-data-drive-imports-retrain-remove-source-copy",
   "title": "Chat Data broadens Drive imports",
-  "summary": "Check the imported source.",
-  "body_markdown": "##\n\n\nRetirement receipt\n\n\nSuppose a Drive owner retires a handbook, then a scheduled retrain completes. That completion is not a retirement receipt. The[training guide](https://cookbook.chat-data.com/docs/train-with-your-data) says missing Drive originals leave the last imported version; check the agent’s source list and manually remove the handbook before closing its knowledge‑retirement task.\n\n\nIf someone else owns Drive cleanup, assign the Chat Data source removal separately. Accepting that person’s deletion or a successful refresh would leave the documented imported‑copy question unresolved. Retraining updates previously imported files; it does not establish that an absent original was purged.\n\n\nThe undated guide still lists Docs and Sheets; the November 3 release expands formats without announcing new deletion behavior. This is documented analysis, not a test or a guarantee about logs, backups or permission changes.\n\n\nConceptual diagram: OpenTools Team, from Chat Data’s guide; no test performed.",
+  "summary": "Chat Data imports can survive Drive deletion.",
+  "body_markdown": "##\n\n\nRetirement receipt\n\n\nThe undated[training guide](https://cookbook.chat-data.com/docs/train-with-your-data) describes scheduled retraining where available; its type list still names Docs/Sheets. Retraining refreshes imported content after Drive edits; if the Drive file is deleted, its last imported version remains. Manually delete that source from the agent’s Sources.\n\n\nProposed, untested record: agent, target import, Drive owner and Chat Data removal owner. After deletion, inspect that agent’s Sources and record the target’s absence, observer and time. Close only that imported-source task if absence is verified; otherwise leave it open. This proves nothing about logs, backups, permissions or downstream erasure.\n\n\nOriginal diagram: OpenTools Team.",
   "published_at": "2026-11-07T05:42:43.520+00:00",
   "first_seen_at": "2026-11-06T10:08:36.093816+00:00",
-  "content_hash": "sha256:a9fb3c8ae91a4a2f7f42f2160bf703d98f22511fca6cc42762efb5e31acb11dd"
+  "content_hash": "sha256:6fa3a72167cab5308046e0e7775ebdf9ba53037d0c0356bc349f7426dbdb77f4"
 }

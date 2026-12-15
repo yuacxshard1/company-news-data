@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a76c3fcfeaac0508133ed26f6fc63f3447681d293319babccb2c3d02a60950d6",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+  "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+  "summary": "Discover more about what's new at AWS with Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+  "body_markdown": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases.\n\n\nAmazon Location Service is a fully managed service that lets developers add features such as maps, places, routes, geofences, and trackers to their applications. With today's increase, customers running high-throughput workloads such as fleet dispatch, route planning, address geocoding, and map display can scale without first requesting a quota increase, reducing friction when they are onboard new workloads or grow existing ones.\n\n\nThe new default quotas are:\n\n\n-\n\n\nRoutes: The Enhanced CalculateRoutes and CalculateRouteMatrix APIs now default to 100 requests per second (previously 20 and 5). The previous version CalculateRoute and CalculateRouteMatrix APIs now default to 50 requests per second (previously 10 and 5).\n\n\n-\n\n\nPlaces: The Enhanced Geocode and ReverseGeocode APIs now default to 200 requests per second (previously 100), as does the SearchPlaceIndexForPosition API.\n\n\n-\n\n\nMaps: The Enhanced GetTile API now defaults to 5,000 requests per second (previously 2,000), and the Enhanced GetStaticMap API now defaults to 500 requests per second (previously 50).\n\n\nThe new default quotas apply automatically. To go beyond them, request an increase in the[Service Quotas console](https://console.aws.amazon.com/servicequotas/home/services/geo/quotas) . To learn more, see the Amazon Location Service[endpoints and quotas documentation](https://docs.aws.amazon.com/general/latest/gr/location.html) and the[Amazon Location Service Developer Guide](https://docs.aws.amazon.com/location/latest/developerguide/what-is.html) .\n\n\nThe higher default quotas apply in all[AWS Regions where Amazon Location Service is available](https://docs.aws.amazon.com/location/latest/developerguide/location-regions.html) .",
+  "published_at": "2026-12-10T15:07:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:54b5826014c39861630928d7f9efc3d825a6d51b311fa94e92b489ffa81e64f4"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e556bc46f66eb43e3e8227db21900b7eff0deaabfb30fe735d44d3513ca87ed5",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/square-google-calendar-integration-how-to-set-it-up",
+  "canonical_url": "https://www.activepieces.com/blog/square-google-calendar-integration-how-to-set-it-up",
+  "title": "Square Google Calendar Integration: How to Set It Up",
+  "summary": "Square Google Calendar integration automatically syncs your appointments. Find out what accounts and workflow tools you'll need to get started.",
+  "body_markdown": "## Frequently asked questions\n\n\nDoes Square sync with Google Calendar natively? No. **Square has no built-in connection** that writes bookings to Google Calendar, which is why a workflow does the job.\n\n\nSquare's booking triggers tell the workflow that something happened, and Google Calendar's create and update actions put it on the schedule.\n\n\n### Can calendar changes sync back to Square?\n\n\nYes, in principle, but treat Square as the source of truth. Google Calendar has a trigger for changed events, so a second flow can listen for edits and pass them on.\n\n\nWhether Square can receive the change through a ready-made action depends on what its integration exposes. If it doesn't, an HTTP request to Square's booking endpoint covers that step.\n\n\nWatch for a loop: Square updates Google, Google fires its trigger, and the flow writes back to Square again. Keep the reverse flow narrow, for example only moved times, and have it skip changes the first flow just made.\n\n\n### Do I need to write code to connect Square and Google Calendar?\n\n\nNo. Triggers, actions and field mapping are all set up by picking from menus and dropping values from one step into the next.\n\n\nWhere a step is missing, you fill in an HTTP request or webhook step with a URL, a method and the fields to send, which is configuration rather than programming.\n\n\nYou may need to read Square's API documentation to find the right endpoint, but you won't write a program.\n\n\n### Will the workflow add events for bookings made before I turned it on?\n\n\nNo. The trigger fires when a booking is created or changed after the workflow is live, so anything already in Square stays off your calendar.\n\n\nTo fill the gap, build a one-off flow that fetches your existing upcoming bookings with an HTTP request, then creates one event per booking.\n\n\nAdd a check first, such as searching the calendar for an event that carries the booking's ID, so running it twice doesn't produce duplicates. Once it has run, switch it off and leave the live flow in charge.\n\n\n### Can I self-host this workflow?\n\n\nYes, as the flow above shows. Running the automation on your own server keeps the workflow definitions and your connection credentials under your control.\n\n\nBecause Square and Google Calendar remain hosted services, the workflow still talks to both over the internet. Square's webhook also needs a public address to deliver to, so your server must be reachable from outside, with HTTPS in front of it.",
+  "published_at": "2026-12-14T08:56:07+00:00",
+  "first_seen_at": "2026-12-14T22:40:39.099504+00:00",
+  "content_hash": "sha256:7f24dd8980c763ca9e56fb405a9fe7bb3cd2daa13d9dda7345463bdcff25cbd4"
+}

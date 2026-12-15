@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ff0b608d33352a289c1a7f05714d026dc16805956ccb1887286ebb9d66250956",
+  "company_key": "yc-blink-new",
+  "company_name": "Blink",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://blink.new/blog/cve-2026-32922-openclaw-privilege-escalation-fix-guide",
+  "canonical_url": "https://blink.new/blog/cve-2026-32922-openclaw-privilege-escalation-fix-guide",
+  "title": "CVE-2026-32922: OpenClaw Privilege Escalation Fix Guide",
+  "summary": "CVE-2026-32922 OpenClaw privilege escalation (CVSS 9.9): what's affected, how attackers exploit it, and how to fix it in 5 minutes. Updated April 2026.",
+  "body_markdown": "After escalating to` operator.admin` via the token rotation exploit, the attacker calls` system.run` to execute arbitrary shell commands on every node connected to the compromised gateway. Common post-exploitation activity includes installing persistent backdoors in the` extensions/` directory, modifying` ~/.clawdbot/.env` to exfiltrate credentials, and deploying unauthorized skills. Run` ls -la extensions/` and` cat ~/.clawdbot/.env` to check for evidence of tampering.",
+  "published_at": "2026-04-06T04:56:44+00:00",
+  "first_seen_at": "2026-12-14T21:54:53.069169+00:00",
+  "content_hash": "sha256:6832973e07aae81891ef780ea7bef810d56f41a584f893d9a95694948042402b"
+}

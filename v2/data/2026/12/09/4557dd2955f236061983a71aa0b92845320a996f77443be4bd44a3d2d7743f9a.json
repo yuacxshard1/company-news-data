@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4557dd2955f236061983a71aa0b92845320a996f77443be4bd44a3d2d7743f9a",
+  "company_key": "yc-zapier",
+  "company_name": "Zapier",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://zapier.com/blog/best-mcp-servers-codex",
+  "canonical_url": "https://zapier.com/blog/best-mcp-servers-codex",
+  "title": "The 6 best MCP servers for OpenAI Codex in 2027",
+  "summary": "The best MCP servers for OpenAI Codex, with copy-paste install commands: Zapier MCP, GitHub, Context7, OpenAI Docs MCP, Playwright, and Figma.",
+  "body_markdown": "**MCP server**\n\n\n**Best for**\n\n\n**Pricing**\n\n\n**Install**\n\n\n[Zapier MCP](https://zapier.com/blog/best-mcp-servers-codex/#zapier-mcp)\n\n\n10,000+\n\n\nbusiness apps with managed OAuth, raw API passthrough, and Zaps that run 24/7\n\n\nFree plan available; paid plans start at $19.99/month\n\n\n` codex mcp add zapier --url https://mcp.zapier.com/api/v1/connect`\n\n\n[GitHub MCP](https://zapier.com/blog/best-mcp-servers-codex/#github-mcp)\n\n\nPull requests, issues, and CI runs\n\n\nFree (open source)\n\n\n` codex mcp add github --url https://api.githubcopilot.com/mcp/ --bearer-token-env-var GITHUB_PAT_TOKEN`\n\n\n[Context7](https://zapier.com/blog/best-mcp-servers-codex/#context7)\n\n\nUp-to-date package and API documentation\n\n\nFree to start\n\n\n` codex mcp add context7 -- npx -y @upstash/context7-mcp`\n\n\n[OpenAI Docs MCP](https://zapier.com/blog/best-mcp-servers-codex/#openai-docs-mcp)\n\n\nCurrent OpenAI API, Codex, and ChatGPT docs\n\n\nFree\n\n\n` codex mcp add openaiDeveloperDocs --url https://developers.openai.com/mcp`\n\n\n[Playwright MCP](https://zapier.com/blog/best-mcp-servers-codex/#playwright-mcp)\n\n\nAutomated browser verification\n\n\nFree (open source)\n\n\n` codex mcp add playwright -- npx @playwright/mcp@latest`\n\n\n[Figma MCP](https://zapier.com/blog/best-mcp-servers-codex/#figma-mcp)\n\n\nDesign-to-code and design context\n\n\nFree Starter plan (20 tool calls/month); full access on paid Figma plans\n\n\n` codex mcp add figma --url https://mcp.figma.com/mcp`",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:06:48.949255+00:00",
+  "content_hash": "sha256:6d2e7a07910b51db2aa0b37aae3538cee2dae9719530236da376b4da46668d80"
+}

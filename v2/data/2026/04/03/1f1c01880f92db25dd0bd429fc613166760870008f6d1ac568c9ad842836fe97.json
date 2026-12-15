@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "1f1c01880f92db25dd0bd429fc613166760870008f6d1ac568c9ad842836fe97",
+  "company_key": "yc-blink-new",
+  "company_name": "Blink",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://blink.new/blog/openclaw-2026-4-1-whats-new-update-guide",
+  "canonical_url": "https://blink.new/blog/openclaw-2026-4-1-whats-new-update-guide",
+  "title": "OpenClaw v2026.4.1: What's New — Task Board & Bedrock Guardrails",
+  "summary": "OpenClaw v2026.4.1 adds a chat-native /tasks board and Bedrock Guardrails support. Here's every change, how to upgrade, and what it means for hosted users.",
+  "body_markdown": "1\n\n\n#### Pull the latest image\n\n\nRun` docker pull openclaw/openclaw:latest` or pin to` 2026.4.1` if you prefer explicit version control.\n\n\n2\n\n\n#### Restart your containers\n\n\nRun` docker compose down && docker compose up -d` to restart with the new image.\n\n\n3\n\n\n#### Verify the version\n\n\nCheck the OpenClaw admin panel or run` docker exec <container> openclaw --version` to confirm you're on v2026.4.1.\n\n\n4\n\n\n#### Review new config options\n\n\nCheck the updated` openclaw.json` schema for new fields added in v2026.4.1 (Bedrock Guardrails config, failover chain, task board settings).",
+  "published_at": "2026-04-03T04:29:42+00:00",
+  "first_seen_at": "2026-12-14T21:54:53.069169+00:00",
+  "content_hash": "sha256:49883137993d74b31da21774b1d5a04f1d08ce2d360d1e332dcf99f6fc5c9214"
+}

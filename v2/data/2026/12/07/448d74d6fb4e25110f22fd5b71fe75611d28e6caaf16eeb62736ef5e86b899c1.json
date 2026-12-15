@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "448d74d6fb4e25110f22fd5b71fe75611d28e6caaf16eeb62736ef5e86b899c1",
+  "company_key": "yc-lemonslice",
+  "company_name": "LemonSlice",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://lemonslice.com/blog/faster-connection-times",
+  "canonical_url": "https://lemonslice.com/blog/faster-connection-times",
+  "title": "Faster connection times",
+  "summary": "LemonSlice avatars connect in a median of 2.4 seconds on LiveKit. In a head-to-head LiveKit test, LemonSlice connected faster than both LiveAvatar (2.74 seconds) and Tavus (4.13 seconds).",
+  "body_markdown": "The median LemonSlice session now connects in 2.4 seconds, measured from when the API request is initiated to the first frame of video.\n\n\n## Why connection time matters\n\n\nConnection time is the first thing every user experiences. Until the avatar appears, they’re looking at an empty frame, and every extra second is a chance to give up before the conversation starts.\n\n\nFast starts also remove the need for workarounds like pre-connecting sessions on page load, which cost billed minutes for sessions nobody uses. At 2.4 seconds, you can start the session when the user clicks.\n\n\n## How we compare\n\n\nWe measured connection time head to head against two other real-time avatar providers on LiveKit: LiveAvatar and Tavus. We used the same LiveKit agent for every session and changed only its avatar plugin.\n\n\nLemonSlice was faster than both, with a median connection time of 2.38 seconds (n=20), against 2.74 seconds for LiveAvatar (n=20) and 4.13 seconds for Tavus (n=20).\n\n\n### How we measured\n\n\n- **What we timed:** from the moment our test client dispatched the agent to the room, to the first frame of the avatar’s video that showed a picture. Dispatch comes slightly before the avatar API request, so these times also include the agent joining the room. Black frames don’t count: a frame counts once three in a row are not black.\n- **Setup:** one LiveKit agent deployed to LiveKit Cloud and kept warm, so agent startup is the same for every provider. The agent starts the avatar as soon as it joins, waits for the first picture, holds for 2 seconds, and leaves. There is no speech-to-text, LLM or text-to-speech in the path, so only the avatar’s startup is being compared.\n- **Client:** the LiveKit Python SDK, on a machine on the US West Coast.\n- **Order:** sessions ran one at a time, rotating between providers in a round robin, all on December 7, 2026.\n- **Settings:** each provider ran with its default settings, using a stock avatar (LemonSlice: an image avatar passed by URL).",
+  "published_at": "2026-12-07T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:49:29.052522+00:00",
+  "content_hash": "sha256:7346b0860e05bacf0cd90f4e61a99ee0d34eb2037765f5c18b1149229adc6205"
+}

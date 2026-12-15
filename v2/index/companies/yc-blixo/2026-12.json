@@ -3,9 +3,29 @@
     {
       "company_key": "yc-blixo",
       "company_name": "Blixo",
+      "doc_id": "3aedb2cf62a69ef375a61ed3c324bf17266e23815169f0b0f99c4acb013d45f4",
+      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
+      "published_at": "2026-12-09T17:26:22+00:00",
+      "source_kind": "html",
+      "summary": "In short In short: accounts receivable automation should cover the full path from invoice creation through payment reconciliation. Automating reminders alone leaves your team with the harder post-payment work: matching deposits, allocating partial payments, handling short-pays and deductions, and reconciling one payment across several invoices. Payment reminders get the most attention because they eliminate repetitive chasing. G2 reviewer data supports that focus: 36.6% of reviewers who mention automation specifically name collections follow-up and payment reminder automation as a primary benefit. Your setup should go further by treating cash application and reconciliation as part of the same workflow.",
+      "title": "How to Automate Accounts Receivable From Invoice Reminder to Payment Reconciliation"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "3fb4c33f5bc7ca1d56af95b86ebacbeea450ce3a528fa70a4462f2e5a343dc5c",
+      "first_seen_at": "2026-12-05T05:07:31.163540+00:00",
+      "published_at": "2026-12-02T17:36:17+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version Use a payment link when a customer has one approved invoice and no reason to log in again. Use a portal when that same customer returns every month with several open invoices and a renewal date. An invoice-specific link lets a customer settle one approved bill online without setting up a separate billing account. A portal gives recurring customers one place to review open invoices, retrieve receipts, and update payment details before renewal. Generating checkout from the invoice record lets the confirmation update that invoice while keeping any unpaid portion open. Large invoices can trigger procurement review or require a purchase order, and some buyers pay through their own systems rather than online checkout. Payments made outside checkout need remittance details so the accounts receivable team can match the receipt to the correct invoice. Stripe documents more than 40 payment methods for reusable Payment Links, although availability depends on eligibility. Three measures separate the two routes on comparable accounts: days sales outstanding, manual follow-up volume, and how often customers ask for a copy of the invoice. Why payment links and portals shape AR automation differently A link resolves to one invoice. A portal resolves to one account. That structure decides which route fits a given customer, and two constraints decide whether either route actually collects: the buyer’s approval process, and whether the cash lands on the invoice you sent.",
+      "title": "Accounts Receivable Automation: Payment Links vs. Portals for One Invoice or Many"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
       "doc_id": "40bbd19294060b86280c99bec6ae14fa271e0ca90450f5bb5253e594a0cea060",
       "first_seen_at": "2026-12-04T00:00:28.212137+00:00",
-      "published_at": "2026-12-02T17:53:57+00:00",
+      "published_at": "2026-12-01T17:36:17+00:00",
       "source_kind": "html",
       "summary": "The Short Version: EU VAT rules require a credit note or another invoice amendment that identifies the original invoice unambiguously and states what changed. A team can use “credit memo” for its internal record and “credit note” for the customer-facing correction, but that naming convention does not replace the required invoice-amendment fields. For automatic application, match the invoice ID, customer, and currency, then check the open balance and applicable tax fields before posting. A $100 credit on a $1,000 invoice leaves $900 due, so a $900 payment only looks short when collections misses the adjustment. The label alone does not decide which tax fields apply.",
       "title": "Credit Memo vs Credit Note: Upflow’s 2026 B2B Finance Guide on Regional Terms and Same-Document Workflows"
@@ -13,12 +33,102 @@
     {
       "company_key": "yc-blixo",
       "company_name": "Blixo",
-      "doc_id": "7f75bbbfc3d2e6f60f9a04ce6773fffdfcba90222f1a68635ae3d8fa1991b574",
-      "first_seen_at": "2026-12-04T00:00:28.212137+00:00",
-      "published_at": "2026-12-01T17:53:57+00:00",
+      "doc_id": "4863f4710df0dc2fde783a9f865defadb479bea8e1f7dafac74c49bdbb0f93f1",
+      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
+      "published_at": "2026-12-10T17:26:22+00:00",
       "source_kind": "html",
-      "summary": "The Short Version If your posted invoice came from a sales order and qualifies for cancellation, use Cancel and make the correction on the original order. A credit note, which Business Central calls a sales credit memo, credits the customer against the original invoice. Switch to a manual sales credit memo once the customer has paid any part of the invoice. The official Correct or cancel a posted sales invoice guide limits Cancel and Correct to unpaid invoices that haven’t fully shipped. The table lists the documented steps. Assign each one by who owns the invoice and who posts the correction.",
-      "title": "Credit Notes in Business Central: Copilot for Finance and AR Automation"
+      "summary": "The Short Version In short: accounts receivable automation earns its budget when it removes manual chasing, payment matching, and avoidable customer touches from invoice to cash. APQC identifies invoicing and AR processing as common AI applications in order-to-cash. Its benchmarking puts median collection time at about 38 days, compared with 30 days or less for top performers. Your payback model should start with your own DSO, labor costs, and process gaps.",
+      "title": "Investing in AI to Power Automated Collections"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "683ae503faa79b40b4ddf1f004b7a276f803fa422e3f51157d9f295e69fb12c7",
+      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
+      "published_at": "2026-12-08T17:26:22+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version Invoice-to-cash automation spans five stages: billing, dunning, payment collection, cash application, and reconciliation with reporting. A single bank transfer covering three invoices can require remittance parsing, partial-payment allocation, and deduction review before posting. Payment matching combines exact references, customer and amount data, fuzzy confidence signals, and visible queues for unresolved items. Reconciliation records cleared amounts and approved adjustments, preserving each reason, source, timestamp, and user action in the audit trail. AR dashboards can track aging, DSO, cash forecasts, and unapplied balances. Reporting freshness ranges from live updates to manual uploads. Why Five Features Matter More Than Fifty Your invoice-to-cash process crosses five stages: invoicing and recurring billing, dunning, payment collection, cash application, and reconciliation and reporting. Each handoff gives reminders a chance to miss paid invoices, payments a chance to go unmatched, and finance staff another reason to export and rework data.",
+      "title": "5 Accounts Receivable Automation Features to Compare for Faster Collections and Reconciliation"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "78146c471cdbf6bb22e05c71af2313f05f880dc9270070f8aba0c9e4b3c07d0c",
+      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
+      "published_at": "2026-12-13T17:26:22+00:00",
+      "source_kind": "html",
+      "summary": "Quick Summary The Short Version: Stripe Billing’s public documentation suggests it handles core billing mechanics: invoicing, payment collection, reminders, failed-payment emails, and configurable retries. Accounts receivable automation covers more ground. It decides whether an unpaid invoice needs another payment attempt, dunning, human outreach, payment matching, cash application, or ledger reconciliation. Your first decision is payment rail. Card payments and ACH debit are pull rails: your collection flow initiates the charge, and supported card failures can receive configured automated retries. ACH credits and wires are push rails: the customer sends the funds, so another Stripe-initiated attempt cannot resolve an unpaid invoice. A past-due card invoice may still be payment-recovery work; an unpaid transfer invoice deserves collections attention sooner. Verify retry settings and events in a demo rather than treating recovery as open-ended.",
+      "title": "Accounts Receivable Automation for Stripe Billing: Automate Collections, Payment Matching, Cash Application, Reconciliation"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "85bf5f3af37296164206a494b3aba22b4d80ee49e8515961091034693c41aa33",
+      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
+      "published_at": "2026-12-06T17:26:22+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version: Where Revenue Leaks Between Billing and Reconciliation In short: most revenue delay in a B2B SaaS or services business comes from three handoffs: order to valid invoice, invoice to remittance, and remittance to matched cash. Accounts receivable automation can help at each point, but your first job is finding which handoff is adding the days. Handoff Where time gets lost What to check Order to invoice Manual work and incorrect pricing or billing data can produce canceled invoices. Track invoice corrections, cancellations, and billing blocks. Invoice to remittance Disputed invoices or late payment can hold cash before it reaches your bank. Compare invoice date, due date, and payment date. DSO measures the average time to collect; best possible DSO estimates collection time when customers pay on the due date. Remittance to matched cash Missing payment details and short-pays leave receipts waiting for research and application. Track unapplied cash: money received but not yet matched to an open receivable. The stages follow the order-to-cash chain described in finance controls documentation: order entry, billing, collections, cash receipt and application, then reconciliation. A value-stream-mapping case in Finland linked manual work and poor pricing or invoice data to canceled invoices. Separately, IOFM’s cash-application benchmark treats receipt matching as its own operational stage. Two clocks fall out of that: time to issue a valid invoice, and time from receipt to ledger match.",
+      "title": "Order to Cash Automation: Locate Revenue Delays Between Billing and Reconciliation"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "8d287ebee5d2f3e916f91afcd9b134ed57622c9b0dd6b1725f9dd131d0e2fed9",
+      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
+      "published_at": "2026-12-12T17:26:22+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version Order-to-cash in Microsoft’s documented process model runs from sales orders through accounts receivable, credit and collections, and performance analysis. The ERP holds the records those stages depend on: customer master data, payment terms, credit limits, holds, aging balances, and the ledger itself. Dynamics 365 documentation lists risk scores, aging snapshots, collections activities, write-offs, interest, and fees as native receivables capabilities. Cash slows down at the handoff. Manual rekeying, separate trackers, remittance review, and exception handling that lives off-system all add days between an invoice going out and money landing. SaaS companies, agencies, consultancies, and B2B distributors feel it hardest once invoice volume or recurring billing grows, because each additional invoice multiplies the follow-up.",
+      "title": "ERP vs AR Automation: Where Each Fits in the Order-to-Cash Process"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "b1f49503976c6ec10beea29778e5286a67cf5c40c7f0b4633d10ac2536fff1e9",
+      "first_seen_at": "2026-12-05T05:07:31.163540+00:00",
+      "published_at": "2026-12-04T11:40:35+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version: What Blixo Can Automate in Invoicing, Collections, and Cash Application In short: the handoff to test first is receipt matching. Top performers automatically match most receipts to open items, which is why it belongs in any SaaS evaluation alongside recurring invoicing and payment reminders. The materials reviewed don’t establish which accounts receivable automation steps Blixo can replace. Public pages leave the scope open, and a documentation gap is a different thing from a product gap, so settle it in the demo.",
+      "title": "What Your ERP Can Automate Across Invoicing, Collections, and Cash Application"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "baaebd675c424fec74083eb525d7fa3ffd2ac756e993bb817e8daf3014317cc5",
+      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
+      "published_at": "2026-12-07T17:26:22+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version: Where a SaaS Billing Cycle Leaks Time In short: fix the seams between billing, dunning, and cash application before you buy software. The industry analysis of AI-native SaaS receivables cited here attributes 39% of cash-flow slowdown to edge cases — the mismatched invoices and unanswered questions that live between systems. That is why you should audit handoffs first and shop second. Recurring billing, dunning, and cash application form one loop, and every handoff between them is a place cash can stall. Public materials and reviewed documentation suggest Stripe treats billing and payment processing as separate concerns, with cash application in a separate accounting workflow. You are left with three seams to check: billing data that never reaches dunning, dunning that keeps firing after payment lands, and payments that arrive without matching an open invoice.",
+      "title": "AR Automation for SaaS: Connect Recurring Billing, Dunning, and Cash Application"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "c5352953c1565ca93160c170e61ffe6c9791e8d347a3e25046a52df755d6a27f",
+      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
+      "published_at": "2026-12-11T17:26:22+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version A clean CSV export is the precondition for reliable accounts receivable automation and automated cash application. Test four gaps in your own data before you migrate or sync anything: column mapping, identifier matching, format normalization, and exception rows. Any unresolved failure should stop the rollout until you know how the destination system handles it. AFP defines automated AR partly around automatically matching payments to invoices and remittance data. The PYMNTS research it cites reports average DSO of 40 days for firms with automated AR versus 47 days without it, while 87% of automated firms reported faster overall processes. Those figures describe automation outcomes and leave the contribution of cleaner CSVs untested.",
+      "title": "Accounts Receivable Automation Checklist: Check 4 CSV Sync Readiness Gaps"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "ca94dfbc39ed2156e149531cabd84d5397fd490195c94c347885f757ea1262ba",
+      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
+      "published_at": "2026-12-05T17:26:22+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version In short: accounts receivable automation ROI is measurable when you record DSO, manual AR hours, and unapplied cash before go-live, then compare the same measures afterward. For subscription businesses, tracking billing, collections, and cash application together shows whether one system reduces delays and staff effort across the full cash cycle. Metric Plain-language definition How to measure it Where the data lives Review cadence DSO Average days sales remain uncollected; a ratio of receivables to credit sales, scaled by the days in the period. Calculate for a full month or quarter; baseline effort: one close cycle. Difficulty: medium. A/R aging and sales ledger Monthly Weekly manual AR hours Staff time spent on invoicing, collections, and cash application. Log task time for a short baseline sprint. Difficulty: easy with time logs. Time logs Weekly Unapplied cash balance and age Payments received but not matched to invoices, plus how long they remain unmatched. Total unmatched receipts and group by age. Baseline effort: one cash application review. Difficulty: medium. Cash application log Weekly Cash application lag Time from receipt to invoice match. Compare receipt and application timestamps. Difficulty: medium. Cash application log Weekly Collection touches per overdue invoice Number of outreach attempts for each overdue invoice. Count touches and divide by overdue invoices. Difficulty: medium. Collections log Monthly Month-end close days Days needed to complete the close. Record close start and completion. Baseline effort: one full close cycle. Difficulty: easy with close records. Close calendar and time logs Monthly DSO is the anchor because it turns collections performance into a number leadership already recognizes; the other two explain why it moved. Start with those three, then add the remaining measures when you need to show where results changed. If a report omits a metric, that absence alone does not show the feature is unavailable. Verify the data source and the reporting in a live review.",
+      "title": "AR Automation ROI: Track DSO, Manual Hours, and Unapplied Cash"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "f6d346aa7e002e7dcc17f388f6e63b33424e4a34c5a7346825a0a35aace28114",
+      "first_seen_at": "2026-12-05T05:07:31.163540+00:00",
+      "published_at": "2026-12-03T17:36:17+00:00",
+      "source_kind": "html",
+      "summary": "Quick Answers A dispute flag at the invoice level pauses collection on that invoice only. Reminders keep running for the customer’s other open balances. Portal tickets, billing emails, ERP events, and early chargeback notices can all trigger the same hold when an invoice ID or payment reference matches. A send-time check on the dispute field can stop reminders already in the queue. Escalation to third-party collections or legal review runs on separate rules. A fixed-duration hold expires on a schedule. An event-triggered hold stays active while an internal deadline alert reminds the reviewer. What happens after resolution depends on the remaining balance: dunning ends at zero, and a corrected invoice carries its own due date. Every dispute gets one named reviewer who can settle routine billing corrections. Manager sign-off is required above a dollar threshold you set. Setting Up Event‑Driven Dispute Detection in Blixo",
+      "title": "How to Automate Collections and Pause Dunning on Disputed Invoices"
     }
   ],
   "company_key": "yc-blixo",

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "de997c06bb908ab48c0ca21e900eb43087bfd43c94b64f3e7a912a143861b990",
+  "company_key": "kodiak-ai-inc-common-stock",
+  "company_name": "Kodiak AI Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "rss",
+  "url": "https://kodiak.ai/news/kodiak-sparse-maps-doing-more-with-less",
+  "canonical_url": "https://kodiak.ai/news/kodiak-sparse-maps-doing-more-with-less",
+  "title": "Kodiak AI sparse maps: doing more with less",
+  "summary": "Sparse maps are the right foundation for the Kodiak Driver because they give our trucks the flexibility they need to navigate ever-changing highways.",
+  "body_markdown": "Another drawback of HD maps is that they can be brittle: changes to traffic patterns can stop an AV in its tracks, and require a remap. Though we rarely notice it, highways can change quite frequently: construction, lane closures, and other factors mean that highways rarely look exactly the same from one day to the next. That means when a construction zone suddenly appears overnight, the HD maps you carefully constructed last week are no longer accurate. While out-of-date maps are problematic for surface street driving, they are generally not showstoppers: you can always instruct your fleet to take an alternate route while the map is getting updated. For self-driving long-haul trucks, however, the highway is the *only* way to reach the destination.\n\n\nKnowing these issues, we knew we needed to take a different approach, one that is purpose-built for trucks driving on highways. Instead of relying on traditional HD maps, we built the Kodiak Driver to use a novel *sparse map* architecture that forgoes the hyper-detailed information common in the industry.\n\n\n***Sparse maps are the right foundation for the Kodiak Driver because they give our trucks the flexibility they need to navigate ever-changing highways.*** Instead of including every detail about the driving environment, sparse maps contain just enough information about the highway to make autonomy possible: geometric information like the location of lane boundaries, topological information like road connectivity, and semantic attributes like speed limits.\n\n\nBy being deliberate about only including what we *need* in our maps, we reduce our exposure to changes in the world. In other words, with less information in the map, there is less information that can be wrong. Also, since our sparse maps contain no extraneous information, it’s much easier to see when things have changed — discrepancies pop out much more clearly than they do on a map that contains tons of information. This makes the Kodiak Driver more robust to changes in the real world than HD map-based systems.",
+  "published_at": "2021-03-03T12:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:44:06.604316+00:00",
+  "content_hash": "sha256:5a1984cab37196a5de68be2665beabf1a2f519f49c300af5be54f497efee2e51"
+}

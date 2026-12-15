@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "6f8fe3a64cd1a2e390fdca06359833b3309b96a7b10ef442aa560c757d78e9c2",
+  "company_key": "yc-dot",
+  "company_name": "Dot",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.getdot.ai/blog/fabric-iq",
+  "canonical_url": "https://www.getdot.ai/blog/fabric-iq",
+  "title": "Fabric IQ: What It Is & How To Use It In 2026",
+  "summary": "Fabric IQ is Microsoft's business-context layer for Fabric: ontology, semantic models, graph and agents. What it includes, its status, costs and setup.",
+  "body_markdown": "**What**\n\n\n**Requirement or cost**\n\n\nCapacity\n\n\nPaid Fabric F2+ or Power BI Premium P1+ with Fabric enabled; trials don't count. An F2 is about $262.80 a month pay-as-you-go ($0.18 per CU-hour) or about $156 on a one-year reservation; an F64 about $8,409.60 (US West 2 list, October 2026). See our[Microsoft Fabric pricing guide](https://www.getdot.ai/blog/microsoft-fabric-pricing) .\n\n\nUsage\n\n\nCopilot burns capacity units: 100 CU-seconds per 1,000 input tokens, 10 per 1,000 cached input tokens, 400 per 1,000 output tokens ([Microsoft Learn: Copilot consumption](https://learn.microsoft.com/en-us/fabric/fundamentals/copilot-fabric-consumption) ). Ontology graph refreshes count too ([Microsoft Learn: ontology troubleshooting](https://learn.microsoft.com/en-us/fabric/iq/ontology/resources-troubleshooting) ).\n\n\nTenant settings\n\n\n\"Enable Ontology item (preview)\", \"User can create Graph (preview)\", the data agent settings, and \"Users can use Copilot and other features powered by Azure OpenAI\".\n\n\nSeats\n\n\nBelow F64, report viewers still need Pro ($14 per user a month) or Premium Per User ($24), billed annually. See our[Power BI pricing guide](https://www.getdot.ai/blog/microsoft-power-bi-pricing) .\n\n\nMicrosoft 365 Copilot\n\n\nUsing a data agent there adds a Microsoft Copilot license or Office 365 commercial subscription, plus user licenses ([Microsoft Learn](https://learn.microsoft.com/en-us/fabric/data-science/data-agent-microsoft-365-copilot) ).\n\n\nFabric IQ MCP\n\n\nOnly an Entra work or school account and access to the model; no capacity.",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:42:20.074596+00:00",
+  "content_hash": "sha256:13f496205e8f4735466a5fa27f3f5e8479220ecd915084f78c8e7631167b04f2"
+}

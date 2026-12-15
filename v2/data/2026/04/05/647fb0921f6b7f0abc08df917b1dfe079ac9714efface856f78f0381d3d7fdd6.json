@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "647fb0921f6b7f0abc08df917b1dfe079ac9714efface856f78f0381d3d7fdd6",
+  "company_key": "yc-blink-new",
+  "company_name": "Blink",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://blink.new/blog/openclaw-cve-33579-am-i-compromised-2026",
+  "canonical_url": "https://blink.new/blog/openclaw-cve-33579-am-i-compromised-2026",
+  "title": "OpenClaw CVE-2026-33579: Are You Compromised? How to Check",
+  "summary": "CVE-2026-33579 lets attackers silently gain admin access to OpenClaw. Here's how to check your activity logs, confirm compromise, and fully recover.",
+  "body_markdown": "OpenClaw's pairing logic writes the attacker's device as an approved operator. The attacker now has full admin-level access: they can read all agent sessions, modify agent behavior, access stored API keys and secrets, and exfiltrate any data your instance has processed.",
+  "published_at": "2026-04-05T04:37:54+00:00",
+  "first_seen_at": "2026-12-14T21:54:53.069169+00:00",
+  "content_hash": "sha256:a6ad2809f35275e0cef80da08f3d13eb8bc9bfd5552b5a9f90802051519e1f64"
+}

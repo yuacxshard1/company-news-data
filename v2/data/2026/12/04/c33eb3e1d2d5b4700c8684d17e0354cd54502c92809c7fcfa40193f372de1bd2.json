@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c33eb3e1d2d5b4700c8684d17e0354cd54502c92809c7fcfa40193f372de1bd2",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/claude-okta-integration-without-code-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/claude-okta-integration-without-code-2026-guide",
+  "title": "Claude Okta Integration Without Code (2026 Guide)",
+  "summary": "Claude Okta integration connects Claude to draft decisions while Okta manages account changes. Set up your no-code workflow from the published connectors.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Does Claude have a native Okta integration?\n\n\nNot one this build depends on. The flow runs in an automation tool: an Okta event starts it, a Claude step drafts or judges, and an Okta action carries out the result.\n\n\nNothing starts a run until Okta emits something, because Claude has no trigger of its own here. Whoever owns the Okta event also owns the question \"why did this fire?\" at 2am.\n\n\n### Can Claude approve or deny Okta access requests on its own?\n\n\nTechnically yes, if you wire its output straight to an Okta action. The design argues against it.\n\n\n**Claude should return a recommendation and a reason, and a person or a fixed rule should decide whether Okta acts on it.** Name that approver before launch.\n\n\nThe same goes for changes to the prompt, since a reworded prompt changes decisions as surely as a reworded policy does.\n\n\nFor high-volume triage, Claude Haiku 5.5 is the fast, low-cost choice. Move to Claude Sonnet 5.5 only if its judgments aren't holding up when you check them against the people who used to make them.\n\n\n### Is it safe to send Okta user data to Claude?\n\n\nSafe depends on what you send and what your agreements allow, so decide that deliberately. Send the minimum the judgment needs: a role, a request reason, a group name. Leave out profile fields the decision never uses.\n\n\nRead Anthropic's data-handling terms and your own identity-data policy before the first real run, and get your security owner to sign off in writing. Keep the Claude step's input and output in the run log so a reviewer can reconstruct any decision.\n\n\n### What if the Okta action I need is not listed?\n\n\nUse the generic HTTP step, which in some tools is called Custom API Call. It sends an authenticated request to any Okta API endpoint, so it covers actions the connectors lack.\n\n\nYou now maintain the request yourself, and that is the cost.\n\n\nGive it a narrowly scoped API token, test it against a non-production Okta org, and record who owns it. A connector action gets updated by its vendor, while a hand-built request breaks quietly when the endpoint changes.\n\n\n### Can I self-host this Claude and Okta workflow?\n\n\nOnly in part. Okta is a hosted service, and Claude is reached through Anthropic's API or through cloud providers that offer it, so neither runs on your own servers.\n\n\nWhat you may be able to self-host is the automation tool between them, depending on which one you pick. If you do, you own its uptime, upgrades, and stored credentials, and the pager for it is yours too.",
+  "published_at": "2026-12-04T19:06:33+00:00",
+  "first_seen_at": "2026-12-05T13:06:24.262185+00:00",
+  "content_hash": "sha256:2d6fde34992ff38edfc311a1fed6689bb067f2253c0ec79bf7fd446c34685d70"
+}

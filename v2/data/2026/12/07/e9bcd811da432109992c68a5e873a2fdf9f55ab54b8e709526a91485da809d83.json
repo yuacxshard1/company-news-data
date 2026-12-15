@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e9bcd811da432109992c68a5e873a2fdf9f55ab54b8e709526a91485da809d83",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+  "title": "AWS HealthOmics now supports up to 60K run parameters",
+  "summary": "Discover more about what's new at AWS with AWS HealthOmics now supports up to 60K run parameters",
+  "body_markdown": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without splitting inputs across multiple runs or restructuring your workflow.[AWS HealthOmics](https://aws.amazon.com/healthomics/) is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.\n\n\nInline run parameters are limited to 256 KB, which constrains runs that list hundreds or thousands of input files. With this launch, you can store your parameters in a JSON file in Amazon S3 and reference that file when you start a run. A parameters file can reference up to 60,000 Amazon S3 URIs across up to 100 buckets and works with Nextflow, WDL, and CWL workflows. HealthOmics validates the file before any tasks start, so you can catch input errors early and avoid wasted compute.\n\n\nRun parameters by reference is now available in all regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To get started, see[Specify run parameters by reference](https://docs.aws.amazon.com/omics/latest/dev/workflows-run-inputs.html#run-parameters-uri) in the AWS HealthOmics User Guide.",
+  "published_at": "2026-12-07T17:34:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:142e3741583c6218583ff8e880e7e3876426d7c74a4d8dac23250f85f39eee60"
+}

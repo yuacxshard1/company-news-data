@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "86d8449301e7c9f2144d56362fc9b9a38b0e138288140692c68988c756c03548",
+  "company_key": "yc-blink-new",
+  "company_name": "Blink",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://blink.new/blog/openclaw-debugging-errors-fix-2026",
+  "canonical_url": "https://blink.new/blog/openclaw-debugging-errors-fix-2026",
+  "title": "OpenClaw Debugging: Fix Every Common Error (2026)",
+  "summary": "OpenClaw debugging guide covering the 10 most common errors — gateway failures, skill loading issues, slow responses, and API key problems — with exact commands.",
+  "body_markdown": "```text\n# 1. Backup all state first\ncp   -r   ~/.openclaw/   ~/.openclaw-backup-  $(  date   +%Y%m%d  )\n\n\n# 2. Stop and remove container\ndocker   rm   -f   openclaw\ndocker   rm   -f   openclaw-gateway\n\n\n# 3. Remove volumes\ndocker   volume   rm   openclaw-data\n\n\n# 4. Reinstall fresh\ndocker   pull   openclaw/openclaw:latest\ndocker   run   -v   openclaw-data:/data/openclaw   openclaw/openclaw\n```\n\n\n**Data lost on full reset:** all conversation history, all device pairings, API keys stored in container environment, and any custom skills not backed up outside the volume.",
+  "published_at": "2026-04-14T04:35:46+00:00",
+  "first_seen_at": "2026-12-14T21:54:53.069169+00:00",
+  "content_hash": "sha256:88a5e8a2c52677ee77b4612bd3444ba54bfe7964aa7b1f1ab8616c537b740fbd"
+}

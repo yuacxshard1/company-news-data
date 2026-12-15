@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "0f7a05cefc6f31dbebf23034ac1878edd39b5028807751f351f391e5527f3715",
+  "company_key": "yc-depot",
+  "company_name": "Depot",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://depot.dev/blog/exploring-cache-mount-patterns",
+  "canonical_url": "https://depot.dev/blog/exploring-cache-mount-patterns",
+  "title": "Exploring Depot CI cache disk patterns",
+  "summary": "Your CI jobs start fresh, but their files don’t have to. Explore four ways to use Depot CI cache disks, from keeping agent state to reusing build artifacts.",
+  "body_markdown": "Include the project and pull request number in the disk name, or use the project and a hash of the Git ref. Reuse that name on later runs so they read the files left by earlier runs. Disk names are scoped to your organization, so include enough detail to keep unrelated projects separate.",
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T20:26:32.434628+00:00",
+  "content_hash": "sha256:ba9fb624b786d21a097bee1c4035027a59ce49091f61b5e7b202c6fb924fe124"
+}

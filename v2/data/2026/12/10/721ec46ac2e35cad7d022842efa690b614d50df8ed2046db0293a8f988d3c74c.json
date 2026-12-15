@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "721ec46ac2e35cad7d022842efa690b614d50df8ed2046db0293a8f988d3c74c",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+  "title": "AWS Advanced Rust Driver Wrapper is generally available",
+  "summary": "Discover more about what's new at AWS with AWS Advanced Rust Driver Wrapper is generally available",
+  "body_markdown": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS Identity and Access Management (IAM).\n\n\nThe[AWS Advanced Rust Driver Wrapper](https://github.com/aws/aws-advanced-rust-driver-wrapper) builds on top of the community[tokio-postgres](https://crates.io/crates/tokio-postgres) (PostgreSQL) and[SQLx](https://crates.io/crates/sqlx) (PostgreSQL and MySQL) drivers to provide enhanced functionality beyond standard database connectivity. The wrapper is natively integrated with Aurora and RDS databases, enabling it to monitor database cluster status and quickly connect to newly promoted writers during unexpected failures that trigger database failovers. Furthermore, the wrapper preserves the API of the underlying community driver, so you can adopt it with minimal changes to your application code. It also includes optional connection pooling through[deadpool](https://crates.io/crates/deadpool) .\n\n\nThe driver is available as an open-source project under the Apache 2.0 license. Refer to the instructions on the[GitHub](https://github.com/aws/aws-advanced-rust-driver-wrapper) repository to get started.",
+  "published_at": "2026-12-10T19:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:963eab0c21c53bc70168852ef9b9fa75d75ec5f8fdfd65c9b6f63785288941f8"
+}

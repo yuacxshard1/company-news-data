@@ -17,7 +17,7 @@
       "first_seen_at": "2026-11-10T11:59:42.442424+00:00",
       "published_at": "2026-11-10T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Claude Managed Agents isolate each session and keep vault secrets out of the sandbox. What stays on you: MCP servers, egress by host, keys and logs.",
+      "summary": "Claude Managed Agents isolates each session and keeps vault secrets out of the sandbox. We probed the defaults: what Anthropic secures, what stays on you.",
       "title": "Claude Managed Agents: What Stays on You"
     },
     {
@@ -27,7 +27,7 @@
       "first_seen_at": "2026-11-07T07:41:31.933949+00:00",
       "published_at": "2026-11-18T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "MCP vs skills: an MCP server gives an agent access, a skill teaches it a task and can ship scripts. When to use each, and how to govern both.",
+      "summary": "MCP vs skills: MCP connects an agent to a system, a skill teaches it a procedure and can run scripts as you. When to use each, and how to secure both.",
       "title": "MCP vs Skills: When to Use Each, Secure Both"
     },
     {
@@ -47,7 +47,7 @@
       "first_seen_at": "2026-11-07T07:41:31.933949+00:00",
       "published_at": "2026-11-10T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Claude Code hooks can block a tool call before it runs. We tested what a PreToolUse hook sees, where it fails open, and who can turn it off.",
+      "summary": "I tested Claude Code hooks against npm test, go test, a dev server, a broken script and repo settings. What a PreToolUse hook stopped and what got past.",
       "title": "Claude Code Hooks: I Tried to Get Past Them"
     },
     {
@@ -57,7 +57,7 @@
       "first_seen_at": "2026-11-10T11:59:42.442424+00:00",
       "published_at": "2026-11-10T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Claude Code Router points Claude Code at other models through a local gateway. We installed 3.1.3: where it keeps keys, what it logs, what it rewrites.",
+      "summary": "Claude Code Router points Claude Code at OpenRouter, DeepSeek or a local model. We ran 3.1.3 on a Mac: the settings it writes, where keys and prompts go.",
       "title": "Claude Code Router Tested on a Work Laptop"
     },
     {

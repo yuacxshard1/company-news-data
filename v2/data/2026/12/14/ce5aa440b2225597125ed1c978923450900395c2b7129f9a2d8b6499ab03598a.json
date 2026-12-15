@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ce5aa440b2225597125ed1c978923450900395c2b7129f9a2d8b6499ab03598a",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/github-and-okta-integration-setup-steps-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/github-and-okta-integration-setup-steps-without-code",
+  "title": "GitHub Okta Integration: Setup Guide for 2026",
+  "summary": "GitHub Okta integration controls who signs in to GitHub and their access level, plus triggers actions in other tools when changes occur.",
+  "body_markdown": "## Frequently asked questions\n\n\nBeyond the steps above, which repeat per event, a few questions about plans, hosting and testing remain.\n\n\n### Can GitHub log in with Okta without any workflow tool?\n\n\nYes. Okta's GitHub app handles sign-in through SAML and provisioning through SCIM on its own, and the workflow tool plays no part in either. **SAML single sign-on is a feature of GitHub Enterprise Cloud, so your organization needs that tier for the app to work.**\n\n\nIf you never need those events you never need the tool, since the workflow only reacts to events around the app.\n\n\n### Do I need a paid GitHub or Okta plan to automate this?\n\n\nFor sign-in and provisioning, you need **GitHub Enterprise Cloud on the GitHub side** and an Okta tenant that includes the GitHub app. For the workflow, the requirement is whatever your chosen tool's plan says about the triggers and actions you use.\n\n\nCheck each vendor's pricing page before building, because limits on runs or on HTTP requests change what a busy org can afford.\n\n\n### Can I self-host the workflow so credentials stay in my network?\n\n\nOnly if the tool offers a self-hosted edition, and many no-code tools do. Self-hosting keeps the stored GitHub and Okta tokens on your own infrastructure.\n\n\nEven then, the calls themselves still leave your network to reach the two vendors' APIs, so you gain control over where secrets live, not isolation from the internet. Okta's app and GitHub's SSO stay in the vendors' clouds either way.\n\n\n### What do I do when the step I need isn't in the connector?\n\n\nUse the tool's plain HTTP request step against the vendor's API. For GitHub, that means its REST API with a token scoped to the one action you need.\n\n\nFor Okta, it means the Okta API with an API token or OAuth app limited to the same job.\n\n\nRead the endpoint's documentation, copy the method and body shape, and map the earlier step's output into it. Keep the token and duplicate check from the earlier steps so the new call behaves like the rest.\n\n\n### How do I keep a workflow off production users while testing?\n\n\nPoint it at a separate Okta org and a throwaway GitHub organization, not your live ones. If you must test against production, add a filter at the top so the workflow only proceeds for a test group or a named test account.\n\n\nRun it manually with a sample event first, and enable the live trigger only after the output looks right.",
+  "published_at": "2026-12-14T13:24:45+00:00",
+  "first_seen_at": "2026-12-14T22:40:39.099504+00:00",
+  "content_hash": "sha256:2a9b625d625d0dc983a7f62f03474a9151b340120e7bca54049928e72880c58b"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4a0571c16c20706925af3900f461a0e4228e1374003ce7d30ad553eec5e40c83",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/groq-api-key-how-to-create-one-in-groqcloud-2026",
+  "canonical_url": "https://www.activepieces.com/blog/groq-api-key-how-to-create-one-in-groqcloud-2026",
+  "title": "Groq API Key: How to Create One in GroqCloud (2026)",
+  "summary": "Create a Groq API key in the GroqCloud console under API Keys, and no credit card is required for the free plan. You'll be ready to make your first call.",
+  "body_markdown": "## Groq models, endpoints and per-token pricing\n\n\nWhen a bill jumps, whoever gets the call will want two facts before anything else: a[Groq](https://groq.com/blog/12-hours-later-groq-is-running-llama-3-instruct-8-70b-by-meta-ai-on-its-lpu-inference-enginge) key reaches one OpenAI-compatible API, and Groq bills the models behind it per million tokens, with output costing roughly twice input.\n\n\n### Endpoints behind the key\n\n\nEverything starts from the base URL,` https://api.groq.com/openai/v1` . Because it follows the OpenAI request format, an existing OpenAI client usually needs only the base URL and the key swapped, and the code around it stays as it is.\n\n\nYou'll use two calls first:` /chat/completions` for generation and` /models` for listing what your key can see. The list call is a cheap way to confirm a key works before it goes into an automation, and the same key authorises both.\n\n\n### Groq GPT OSS model pricing and context compared\n\n\nFor its two GPT OSS models,[Groq's models page](https://console.groq.com/docs/models) gives confirmed list prices per million tokens: **gpt-oss-20b costs $0.17 input and $0.36 output** , and gpt-oss-120b costs $0.33 input and $0.71 output. Read the output price first, because that's where long answers get expensive.\n\n\nI haven't confirmed context windows, free-tier access or a source date for` llama-3.3-70b-versatile` or` llama-3.1-8b-instant` , so they're not listed above. Read those from the same models page before you commit either one to a workflow. Don't infer them from the GPT OSS prices.\n\n\nIf a workflow writes long replies from short prompts, it costs more than its prompt size suggests, because according to Groq, both models charge about twice as much per generated token as per prompt token.\n\n\nA summariser that reads a lot and writes little is the cheaper pattern.\n\n\nIf you move from the 20B to the 120B model, both prices roughly double. Only a check you can name, which the smaller model's answers fail, justifies that doubling.\n\n\n\"It felt better\" isn't a reason to double the spend. Record who approved that choice, because that person owns the bill.\n\n\n### Groq batch discounts and free credits\n\n\nDon't budget around a batch rate, volume discount or free-tier credit for these models. I haven't confirmed any, and the figures confirmed here are standard per-token prices only.\n\n\nPlan against the list prices above, and if Groq's own pricing documentation lists a discount, add it to your estimate only after you've read the terms and the date on that page.",
+  "published_at": "2026-12-05T11:05:17+00:00",
+  "first_seen_at": "2026-12-05T13:06:24.262185+00:00",
+  "content_hash": "sha256:839c0f6e37c6570e8e8f5afb316cc56ee26b1db69cfba4ac1216cdcfaee18e97"
+}

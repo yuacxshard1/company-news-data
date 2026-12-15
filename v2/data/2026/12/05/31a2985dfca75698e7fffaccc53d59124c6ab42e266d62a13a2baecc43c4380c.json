@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "31a2985dfca75698e7fffaccc53d59124c6ab42e266d62a13a2baecc43c4380c",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/free-geocoding-api-limits-and-options-compared-2026",
+  "canonical_url": "https://www.activepieces.com/blog/free-geocoding-api-limits-and-options-compared-2026",
+  "title": "Free Geocoding API: Limits and Options Compared (2026)",
+  "summary": "Free geocoding APIs differ most on data storage and attribution rules, not request volumes. You'll hit these first when caching results in workflows.",
+  "body_markdown": "## Steps to choose a free geocoding API\n\n\nWork through five steps in this order, because each one sets the input for the next, and the failed runs you just saw tell you which step you skipped.\n\n\nFirst, estimate your monthly requests. Multiply the addresses you geocode per day by the days you run, then add retries and re-checks of the same address.\n\n\nThe result's the number you hold against every per-day and per-month limit, so a rough count that includes retries beats a clean count that leaves them out.\n\n\nSecond, decide whether you must store results. If you keep coordinates in a database, a spreadsheet or a map layer, check each service's terms for caching and storage before you compare anything else.\n\n\nA service with a generous request allowance but a no-storage rule costs you the same lookup again every time you need that address, so your effective volume rises.\n\n\n### Choosing and testing a geocoding API\n\n\nThird, pick the service whose limit you hit last. Line up the candidates against your answers from the first two steps, and against the attribution and commercial-use rules on each maker's page.\n\n\nChoose the one whose first binding limit sits furthest from your real usage, not the one with the biggest headline allowance.\n\n\nFourth, test on 50 real addresses. Use addresses from your own data, including the messy ones: missing postcodes, unit numbers, abbreviations, non-local spellings.\n\n\nCount how many come back at the right building, because a match rate on your addresses is the only accuracy figure that applies to you.\n\n\nFifth, build the rate-limited workflow. Add a delay between calls, a retry with a pause on failure, and a stop when you approach the limit. Cache what the terms allow, so a repeated address never spends a second request.\n\n\n### Free geocoding API FAQ\n\n\nFor the gaps, a few short answers:\n\n\nDo I need an API key for a prototype? Check each service's page. Requirements differ, and the sign-up requirement's part of what you're comparing.\n\n\nWhat if two services tie? Take the one with the looser storage and attribution rules, since those are harder to work around later than a rate limit.\n\n\nWhen do I move to paid? When the failed runs come back after you've added delays and caching, **the free tier no longer fits the job** .",
+  "published_at": "2026-12-05T05:04:31+00:00",
+  "first_seen_at": "2026-12-05T13:06:24.262185+00:00",
+  "content_hash": "sha256:7f01058bfc297066549066d2ac6c8e01d13558c6f560725c20b891bf175bf315"
+}

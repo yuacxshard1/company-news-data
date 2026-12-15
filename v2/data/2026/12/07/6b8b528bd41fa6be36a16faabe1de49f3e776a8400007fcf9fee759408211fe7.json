@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "6b8b528bd41fa6be36a16faabe1de49f3e776a8400007fcf9fee759408211fe7",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+  "title": "AWS Quick introduces usage datasets for organization-wide observability",
+  "summary": "Discover more about what's new at AWS with AWS Quick introduces usage datasets for organization-wide observability",
+  "body_markdown": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by service, and how users rate responses. This gives organizations the visibility they need for usage reporting, resource planning, and internal cost allocation.\n\n\nA guided, open source setup script delivers Quick usage logs to an Amazon S3 bucket in the customer's AWS account. The script creates four Quick datasets for chat activity, agent hours, feedback, and index usage, and an optional starter dashboard with daily refresh. Administrators can ask questions about usage in natural language in Quick chat or explore the dashboard. Only the dataset owner can view the data until the datasets and dashboard are shared with authorized users and groups.\n\n\nAdditional setup scripts extend the datasets with Kiro per-user activity reports and organizational attributes from AWS IAM Identity Center. Organizations can view Quick and Kiro adoption together and analyze Quick usage by division, department, and cost center.\n\n\nUsage datasets are available for Quick Enterprise and Professional subscriptions in all AWS Regions where AWS Quick is available. Standard charges apply for Amazon Athena, Amazon S3, Amazon CloudWatch Logs, and SPICE capacity. To get started, read the[blog post](https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/) or visit the[setup guide on GitHub](https://github.com/aws-samples/sample-amazon-quick-suite-knowledge-hub/tree/dbcf6a2eaa4bea70f497aaf721a125b0a0c2f3ab/infrastructure/quick-usage-analytics) .",
+  "published_at": "2026-12-07T19:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:9d9b92abbfde6bb7e9b7471b7cf69364149cb89ec5b94012686dc82d69d6a15a"
+}

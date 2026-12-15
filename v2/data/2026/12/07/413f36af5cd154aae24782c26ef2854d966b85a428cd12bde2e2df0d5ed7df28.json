@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "413f36af5cd154aae24782c26ef2854d966b85a428cd12bde2e2df0d5ed7df28",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+  "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+  "summary": "Discover more about what's new at AWS with Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+  "body_markdown": "Amazon Managed Streaming for Apache Kafka ([Amazon MSK](https://aws.amazon.com/msk/features/express-brokers-for-amazon-msk/) ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications.\n\n\nMSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers running Apache Kafka. With this launch, customers can now use Kafka Streams applications on Express to purge processed data from repartition topics. These applications can clean up that data as required, preventing unnecessary data accumulation and storage charges.\n\n\nDeleteRecords API support is available for new and existing clusters in all[AWS Regions](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) where Express brokers are available, at no additional cost. You can use the API through existing Kafka tools, including kafka-delete-records.sh. To learn more, see the[Amazon MSK Developer Guide](https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html) .",
+  "published_at": "2026-12-07T22:21:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:a61a1f30c844e213e8f089df66b8a13f4c5d8214e16f3e14b25fbae668276f11"
+}

@@ -13,6 +13,16 @@
     {
       "company_key": "yc-laminar",
       "company_name": "Laminar",
+      "doc_id": "27da67e76545b424a5f0d25e4ad9605b1f1113875ed6947d3400fd2af1459015",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "Why AI agents hit 429 rate limit errors more than single LLM calls, how stacked retries multiply the load, and how to fix retries and find 429 patterns.",
+      "title": "Why your agent keeps hitting 429s, and why retries make it worse"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
       "doc_id": "403bef0b7771c6c1f9c5a64c6e59d5356e2296d1d38455ca9d7087a53c06ba9a",
       "first_seen_at": "2026-12-04T22:43:31.023088+00:00",
       "published_at": "2026-12-03T00:00:00+00:00",
@@ -33,12 +43,132 @@
     {
       "company_key": "yc-laminar",
       "company_name": "Laminar",
+      "doc_id": "5f501825b4742e157f8ccc743b62dc1d2117d88456a47dc401df94765d4583f0",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "Keep your Langfuse setup, copy the same spans to Laminar with the Langfuse bridge, and compare both side by side on real agent runs.",
+      "title": "How to Try Laminar Alongside Langfuse on Your Real Traces"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
       "doc_id": "64252d155963afe480d5635c318ae979f8f6ae5786b1fe83de043bbd19d61bd2",
       "first_seen_at": "2026-12-04T22:43:31.023088+00:00",
       "published_at": "2026-12-03T00:00:00+00:00",
       "source_kind": "html",
       "summary": "How to evaluate a RAG agent: score the search decision, retrieval, faithfulness and correctness separately in Laminar, with results from three agent versions.",
       "title": "How to Evaluate a RAG Agent: Search, Evidence, and Answer"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "6a6561c5f5cd88e29879120b7bc13716dd4799b7e0e2984ef01ee1ee270fc301",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "Trace AI agents in Go with OpenTelemetry: export OTLP to Laminar, add GenAI span attributes for LLM and tool calls, and see each run's transcript and cost.",
+      "title": "How to Trace AI Agents in Go with OpenTelemetry"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "8c2fc5d57ea94a185f4ff645771637f071ffe0d3ba7c4497d752aff97e8da63b",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "AI agent anomaly detection tools compared by what they catch: metric spikes, input drift, new failure modes inside agent runs, and prompt injection.",
+      "title": "AI Agent Anomaly Detection Tools Compared: What Each One Catches"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "a2e3b5a72c18b388b304b2a8cb26d1167ca5dd9f75fd287bd9b552818703f104",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "Claude Code evals compare two CLAUDE.md, skill or hook setups on real tasks from your repo: same start state, repeated trials, pass rate, cost and transcripts.",
+      "title": "Claude Code Evals: Test CLAUDE.md and Skills on Your Repo"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "a6f4e2cb62fc5a230569e9299d5f669e947d8e2e553a72c7747a8e19fb7e1c93",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "Laminar vs Langfuse for agent tracing and monitoring: trace views, failure detection and clustering, cost tracking, self-hosting and pricing, side by side.",
+      "title": "Laminar vs Langfuse: Agent Tracing and Monitoring Compared"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "a7e6171fdd7723c24f06dc24b94f7ab527792cb3336a4d5928353ff27e89e0d2",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "An agent evaluation framework runs your real agent, isolates state per trial, scores outcomes and trajectories, and compares runs. Here is how to choose one.",
+      "title": "Agent Evaluation Framework: What It Needs and How to Choose"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "b3b61d110d27bcafc3e6a7c3b67e798940fabc84606bc54740343996aa64af10",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "Laminar vs Arize AX and Phoenix for AI agents: trace visibility, automatic failure detection and clustering, cost tracking, self-hosting and pricing compared.",
+      "title": "Laminar vs Arize: Agent Failure Detection and Tracing Compared"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "b3e59791dafa0c7595f0fbe778d8a5b6c73725661ec50b492e893b2dee8c36f4",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "LLM gateway vs agent tracing: compare request logs with instrumented runs, then use Laminar alongside LiteLLM without counting the same model calls twice.",
+      "title": "LLM Gateway vs Agent Tracing: What Each One Records"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "bcc210ef30d18adce9deb5c8a3ba4efc17fb7dfc8a13c01e31ef6214004097dc",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "Tracing vs logging for AI agents, tested on five concurrent runs: when logs suffice, what traces add, and how to connect both using a shared trace ID.",
+      "title": "Tracing vs Logging for AI Agents: When Logs Stop Being Enough"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "e2bfb9cef9086338bf3486c05eb5d18bc1213814b2e6f62efa512c180abca42e",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "MCP server testing that catches agent mistakes: in-memory protocol tests, MCP Inspector, and repeated-trial evals scoring tool choice, arguments and end state.",
+      "title": "MCP Server Testing with Agent Evals in Python"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "e547ee42cb7cb159791804c7efbfd00417b30eeddb3725c45b1ae115e6aa6a50",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "Laminar vs Braintrust for agent monitoring: trace views, automatic failure detection, cost tracking, setup, self-hosting and pricing compared side by side.",
+      "title": "Laminar vs Braintrust for Agent Monitoring and Tracing"
+    },
+    {
+      "company_key": "yc-laminar",
+      "company_name": "Laminar",
+      "doc_id": "ec7ebdce317dde5747abdb2b72cd1d405ac0d35e26a7d9b1bd169d7e1f42e1dc",
+      "first_seen_at": "2026-12-14T21:52:34.780146+00:00",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "source_kind": "html",
+      "summary": "Laminar alternatives compared: Langfuse, LangSmith, Braintrust, Arize, Datadog, Opik, MLflow and DIY OpenTelemetry, with when each fits better and pricing.",
+      "title": "Laminar Alternatives: 8 Options and When Each Fits Better"
     },
     {
       "company_key": "yc-laminar",

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "73b128a69f3dbb789f6ed4d9ad1d8bd98d53dc565cfaa1d6e88221def43e7ffa",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/datadog-service-now-integration-no-code-guide-2026",
+  "canonical_url": "https://www.activepieces.com/blog/datadog-service-now-integration-no-code-guide-2026",
+  "title": "Datadog Service Now Integration: No-Code Guide 2026",
+  "summary": "A datadog service now integration automatically creates incidents from your alerts. You'll see the setup steps and which fields to map.",
+  "body_markdown": "## How Activepieces handles Datadog and ServiceNow\n\n\nActivepieces connects Datadog and ServiceNow among its 751 integrations, counted from an MIT-licensed open source core, so anyone can audit and modify the underlying code. The field mapping, the sys_id lookups and the test run you just planned live in one flow your team owns.\n\n\nIt's a weak fit if nobody on your side will own that flow.\n\n\n### What the connectors give you\n\n\nIn Activepieces, each app's an \"integration\": a bundle of triggers and actions you drop onto a canvas.\n\n\nYou pair the Datadog integration, which brings the alert in, with the ServiceNow integration, which creates or updates the incident.\n\n\nBetween them you add the steps that do your own work, such as a lookup for the assignment group's sys_id or a branch that skips low-severity alerts.\n\n\nGoogle Calendar and Gmail are a different pair of apps from yours, but the builder canvas below shows the layout you'll work in.\n\n\nIt shows a trigger, an action and an end node, with the action's configuration on the right and run details on the left.\n\n\nAt the bottom, a failed run is visible, and the run details list each step's input and output JSON. When a ServiceNow field comes back rejected, you read the payload you actually sent instead of guessing.\n\n\nWhile testing, lean on run history. Every execution is kept with its step-by-step data, so a bad mapping shows up as a specific step with a specific value.\n\n\n### Self-hosting and plan limits\n\n\nBecause the project's open source, you can run it on your own infrastructure. That matters if alert payloads or incident details shouldn't pass through a third party's cloud. Self-hosting also means you take on upgrades, uptime and access control for the tool itself.\n\n\nOn the hosted plans, the Activepieces documentation says steps aren't capped, so a flow with several lookups and branches doesn't cost more per step. Check the current pricing page before you commit, since plan terms change.\n\n\nIt's a weaker fit when you need a vendor-supported connector that syncs both ways across many ServiceNow tables with no one maintaining it. In that case a native connector earns its place.\n\n\nPick one flow, probably the alert type that pages people most often. Build it against a non-production ServiceNow instance with your real required fields, and trigger it with a genuine test alert.\n\n\nOnce the incident lands correctly, repoint the ServiceNow connection at production and start the flow in Activepieces.",
+  "published_at": "2026-12-14T08:43:40+00:00",
+  "first_seen_at": "2026-12-14T22:40:39.099504+00:00",
+  "content_hash": "sha256:c40da5b646820e8ae1c7347812f7353259c9ac79d5e77973607896d89d3d5b76"
+}

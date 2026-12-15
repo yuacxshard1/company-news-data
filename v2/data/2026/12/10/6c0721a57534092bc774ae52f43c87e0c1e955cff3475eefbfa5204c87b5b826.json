@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "6c0721a57534092bc774ae52f43c87e0c1e955cff3475eefbfa5204c87b5b826",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+  "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+  "summary": "Discover more about what's new at AWS with Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+  "body_markdown": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, point to your S3 bucket, and start ingestion in one click, or start it with a single API call.\n\n\nIntelligent ingestion reads records from JSON, NDJSON, and JSON array objects in S3, and applies the transformations you select and indexes the results into your domain. You can also generate sparse vector embeddings during ingestion through automatic semantic enrichment, so the same records support semantic search alongside keyword queries and aggregations. Use an ingestion job to migrate or backfill existing data, or an ingestion stream to keep an index in sync as new logs, events, and records arrive in S3. Source buckets can be in the same AWS account as the domain or in a different one. Because intelligent ingestion is native to the domain, access is governed by the domain's fine-grained access control and customers don't need to manage network configurations. Processing scales with your workload within the compute capacity of your domain instances, and stop consuming processing when ingestion completes.\n\n\nIntelligent ingestion for managed domains is available in seven AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland), Europe (Frankfurt), Europe (Stockholm), and Asia Pacific (Tokyo). To get started, open your domain in the Amazon OpenSearch Service console and choose the **Ingestion** tab. To learn more, see[Intelligent ingestion](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/intelligent-ingestion.html) in the *Amazon OpenSearch Service Developer Guide* and the[Amazon OpenSearch Service](https://aws.amazon.com/opensearch-service/) product page.",
+  "published_at": "2026-12-10T21:22:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:8f011716bf360ece491c6a6ad2af6999acebdc7668de625ef0ed0b13a313ac28"
+}

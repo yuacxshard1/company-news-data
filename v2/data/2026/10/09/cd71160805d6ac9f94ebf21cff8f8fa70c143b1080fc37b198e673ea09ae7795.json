@@ -10,8 +10,8 @@
   "canonical_url": "https://interfere.com/changelog/sdk-12",
   "title": "SDK 12.0",
   "summary": "SDK 12.0 makes our Next.js, React, Vite, Node.js and NestJS SDKs more reliable.",
-  "body_markdown": "We’ve released SDK 12.0, an update across our Next.js, React, Vite, Node.js and NestJS SDKs focused on reliability.\n\n\nSource maps and release data now publish more dependably, so investigations work from your real source code instead of minified output. Consent choices carry through the SDK consistently, so analytics and session replay respect what your users picked. The SDKs also now run on the latest OpenTelemetry releases.",
+  "body_markdown": "We’ve released SDK 12.0, an update across our Next.js, React, Vite, Node.js and NestJS SDKs focused on reliability.\n\n\n**Upgrading to SDK 13.x:** Next.js and Vite builds use a workspace secret (` INTERFERE_API_KEY` ) and a stable service name. The build plugin bakes a release token into the browser bundle and handles source maps automatically. Public-key setup is deprecated; keep legacy credentials only for older deployed bundles while migrating. Upgrade the framework and React packages together.\n\n\nSource maps and release data now publish more dependably, so investigations work from your real source code instead of minified output. Consent choices carry through the SDK consistently, so analytics and session replay respect what your users picked. The SDKs also now run on the latest OpenTelemetry releases.",
   "published_at": "2026-10-09T12:00:00+00:00",
   "first_seen_at": "2026-10-10T01:30:20.326763+00:00",
-  "content_hash": "sha256:81edb48e4d4ff6fc6290699f32fff2ea885d11f2975ae516370fc726c932ffcc"
+  "content_hash": "sha256:4a970412b23bdb283f0eed607d89e730277d3229ad1b029591280744ca69e003"
 }

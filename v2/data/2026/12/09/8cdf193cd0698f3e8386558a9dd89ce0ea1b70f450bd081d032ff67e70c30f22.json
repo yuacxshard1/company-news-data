@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8cdf193cd0698f3e8386558a9dd89ce0ea1b70f450bd081d032ff67e70c30f22",
+  "company_key": "yc-zapier",
+  "company_name": "Zapier",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://zapier.com/blog/best-mcp-servers-claude-code",
+  "canonical_url": "https://zapier.com/blog/best-mcp-servers-claude-code",
+  "title": "The 7 best MCP servers for Claude Code in 2027",
+  "summary": "The best MCP servers for Claude Code, with install commands: Zapier MCP, GitHub, Context7, Playwright, Supabase, Sentry, and Chrome DevTools.",
+  "body_markdown": "**MCP server**\n\n\n**Best for**\n\n\n**Pricing**\n\n\n**Install**\n\n\n[Zapier MCP](https://zapier.com/blog/best-mcp-servers-claude-code/#zapier-mcp)\n\n\nConnecting Claude Code to 10,000+\n\n\nbusiness apps with one managed login; building automated workflows that work after the chat ends\n\n\nFree plan available; paid plans start at $19.99/month\n\n\n` claude mcp add --transport http \"Zapier-MCP\" https://mcp.zapier.com/api/v1/connect`\n\n\n[GitHub MCP](https://zapier.com/blog/best-mcp-servers-claude-code/#github-mcp)\n\n\nIssues, pull request reviews, repository workflows\n\n\nFree (open source)\n\n\n` claude mcp add --transport http github https://api.githubcopilot.com/mcp -H \"Authorization: Bearer YOUR_GITHUB_PAT\"`\n\n\n[Context7](https://zapier.com/blog/best-mcp-servers-claude-code/#context7)\n\n\nUp-to-date library documentation in context\n\n\nFree to start\n\n\n` claude mcp add context7 -- npx -y @upstash/context7-mcp`\n\n\n[Playwright MCP](https://zapier.com/blog/best-mcp-servers-claude-code/#playwright-mcp)\n\n\nLive browser testing, DOM inspection, screenshots\n\n\nFree (open source)\n\n\n` claude mcp add playwright -- npx @playwright/mcp@latest`\n\n\n[Supabase MCP](https://zapier.com/blog/best-mcp-servers-claude-code/#supabase-mcp)\n\n\nRead-only SQL exploration and query tuning on Supabase databases\n\n\nFree with a Supabase account\n\n\n` claude mcp add --transport http supabase \"https://mcp.supabase.com/mcp?project_ref=<project-ref>&read_only=true\"`\n\n\n[Sentry MCP](https://zapier.com/blog/best-mcp-servers-claude-code/#sentry-mcp)\n\n\nDebugging production errors with stack traces and logs in context\n\n\nFree with a Sentry account\n\n\n` claude mcp add --transport http sentry https://mcp.sentry.dev/mcp`\n\n\n[Chrome DevTools MCP](https://zapier.com/blog/best-mcp-servers-claude-code/#chrome-devtools-mcp)\n\n\nDebugging a running web app: console, network, performance traces\n\n\nFree (open source)\n\n\n` claude mcp add chrome-devtools --scope user -- npx chrome-devtools-mcp@latest`",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:06:48.949255+00:00",
+  "content_hash": "sha256:5c1ed0770afd35dbc87094eb2a41ac39fac5d205208ece9dd50f54564933b1a5"
+}

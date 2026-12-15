@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "affac5f567d4d2f4fc10369966f44ef663e89b4a1283374ffa929c393be58815",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+  "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+  "summary": "Discover more about what's new at AWS with AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+  "body_markdown": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling. If your primary Region becomes unavailable, the provider automatically retrieves secrets from a failover Region that you configure, so your applications can continue to retrieve secrets during a Regional disruption.\n\n\nThe provider always tries your primary Region first and fails over only when it encounters errors that might succeed in another Region, such as service errors, timeouts, or throttling. For role-based access, the provider also fails over AWS STS credential requests.\n\n\nTo use this feature, configure a default failover Region or specify different failover Regions for individual secrets. Your secrets need to exist in both Regions with the same name and value. Secrets Manager[multi-Region secrets](https://docs.aws.amazon.com/secretsmanager/latest/userguide/replicate-secrets.html) handle this automatically.\n\n\nRegion failover is available in all AWS Regions where AWS Secrets Manager is available. To get started, see the[documentation](https://docs.aws.amazon.com/secretsmanager/latest/userguide/workload-credentials-provider.html#workload-credentials-provider-failover) and the[GitHub repository.](https://github.com/aws/aws-workload-credentials-provider/tree/main#region-failover)",
+  "published_at": "2026-12-09T08:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:5ae59bbbd6e942cb7d0060695c0cd9067fb0a530e37a47d07cc3099641ba275a"
+}

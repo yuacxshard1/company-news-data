@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "1232c7042ed7b11fc8599077d2425357ee477689c6d7676cd12ccb6d15971b33",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+  "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+  "summary": "Discover more about what's new at AWS with Amazon Aurora DSQL now supports point-in-time recovery",
+  "body_markdown": "[Amazon Aurora DSQL](https://aws.amazon.com/rds/aurora/dsql/?refid=f1097432-a884-4027-abe8-3dbd6d9c5cdc) is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of up to 35 days. PITR provides continuous backups with sub-second granularity. Previously, periodic snapshots meant data written between backups could not be recovered, leaving gaps in recovery coverage. Now, customers can recover from unwanted data changes caused by human or application errors by specifying a date and time, and Aurora DSQL creates a new cluster with the data as it existed at that exact moment.\n\n\nCustomers configure a retention window of 1 to 35 days using the Aurora DSQL console, AWS CLI, or AWS SDKs.\n\n\nPITR is available in all[AWS Regions](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) where Aurora DSQL is available. PITR incurs charges for storage based on average cluster size plus journal writes retained within the configured retention window, and charges for restore operations. For pricing information, see[Aurora DSQL pricing](https://aws.amazon.com/rds/aurora/dsql/pricing/) . To learn more, see[point-in-time recovery](https://docs.aws.amazon.com/aurora-dsql/latest/userguide/point-in-time-recovery.html) in the Aurora DSQL User Guide.",
+  "published_at": "2026-12-10T08:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:6917544ff8a5c5ca2714dbd09fa34d38036334c68294a1602965511a0b2bf4e4"
+}

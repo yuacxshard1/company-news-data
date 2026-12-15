@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4b559217113d40a0eb7b040ae0565f9f35d1dbda48ec8c5ac529dadeb41c6a64",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+  "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+  "summary": "Discover more about what's new at AWS with AWS HealthOmics now supports runtime Nextflow configuration",
+  "body_markdown": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With runtime Nextflow configuration, you can iterate faster and adapt a single Nextflow workflow to different datasets, cost targets, and operational requirements.[AWS HealthOmics](https://aws.amazon.com/healthomics/) is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.\n\n\nWith runtime Nextflow configuration, you can provide a Nextflow configuration at run time that overrides matching settings in your workflow definition. You can tune execution behavior across runs without creating new workflow versions including retry behavior for transient failures, per task resource allocations such as CPU, disk, and memory, and process directives that shape how individual tasks run. You can also quickly adopt new HealthOmics capabilities such as ephemeral disk size and resource fallback as they become available, all from runtime configuration instead of editing your workflow definition.\n\n\nRuntime Nextflow configuration is now available in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, visit the[Nextflow specifics](https://docs.aws.amazon.com/omics/latest/dev/workflow-definition-nextflow.html#nextflow-runtime-config) documentation.",
+  "published_at": "2026-12-07T17:30:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:7f1ed36cdaa79b6f0a399b6a7621e437b4cf9608feb3a457964fa2c165dc957f"
+}

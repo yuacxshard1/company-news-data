@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "216d6054ffdb0fcb1cbb29c75b5ab1f86f3c13b5fffc3ccd886d490ef296886a",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
+  "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
+  "summary": "Discover more about what's new at AWS with AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
+  "body_markdown": "[AWS IoT Core](https://aws.amazon.com/iot-core/) now enables you to use[configurable endpoints](https://docs.aws.amazon.com/iot/latest/developerguide/iot-custom-endpoints-configurable.html) , including custom domain names, when your devices request temporary credentials from the[AWS IoT credential provider](https://docs.aws.amazon.com/iot/latest/developerguide/authorizing-direct-aws.html) to securely call other AWS services. Your devices can now use domains you own for both messaging and credentials, and hence AWS endpoint names need not be hard coded into device firmware. This makes it easier to manage, migrate, and scale your device fleet.\n\n\nThe AWS IoT credential provider lets devices exchange their X.509 certificates for temporary credentials from[AWS Security Token Service](https://docs.aws.amazon.com/STS/latest/APIReference/Welcome.html) (AWS STS). Devices then use these credentials to call AWS services such as[Amazon Kinesis Video Streams](https://aws.amazon.com/kinesis/video-streams/) and[Amazon Simple Storage Service](https://aws.amazon.com/s3/) . With the new launch, devices can use your own custom domain names to get credentials, the same way they already do for IoT messaging. This keeps your branding consistent and reduces the number of endpoints you configure on each device.\n\n\nConfigurable endpoint support for AWS IoT credential provider endpoint is available in all AWS Regions where AWS IoT Core is available. AWS IoT credential provider endpoints are supported at no additional charge. For more information, refer to the[AWS IoT Core developer guide](https://docs.aws.amazon.com/iot/latest/developerguide/iot-domain-configuration-what-is.html) .",
+  "published_at": "2026-12-07T08:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:0dc0cbaf20f5fa2fbf2dd66f331e7b07d62c739607d4ea12a89bce221d003da5"
+}

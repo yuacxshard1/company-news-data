@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "59f00bbbafe945818bac06d1425f8514d2f9bf7ef5dd81c2c00c3384dd8a2379",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/free-sports-api-4-options-and-their-limits-2026",
+  "canonical_url": "https://www.activepieces.com/blog/free-sports-api-4-options-and-their-limits-2026",
+  "title": "Free Sports API: 4 Options and Their Limits (2026)",
+  "summary": "Free sports API options each have different limits on requests, seasons covered, and live data.",
+  "body_markdown": "## BALLDONTLIE free tier for US sports metadata\n\n\nBALLDONTLIE is a sports data API aimed at US leagues. It suits that metadata job: teams, players and game records you fetch on a schedule rather than watch tick by tick.\n\n\nAt a rate limit of 5 requests per minute, the free tier gives you working access to the API, according to[apiterms.com](https://apiterms.com/api/balldontlie.io/) , so you can't support real-time polling. That page doesn't state endpoint-by-endpoint permissions or signup requirements.\n\n\nCheck the maker's own docs before you plan around a specific endpoint.\n\n\nRequests per minute is the wall here. Five a minute means one call every twelve seconds, so a dashboard that loads a team page, a roster and a schedule on every visit will throttle itself with a single user.\n\n\nThe paid tiers lift that sharply: 5 requests per minute on the free tier, 60 on ALL-STAR and 600 on GOAT: that is the spread on the same[apiterms.com](https://apiterms.com/api/balldontlie.io/) page, which means tier selection is a capacity versus cost decision.\n\n\nThe bars make plain that the first paid step is a twelvefold jump while the top tier is 120 times the free allowance.\n\n\nThat gap tells you what the free tier is for. A nightly job that pulls a handful of records fits comfortably. Anything that fans out per user needs caching, or it needs a paid tier.\n\n\nGOAT's 600 requests per minute is ten calls a second, enough for an app serving real traffic without a queue in front of it.\n\n\nFor $9.99 a month, ALL-STAR raises the limit to 60 requests per minute, so developers can pay to unlock higher throughput. For ten dollars you stop rationing calls and can run a small app with modest traffic.\n\n\nI'd pay it the week your prototype gets its first real users, not before.\n\n\nGOAT is the tier above, at 600 requests per minute, making continuous monitoring feasible. The page doesn't give its price.\n\n\nPrototypes built on US sports are the fit. If your demo needs real teams and players to look credible and you can cache aggressively, the free tier gets you there without spending anything.\n\n\nIf you're building something live or multi-sport, this is the wrong main feed. Use it for the reference data and put something else underneath for live play.",
+  "published_at": "2026-12-05T07:07:37+00:00",
+  "first_seen_at": "2026-12-05T13:06:24.262185+00:00",
+  "content_hash": "sha256:437b1b6845ac2b386717eca55f076daff9041203103d1cb7c685c4468bae4611"
+}

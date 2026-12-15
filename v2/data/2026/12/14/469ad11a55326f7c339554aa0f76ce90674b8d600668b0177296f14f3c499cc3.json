@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "469ad11a55326f7c339554aa0f76ce90674b8d600668b0177296f14f3c499cc3",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/square-to-snowflake-integration-2026-setup-guide",
+  "canonical_url": "https://www.activepieces.com/blog/square-to-snowflake-integration-2026-setup-guide",
+  "title": "Square to Snowflake Integration: 2026 Setup Guide",
+  "summary": "Square to Snowflake connections convert payment events into table rows automatically. Determine which transactions you need to sync and your setup options.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can I load past Square transactions into Snowflake?\n\n\nYes, but not through the event workflow, which only sees payments that arrive after you switch it on. Export the history from the Square Dashboard as a CSV and load it into the same raw table through Snowflake's file upload in Snowsight.\n\n\nKeep a column recording where each row came from, so history and live events can be told apart later.\n\n\n### Does Square to Snowflake need a developer?\n\n\nNo, as long as you stay with the event-level approach: a trigger for the Square event, an action that inserts the row, and a table that stores the payload as-is.\n\n\nShaping the raw rows into clean tables is the part that calls for SQL. That can wait until the data is already arriving and you can see what it looks like.\n\n\n### Can I self-host the Square and Snowflake workflow?\n\n\nIf your workflow tool offers a self-hosted edition, yes. The practical difference is where payloads travel: Square sends events to your own server, which writes to Snowflake, so no third-party cloud handles them at any point in between.\n\n\nYou take on running, updating and securing that server, which is a poor trade for a small team unless a policy requires it.\n\n\n### What happens if Snowflake is down when a payment arrives?\n\n\nEven when the insert fails, the event isn't necessarily lost. Square retries webhooks it couldn't deliver for a period of time, and most workflow tools keep failed runs so you can replay them.\n\n\nCheck the run history after any outage, and if the raw table stores Square's event ID, a replayed event can be spotted and removed if it lands twice.\n\n\n### Is it safe to send customer data to Snowflake?\n\n\nIt's safe if you control who can read the table. Square payment events carry card brand and last four digits, not full card numbers, but they can include names, emails and order details.\n\n\nGive the workflow a Snowflake role that can only insert into the raw table, restrict who can query it, and apply masking policies to personal columns before analysts see them.",
+  "published_at": "2026-12-14T09:24:54+00:00",
+  "first_seen_at": "2026-12-14T22:40:39.099504+00:00",
+  "content_hash": "sha256:ade3ac2b1777d1ad41bb9163125781166845d2baed39fb4321595ac16e16260a"
+}

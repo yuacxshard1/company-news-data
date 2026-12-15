@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "6ab88826dd63ef4a1ae99e52b14a1d10c5b55297e1c2e56a3100c1d84ca80da1",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+  "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+  "summary": "Discover more about what's new at AWS with Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+  "body_markdown": "[Amazon RDS for SQL Server](https://aws.amazon.com/rds/sqlserver/) and[Amazon RDS for Oracle](https://aws.amazon.com/rds/oracle/) now support cross-Region automated backups for DB instances that use[additional storage volumes](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.ModifyingExisting.AdditionalVolumes.html) . Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases.\n\n\nAdditional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a few steps. RDS then copies your automated snapshots and transaction logs to the target Region as soon as they are ready, so there is no copy process for you to manage. As transaction logs are uploaded to the target AWS Region frequently, you can achieve a Recovery Point Objective (RPO) of within the last few minutes. In the event of a disaster such as a source Region failure, you can perform a point-in-time-restore within minutes and recover the instance in the target Region with minimal data loss.\n\n\nThis feature is available for Amazon RDS for SQL Server and Amazon RDS for Oracle in all commercial AWS Regions and the AWS GovCloud (US) Regions where cross-Region automated backup is supported. To learn more on how to set up cross-Region automated backup as well as supported Region pairs, please visit the[Amazon RDS user guide](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReplicateBackups.html) .",
+  "published_at": "2026-12-11T15:58:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:89cfaf56b45855f994575c2b87f645ac7f9b59d7d3608dcbf6b75960b901f6e0"
+}

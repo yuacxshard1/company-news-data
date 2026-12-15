@@ -3,6 +3,36 @@
     {
       "company_key": "yc-influxdata",
       "company_name": "InfluxData",
+      "doc_id": "023ec9ce70b7fb88307128a9e8a73c84b61108b14936f7d88b51d7b9a2e87392",
+      "first_seen_at": "2026-12-14T21:11:33.996068+00:00",
+      "published_at": "2026-12-11T01:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "On December 8, 2026, InfluxData detected unauthorized activity involving our continuous integration (CI) systems. We immediately initiated an investigation and took steps to contain the activity and secure the affected systems. Our investigation is ongoing. Based on our investigation to date: No evidence of access or compromise We have not identified any unauthorized access to customer InfluxDB Cloud 2 and Cloud 3 database resources. We have not seen evidence that our software signing key was compromised and we have not seen evidence that published software releases, packages, or container images were altered. We have not seen evidence that our support case management platform was accessed. Exposed, with no evidence of access We have seen evidence that some customer support data, including credentials previously provided by customers to InfluxData for troubleshooting purposes, was exposed during the incident. Customers typically provide short-lived credentials. We have not seen evidence that these credentials were accessed or exfiltrated by the attacker. The exposed data was limited to files from a small number of support cases that had been escalated to our Engineering team and stored in internal repositories and file-transfer systems. Few support cases are escalated in this way. Accessed and downloaded We have confirmed that a subset of support data for a small number of customers was accessed and downloaded by the attacker. This data consists of workload characterization data. This data was previously provided to our Support and Engineering teams to assist with issue resolution and stored in our internal systems. We are in the process of contacting affected customers directly. InfluxDB Cloud 1 concerns We have seen some evidence that clusters belonging to a small number of Cloud 1 customers may have been subject to unauthorized access. We are working to confirm whether this is the case and, if so, the means, nature and extent of the unauthorized access. We are contacting affected customers directly. Our investigation remains ongoing and information in this post reflects our investigation to date. We will update this advisory if we discover material new information that we believe our customers need to know. Overview Our log review indicates that the attack began at approximately 23:00 UTC on December 7. We became aware of the attack early in the morning on December 8, at approximately 14:00 UTC, when we detected unauthorized activity in our CI systems. What did the attacker gain access rights to? The attacker obtained an existing GitHub access token and used it to access certain GitHub repositories and the associated continuous integration (CI) pipelines. These are the systems we use to build, test, and release software. Using that token, the attacker obtained access rights to several internal repositories, including a repository that held files from support cases escalated to Engineering. We revoked the compromised token at 14:13 UTC on December 8 and have seen no evidence of further unauthorized activity since. What was not affected? Our support case management platform is a separate system. We have not seen evidence that the support platform was accessed. We have not seen evidence that the attacker merged unauthorized code into our repositories, altered published software or packages, or introduced malware. If you run InfluxDB in your own environment, this incident did not involve your deployment. InfluxData does not have access to self-managed instances. You do not need to reinstall, upgrade, or re-verify your InfluxDB software as a result of this incident. We have not seen evidence that customer deployments in InfluxDB 2 Cloud and InfluxDB 3 Cloud have been affected. Investigation, Mitigation, and Containment After identifying the activity, we immediately took the following steps: Revoked the compromised token and disabled the affected CI workflows. Rotated the credentials and secrets used by our CI pipelines and related internal services. Reset and secured a number of InfluxData-owned internal and test accounts that the party had modified. Removed or restricted access to internal repositories and file-transfer systems that held support data. We are continuing with our investigation. Who is Affected Unauthorized access to workload characterization data: We have confirmed that a subset of support data for a small number of customers was accessed and downloaded by the attacker. This data consists of workload characterization data. This data was previously provided to our Support and Engineering teams to assist with issue resolution and stored in our internal systems. We are in the process of contacting each of these affected customers directly. If we have not contacted you about specific unauthorized downloads, we have not identified your support data as having been exfiltrated. Possible exposure of credentials: We have seen evidence that some customer support data, including credentials previously provided by customers to InfluxData for troubleshooting purposes, was exposed during the incident. We have not seen evidence that these credentials were accessed or exfiltrated by the attacker. We are contacting customers whose credentials may have been exposed as we work through our EARs. If you believe you have submitted unexpired credentials to InfluxData’s support team, please follow the recommended precautions identified below. InfluxDB Cloud 1 concerns: We have seen some evidence that clusters belonging to a small number of Cloud 1 customers may have been subject to unauthorized access. We are working to confirm whether this is the case and, if so, the means, nature and extent of the unauthorized access. We are contacting affected customers directly. Recommended Precautions While our investigation continues, we recommend that customers take the following precautions: Rotate unexpired tokens or API keys previously shared with InfluxData, such as in support tickets. Review activity logs for suspicious or unauthorized activity. Secure exposed credentials immediately. We strongly recommend that customers who received a direct notification from InfluxData regarding exposed credentials should immediately rotate or revoke unexpired tokens and API keys and change any affected passwords. Ongoing Investigation We recognize the importance of the security and integrity of InfluxData’s products and the trust our customers and community place in us. We remain focused on investigating the incident, validating the scope of unauthorized activity, and taking appropriate measures to protect our systems, products, and customers. We will update this advisory if we discover material new information that we believe our customers need to know.",
+      "title": "Security Update Regarding InfluxData CI Systems"
+    },
+    {
+      "company_key": "yc-influxdata",
+      "company_name": "InfluxData",
+      "doc_id": "14b814afb4b015dabed0bbe0f8360d00a44fa8716ca1f71a42bd957f615c8d01",
+      "first_seen_at": "2026-12-14T23:39:21.223348+00:00",
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "source_kind": "html",
+      "summary": "This overview covers each critical change in the release of Telegraf v1.41.0, including why we made it, what to expect, and what action to take to keep your deployment running smoothly.",
+      "title": "Telegraf 1.41: What to Review Before You Upgrade"
+    },
+    {
+      "company_key": "yc-influxdata",
+      "company_name": "InfluxData",
+      "doc_id": "54ac02908b0f0ffa771cd2db300d75e3b533751ccf7ec83ea1626fd275c9f3ce",
+      "first_seen_at": "2026-12-14T23:39:21.223348+00:00",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "source_kind": "html",
+      "summary": "InfluxData announces general availability of InfluxDB 3 Cloud on Microsoft Azure and AWS, a fully managed time series database for AI and observability.",
+      "title": "InfluxData Announces General Availability of InfluxDB 3 Cloud on Microsoft Azure and AWS"
+    },
+    {
+      "company_key": "yc-influxdata",
+      "company_name": "InfluxData",
       "doc_id": "8394da5c2e4c935d7e9205d851cfdd136bec908b0057336d1dd2eb725c54aef0",
       "first_seen_at": "2026-12-02T19:30:36.023736+00:00",
       "published_at": "2026-12-01T05:00:00+00:00",
@@ -19,6 +49,16 @@
       "source_kind": "rss",
       "summary": "Discover how Chronos-2 and Chronos-Bolt will bring native AI forecasting to Amazon Timestream for InfluxDB, enabling proactive decisions and real-time insights.",
       "title": "Bringing Chronos-2 Forecasting to Amazon Timestream for InfluxDB"
+    },
+    {
+      "company_key": "yc-influxdata",
+      "company_name": "InfluxData",
+      "doc_id": "d7c5076f97cfa6e49163eaa594bc24dd3715d83bab26a4dba50d1534068d7215",
+      "first_seen_at": "2026-12-14T21:11:33.996068+00:00",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "InfluxDB 3 Cloud is now generally available, bringing InfluxDB 3 Enterprise's feature set to a fully-managed service on AWS and Microsoft Azure.",
+      "title": "InfluxDB 3 Cloud Is Now Generally Available on Microsoft Azure and AWS"
     }
   ],
   "company_key": "yc-influxdata",

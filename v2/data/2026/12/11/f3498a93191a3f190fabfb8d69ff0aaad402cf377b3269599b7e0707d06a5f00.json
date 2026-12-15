@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f3498a93191a3f190fabfb8d69ff0aaad402cf377b3269599b7e0707d06a5f00",
+  "company_key": "yc-bird",
+  "company_name": "Bird",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://bird.com/changelog/amb-invitations",
+  "canonical_url": "https://bird.com/changelog/amb-invitations",
+  "title": "Invite opted-in customers into Apple Messages",
+  "summary": "Send Apple Messages for Business invitations to opted-in phone numbers to start or continue an active service request, from the dashboard, API, CLI, or MCP.",
+  "body_markdown": "Apple Messages for Business invitations are now generally available. When a customer opts in during a call, checkout, or support session, send an Apple-approved invitation to their phone number to start or continue that service request in Messages. Apple prohibits unsolicited or marketing broadcasts on this path. Each business also needs separate invitation approval from Apple, which Bird support records on your business account. Until then, invitation requests fail with` E28030` .\n\n\nSend invitations from **Apple Messages** > **Invitations** , the API, the Go, Node, Python, and PHP SDKs, the CLI, or MCP. Five` amb.invitation.*` webhook events report when Apple's gateway accepts an invitation, when an invitation fails to send or is rejected, and when the customer accepts or declines. When a customer accepts while your business is connected and no newer close intervened, Bird can open or link the conversation. Each queued invitation is a billable attempt. An invitation that fails after queuing can still be charged.\n\n\n```text\nbird   amb   invitations   send   --example\n```\n\n\n[Send Apple Messages invitations](https://bird.com/docs/guides/apple-messages/invitations) , browse the[send invitation API reference](https://bird.com/docs/api/reference/create-amb-invitation) , or see how[Apple Messages invitations](https://bird.com/apple-messages-api/features/invitations) work.\n\n\n## Related resources\n\n\nContinue with the documentation, guides and examples for this topic.\n\n\n- [Apple Messages for Busines s Explore the capability](https://bird.com/apple-messages-api)\n- [Reply through the Apple Messages AP I Implementation guide](https://bird.com/docs/guides/apple-messages/api)\n- [What is Apple Messages for Business ? Understand the concept](https://bird.com/explained/apple-messages/what-is-apple-messages-for-business)\n- [Get an implementation brie f](https://bird.com/learn/workspace?topic=apple-messages)",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:58:26.596054+00:00",
+  "content_hash": "sha256:2849d10a0b5634af60a33821103fe933125881f5f177361c11c00537b7307ba3"
+}

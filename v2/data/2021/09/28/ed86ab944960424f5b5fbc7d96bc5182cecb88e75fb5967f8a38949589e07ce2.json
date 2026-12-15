@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ed86ab944960424f5b5fbc7d96bc5182cecb88e75fb5967f8a38949589e07ce2",
+  "company_key": "kodiak-ai-inc-common-stock",
+  "company_name": "Kodiak AI Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "rss",
+  "url": "https://kodiak.ai/news/taking-self-driving-trucks-to-new-dimensions-with-4d-radar",
+  "canonical_url": "https://kodiak.ai/news/taking-self-driving-trucks-to-new-dimensions-with-4d-radar",
+  "title": "Taking self-driving trucks to new dimensions with 4D radar",
+  "summary": "The ZF Full-Range Radar can measure that critical fourth dimension, an object’s vertical position, that a traditional radar cannot while maintaining its accuracy to a range of 300m or more.",
+  "body_markdown": "Perception is the process of taking numerous sensor readings — from cameras, radars, LiDARs, and others — to build a rich representative model of the world around the vehicle. Over the past decade, most self-driving systems have used LiDAR as their primary sensor, while layering-in other sensors to add additional nuance. For example, many systems may use cameras to detect brake lights, and radar to compensate for LiDAR’s lower effective range in the rain.\n\n\nIn *[Kodiak Vision: Turning data into Insight](https://kodiak.ai/news/kodiak-vision-turning-data-into-insight)* , we discussed how we have designed the Kodiak Driver’s perception system, Kodiak Vision, to account for the unique long-range perception needs of self-driving trucks. Instead of relying primarily on LiDAR and then working around its limitations, Kodiak Vision treats all its sensors as primary by creating a shared language between different sensor types. This shared language allows each sensor to describe what it sees in a manner that accounts for the physical properties and peculiarities of each specific sensor, and enables the Kodiak Driver to maximize performance by taking advantage of each sensor’s unique properties. This common language also allows us to seamlessly and rapidly integrate new sensors and technologies into the Kodiak Driver.\n\n\nIt is this flexibility that allowed us to team up with ZF Group to help test and deploy their groundbreaking ZF Full-Range Radar technology. We are incredibly excited to make the ZF sensor our primary long range radar for the Kodiak Driver. We see this radar technology as critical to helping us bring self-driving trucks to market at scale. The addition of the ZF Full-Range Radar sensor allows our perception system to accurately track vehicle velocity at a range of up to 350 meters, even in harsh weather conditions, and when integrated with additional sensors in our perception system we can build a highly precise and expansive model of the world around our self-driving trucks.",
+  "published_at": "2021-09-28T12:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:44:06.604316+00:00",
+  "content_hash": "sha256:91aeb5d40b31dca9b509cff95f3501503df2d3d06c6e7fd48c0e399aa736d16a"
+}

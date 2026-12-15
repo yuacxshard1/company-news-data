@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "1208acef5af46a4c2074f860cc1fc4ad4d069ad9671ed94ac1c4f96563568e18",
+  "company_key": "yc-litellm",
+  "company_name": "LiteLLM",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://docs.litellm.ai/blog/litellm-artifacts",
+  "canonical_url": "https://docs.litellm.ai/blog/litellm-artifacts",
+  "title": "Artifacts",
+  "summary": "Publish interactive pages on your LiteLLM gateway from Claude Code, Codex, or Cursor. Use a tool-calling model from the provider you choose.",
+  "body_markdown": "## Publish your first page\n\n\nIf your agent is already connected, start with the prompt below. To connect Codex for the first time, set` LITELLM_BASE_URL` to the root URL of your gateway and` LITELLM_API_KEY` to your LiteLLM user key in the shell where you run Codex. Then run this command.\n\n\n```text\ncodex mcp add litellm --url \"$LITELLM_BASE_URL/mcp\" \\      --bearer-token-env-var LITELLM_API_KEY\n```\n\n\nOpen a session with the gateway connected. Try this prompt with sample data.\n\n\n```text\nMake a support dashboard with a button to switch weeks.    Tickets from Monday to Friday:    This week: 12, 19, 28, 21, 16    Last week: 14, 23, 11, 17, 9    Publish it as a LiteLLM artifact.\n```\n\n\nYour agent writes a self-contained page and calls` litellm_publish_artifact` . LiteLLM stores it and returns its link. Open the link, sign in, and select **Last week** to change the chart.\n\n\nSwitching weeks in the example report changes the chart and the total.\n\n\nTo change the page itself, ask the agent to update this artifact. It can pass the original artifact ID to the same tool and keep the link you already shared.\n\n\n### Share it from the dashboard\n\n\nNew artifacts are private. Open **Artifacts** in the LiteLLM dashboard, find your page, and select **Share** from its row menu.\n\n\nThe Artifacts tab lists pages you own or can open.\n\n\nInvite a colleague by email or user ID or choose **Everyone on this gateway** , then select **Save** . That option lets signed-in users find the page in **Explore** . Gateways that restrict sharing by organization omit it.\n\n\nSaving a sharing change applies it to the same link.\n\n\n[Read the Artifacts guide](https://docs.litellm.ai/docs/mcp_artifacts) for more client setup examples and access controls.",
+  "published_at": "2026-12-09T20:00:00+00:00",
+  "first_seen_at": "2026-12-14T21:29:49.468988+00:00",
+  "content_hash": "sha256:5b46635b9d55a1e24c2318e419af6c8b5c4e69aeeb51219c5f780c2b2d5c2672"
+}

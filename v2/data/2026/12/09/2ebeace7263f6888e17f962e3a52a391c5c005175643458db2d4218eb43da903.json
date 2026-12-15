@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2ebeace7263f6888e17f962e3a52a391c5c005175643458db2d4218eb43da903",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+  "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+  "summary": "Discover more about what's new at AWS with AWS Direct Connect announces maintenance signaling BGP communities",
+  "body_markdown": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0).\n\n\nCustomers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required.\n\n\nThis feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations.\n\n\nTo learn more, see the[Direct Connect maintenance documentation.](https://docs.aws.amazon.com/directconnect/latest/UserGuide/dx-maintenance.html)",
+  "published_at": "2026-12-09T08:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:29003da94ad6336f89d77a2fe9c64286f730abd8dc15a9417b17a26125c98376"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "fc9dd2f51a40dfc4e80f02eae8f3f711d899e584ce0f89dc14d6e7827fac8b69",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/canva-and-google-calendar-integration-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/canva-and-google-calendar-integration-without-code",
+  "title": "Canva Google Calendar Integration: No-Code Guide 2026",
+  "summary": "Canva Google Calendar integration connects these apps without code. After reading, you'll know exactly how to build this using Activepieces.",
+  "body_markdown": "## Fix Canva Google Calendar limits and errors\n\n\nExpect failures in three places: expired authorisation, Canva's low request limits, and time zone mismatches. All three can be fixed inside the workflow.\n\n\n### Canva Google Calendar authorisation and permission errors\n\n\nWhen a 401 or 403 response comes back, the connection has usually lapsed or lacks a permission. Reconnect the account in the workflow's connection settings and confirm that the Canva connection can read and write designs and the Google connection can edit events.\n\n\nIf the Google account is a shared or work calendar, check that your user has edit access to that specific calendar, not only to your own.\n\n\n### Canva and Google Calendar rate limits and plans\n\n\nYou will hit Canva's limits first, and they're per endpoint. Creating designs (POST) is capped at 20 requests per minute, according to the[Canva developer docs](https://skillui.com/en/skill/show/jeremylongshore/claude-code-plugins-plus-skills/canva-rate-limits) , so a calendar that spawns 25 events at once can't create 25 designs in the same minute.\n\n\n**30 asset uploads per minute is the allowance** , per Canva developer docs via SkillUI, which limits any workflow that attaches an image to each event. Autofills allow 60, and design reads (GET) allow 100, so polling for status is cheaper than creating.\n\n\nSince Google won't be what slows a run down, space out the Canva steps and leave the calendar side alone.\n\n\n### Fix time zones, duplicates and silent failures\n\n\nSend an explicit time zone with every start and end time. An event created without one takes the calendar's default, and a design titled with the wrong date is the usual symptom.\n\n\nIf a run fails after the design is created but before the event is saved, the retry creates a second design. That is where duplicates come from. Store the design ID against the event, and check for it before creating again.\n\n\nWhen a trigger returns an empty list, the run can be marked successful and still do nothing. That is a silent failure. Read the run history for steps with empty output, and add a branch that stops the run when a required field is blank.\n\n\n### Other tools that connect Canva and Google Calendar\n\n\nIf you pick another automation platform, the limits above still apply, because they come from the two apps. Other platforms connect Canva and Google Calendar too.\n\n\nA different tool is worth choosing when you need to host the workflows yourself, or when a platform's own step allowance is what constrains you.",
+  "published_at": "2026-12-14T13:24:05+00:00",
+  "first_seen_at": "2026-12-14T22:40:39.099504+00:00",
+  "content_hash": "sha256:54d8184f5bead660fba2fcd350de7fc9fe92859469cdfe1551fa4911fa7dbe29"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "5a8b94b2d5240082dcd3496f54f0a93626d753ea28c26adaec153c119d1beca0",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/harvest-quickbooks-integration-setup-guide-2026",
+  "canonical_url": "https://www.activepieces.com/blog/harvest-quickbooks-integration-setup-guide-2026",
+  "title": "Harvest QuickBooks Integration: Setup Guide (2026)",
+  "summary": "A harvest quickbooks integration moves invoices, clients and payments between platforms automatically.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Does Harvest connect to QuickBooks Online without code?\n\n\nYes. Both apps expose public APIs, and a no-code automation platform can link them with a trigger on the Harvest side and an action on the QuickBooks side. You build the handoffs by filling in forms.\n\n\nI'd test the plain prompt first: \"When a Harvest invoice is created, find the matching QuickBooks invoice by number.\" If that lookup works, everything else builds on it. Code only becomes necessary when you need logic the platform's built-in steps don't offer.\n\n\n### Can the workflow create the QuickBooks invoice automatically?\n\n\nYes, but turn that step on last. Run the workflow with lookup only, and let it report what it finds.\n\n\nIf it matches every invoice you already entered by hand, the match key is sound and creation is safe.\n\n\nIf it misses some, the create step would have produced duplicates, and unwinding duplicate invoices in an accounting ledger takes far longer than fixing a field mapping.\n\n\n### What happens if the connection fails halfway through a run?\n\n\nWhen the connection drops midway, the run stops with some records handled and others not, which is why every create step needs a lookup in front of it.\n\n\nWith the lookup in place, rerunning the whole batch is safe: invoices already created are found and skipped, and only the missing ones are made. Without it, a rerun duplicates the first half.\n\n\nHave the workflow log the failing record and alert you, rather than retrying silently, so the night's failure shows up in the morning instead of at month-end.\n\n\n### Can I self-host the automation instead of using a cloud tool?\n\n\nYes, in two ways: run an automation platform that offers a self-hosted edition, or write a small script on your own server. Either way, you take on what the cloud tool handled for you.\n\n\nQuickBooks Online authorizes through OAuth, so you must store credentials securely and refresh tokens before they lapse. You also own the retry and alerting logic.\n\n\n### Does it work with QuickBooks Desktop?\n\n\nNot as described here. The workflow in this article is built on the QuickBooks Online API, and QuickBooks Desktop is a separate product with a different integration route.\n\n\nIf you're on Desktop, the handoffs (invoice, client, payment) are the same, but the connector and the testing would differ, so don't expect the Online steps to carry over unchanged.",
+  "published_at": "2026-12-05T09:45:52+00:00",
+  "first_seen_at": "2026-12-05T13:06:24.262185+00:00",
+  "content_hash": "sha256:2ef1dbb4d71418294db7ef9209f3a52717854eb8a6ec88bf286adac04a4fb045"
+}

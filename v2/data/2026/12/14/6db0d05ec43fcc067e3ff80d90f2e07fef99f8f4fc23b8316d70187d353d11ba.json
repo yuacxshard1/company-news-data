@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "6db0d05ec43fcc067e3ff80d90f2e07fef99f8f4fc23b8316d70187d353d11ba",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-build-a-github-and-google-drive-integration",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-build-a-github-and-google-drive-integration",
+  "title": "How to Build a GitHub and Google Drive Integration",
+  "summary": "GitHub Google Drive integration automates workflows that capture GitHub events as Drive files. Set one up using Activepieces or manual configuration.",
+  "body_markdown": "## Workflow errors, limits, and fixes\n\n\nAlmost nobody was alerted as push events dropped out of the flow in time order: first between GitHub and the trigger, then inside the run. The telemetry from the running case shows where, with[3,180 events received](https://telemetry.sh/sql/webhook-end-to-end-completion.csv) , 2,940 delivered and 2,890 completed.\n\n\nSo **290 pushes never became a file in Drive** , and the 240 lost before delivery are the larger gap.\n\n\nOf the 50 lost after delivery, 3 were failures and 42 were duplicates, which is 1.43% of deliveries. That leaves 5 unaccounted for, and I haven't verified why.\n\n\nWhen the GitHub or Google connection lapses, the trigger stops receiving or the upload step rejects the call, and every push after that is a missed file. Reconnect both accounts, then replay a recent push.\n\n\nI haven't confirmed that expired authorisation caused the 240 pre-delivery drops. It's the first thing to rule out.\n\n\nOnly a step that fetches file contents, or a backfill loop, runs into GitHub's hourly REST ceilings. The limits are[5,000 requests per hour for a personal user, 12,500 for an app at standard maximum, and 15,000 for an Enterprise app](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api?apiVersion=2026-03-10) .\n\n\nAt one call per push, a flow sits far below those, but a backfill loop over old commits could hit the 5,000 personal ceiling.\n\n\n### Folder permissions and the wrong Drive location\n\n\nIf the Google account loses edit access to the target folder, uploads fail, and a folder moved or recreated under the same name sends files somewhere you never look.\n\n\nPin the folder by its ID rather than its name, and confirm the connected account can edit it.\n\n\nWithout admin rights on the repository, the webhook silently never registers.\n\n\n### Duplicates, large files and quotas\n\n\n42 duplicates reached the flow because GitHub can redeliver an event. Add a step that checks for the commit SHA before uploading, so a repeat overwrites nothing.\n\n\nAt the upload step, large files and a full Drive quota both fail. I haven't measured the size limit in this flow, so test with your largest real file before relying on it.\n\n\n**Nothing alerts on a push that never arrives** , and the 3 failures were the only visible errors. **Compare the repository's push count with files in Drive weekly, and add an error notification to the flow.** Those two checks might have caught many of the 290 losses.",
+  "published_at": "2026-12-14T15:09:04+00:00",
+  "first_seen_at": "2026-12-14T22:40:39.099504+00:00",
+  "content_hash": "sha256:a47621b7c89f8579755ed4fadb46b3fe7f1b802a1cef4123b64accaaf39ca5ca"
+}

@@ -113,6 +113,16 @@
     {
       "company_key": "yc-blixo",
       "company_name": "Blixo",
+      "doc_id": "7f75bbbfc3d2e6f60f9a04ce6773fffdfcba90222f1a68635ae3d8fa1991b574",
+      "first_seen_at": "2026-12-04T00:00:28.212137+00:00",
+      "published_at": "2026-11-30T17:36:17+00:00",
+      "source_kind": "html",
+      "summary": "The Short Version If your posted invoice came from a sales order and qualifies for cancellation, use Cancel and make the correction on the original order. A credit note, which Business Central calls a sales credit memo, credits the customer against the original invoice. Switch to a manual sales credit memo once the customer has paid any part of the invoice. The official Correct or cancel a posted sales invoice guide limits Cancel and Correct to unpaid invoices that haven’t fully shipped. The table lists the documented steps. Assign each one by who owns the invoice and who posts the correction.",
+      "title": "Credit Notes in Business Central: Copilot for Finance and AR Automation"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
       "doc_id": "808bf762224749b5a731668129da9ac0132cece3ca820996cfe6729f30e0eae8",
       "first_seen_at": "2026-11-30T08:59:34.056932+00:00",
       "published_at": "2026-11-26T17:53:57+00:00",
@@ -125,7 +135,7 @@
       "company_name": "Blixo",
       "doc_id": "887dcc942e6f1fbc7e2efa40eb6c68afff090b9e2f6864c4d78f288fea857113",
       "first_seen_at": "2026-12-02T18:38:57.309314+00:00",
-      "published_at": "2026-11-30T17:53:57+00:00",
+      "published_at": "2026-11-29T17:36:17+00:00",
       "source_kind": "html",
       "summary": "Why Fast Payment Matching Matters The Short Version Slow accounts receivable matching can inflate your reported days sales outstanding (DSO) even after the cash hits your bank. Measure receipt-to-posting time, match on customer identity and the invoice reference, review exceptions, and confirm each ledger entry posts. Pilot on one subscription renewal before changing your live workflow. If last cycle’s receipts still show as open invoices when the next billing run fires, your team emails customers who paid days ago and carries phantom receivables into the forecast. The deadline to beat is the next billing run, when collections pulls its reminder list.",
       "title": "Match Payments Faster: Melio’s 4-Stage Framework for Accounts Receivable Matching and Automated Reconciliation"
@@ -205,7 +215,7 @@
       "company_name": "Blixo",
       "doc_id": "cd1147779612f0a12fa6d5e9619997521cd7a85d43b840634c441d0520813f7b",
       "first_seen_at": "2026-12-01T11:51:00.245958+00:00",
-      "published_at": "2026-11-28T17:53:57+00:00",
+      "published_at": "2026-11-27T17:36:17+00:00",
       "source_kind": "html",
       "summary": "The Short Version Credit note and credit memo are different names for the same customer credit in Zoho Books, not separate features. Edit drafts before sending; reduce a sent invoice with a credit note under Sales > Credit Notes and link it to the original invoice so Avalara can use the original invoice date. The catch is that a draft must be sent before linking, creating customer-visible friction and a manual reconciliation bottleneck. For customer-vendor and reseller relationships, assess Netting rather than assuming a credit note fits, and check the consequences first because netting can be irreversible. Finally, automated payment posting does not establish that a credit has been associated with the correct invoice; verify that step separately.",
       "title": "Credit Note vs Credit Memo in Zoho: AR Automation and Double-Entry Rules"
@@ -215,7 +225,7 @@
       "company_name": "Blixo",
       "doc_id": "f2829a64a11db621c77bc67e8783576a66ba83b21c458adb840474cbca8b8a88",
       "first_seen_at": "2026-12-01T11:51:00.245958+00:00",
-      "published_at": "2026-11-29T17:53:57+00:00",
+      "published_at": "2026-11-28T17:36:17+00:00",
       "source_kind": "html",
       "summary": "The Short Version Start with a dedicated ERP integration if your staffing team manages collections reasonably well and spends most of its manual effort matching deposits to invoices. Evaluate an all-in-one AR platform if your team also has to piece together payment status, reminders, and disputes across separate tools. Skip both if your team clears exceptions without delaying posting or follow-up. Do not use reported customer results as a benchmark without primary documentation from BILL or Insight Global. Request the original case study and verify how matching was measured, whether manual corrections counted, which accounts were included, and what the implementation required.",
       "title": "BILL Customer Feedback on ERP and AR Integrations: Insight Global’s 100% Payment Match Rate and 86 Accounts Consolidated"
@@ -235,7 +245,7 @@
       "company_name": "Blixo",
       "doc_id": "fcf42266e43aad6ac83fbd3cfd74e5719ac9a12d91393d47494ec41feba43ba4",
       "first_seen_at": "2026-12-01T11:51:00.245958+00:00",
-      "published_at": "2026-11-27T17:53:57+00:00",
+      "published_at": "2026-11-26T17:36:17+00:00",
       "source_kind": "html",
       "summary": "In short: Mastercard’s merchant advice codes set different retry delays for failed payments: code 24 means one hour, code 26 two days, and code 30 ten days. Visa Category 1 identifies credentials the issuer will always decline; Category 3 indicates you need to correct payment details before retrying. Visa counts retries on payment tokens and card numbers separately, and payment networks can impose fees when retries exceed applicable limits. A ten-day issuer wait can outlast a SaaS grace period, leaving the customer at risk of losing access before the next permitted retry. An account updater can supply replacement details for an expired card; a secure billing portal lets the customer provide those details directly.",
       "title": "Order-to-Cash Automation for SaaS: Retry Failed Cards Before Sending Dunning Emails"

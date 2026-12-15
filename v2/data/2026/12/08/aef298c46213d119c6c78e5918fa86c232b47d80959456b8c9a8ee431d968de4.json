@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "aef298c46213d119c6c78e5918fa86c232b47d80959456b8c9a8ee431d968de4",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+  "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+  "summary": "Discover more about what's new at AWS with AWS Organizations introduces one-time passcode verification for accepting account invitations",
+  "body_markdown": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthorized transfers between organizations.\n\n\nPreviously, any IAM principal in an invited account with the organizations:AcceptHandshake permission could accept an invitation on its own. With this launch, when an invitation requires an OTP verification, AWS Organizations sends an OTP to the invited account's primary (root user) email address, and the invitee must enter it in the AWS Management Console or via the AcceptHandshake API to complete the transfer. When an OTP is required, an IAM permission alone is not sufficient to accept the invitation; the account owner's email acts as an out-of-band second factor. This is especially valuable for customers securely managing large, multi-account estates and for account migrations between organizations.\n\n\nThis feature is available in the US East (N. Virginia) Region. To learn more, see[Accepting or declining account invitations with AWS Organizations](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_accounts_accept-decline-invite.html) and[AWS Organizations adds one-time passcode verification to organization invitations](https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/) .",
+  "published_at": "2026-12-08T08:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:aeb1f756342b6a02768d700089cb40fd854c1c3b80347be5f685962b5dd10580"
+}

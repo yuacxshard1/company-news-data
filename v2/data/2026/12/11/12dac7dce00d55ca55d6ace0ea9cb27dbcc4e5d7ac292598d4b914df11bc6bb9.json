@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "12dac7dce00d55ca55d6ace0ea9cb27dbcc4e5d7ac292598d4b914df11bc6bb9",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+  "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+  "summary": "Discover more about what's new at AWS with AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+  "body_markdown": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a[no-cost unused access analyzer](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager_least-privilege.html#id_roles_create_role-manager_least-privilege_no-cost) in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward least privilege.\n\n\nIf your account already has a no-cost analyzer, its no-cost period extends from 90 days to 120 days, counted from the date AWS created the analyzer. If your account disabled role manager before this launch and has not received a no-cost analyzer, AWS provides one the next time you disable role manager.\n\n\nAfter the no-cost period ends, AWS removes the no-cost analyzer and its findings. The removal does not change your roles, permissions, or charges. If your account has no other unused access analyzer and you want to keep getting findings, you can create one at standard[IAM Access Analyzer pricing](https://aws.amazon.com/iam/access-analyzer/pricing/) .\n\n\nThis capability is available in all commercial AWS Regions. To learn more, see the[IAM User Guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager.html) .",
+  "published_at": "2026-12-11T08:00:00+00:00",
+  "first_seen_at": "2026-12-14T22:41:06.356224+00:00",
+  "content_hash": "sha256:f7cc62d355355c1263dcfb08452f9d03f4f8b3ca06733cc05d86a123c7e7e1c5"
+}

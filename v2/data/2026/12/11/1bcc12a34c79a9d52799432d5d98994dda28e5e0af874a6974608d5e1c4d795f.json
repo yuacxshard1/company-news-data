@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "1bcc12a34c79a9d52799432d5d98994dda28e5e0af874a6974608d5e1c4d795f",
+  "company_key": "unity-software-inc-common-stock",
+  "company_name": "Unity Software Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "rss",
+  "url": "https://unity.com/blog/vespertales-flood-fill-light",
+  "canonical_url": "https://unity.com/blog/vespertales-flood-fill-light",
+  "title": "How Vespertales uses custom flood fill lighting in Unity",
+  "summary": "Nebli Games Studios on developing a custom flood fill lighting system for Vespertales, bringing dynamic lighting and soft shadows to a procedural world.",
+  "body_markdown": "## **Results and what I learned**\n\n\nLight in *Vespertales* started out spreading like water and ended up as a full system:\n\n\n- **FloodFill** : light spreads across tiles.\n- **Continuous position** : no more snapping from tile to tile.\n- **Hard shadows** : light doesn’t bend around corners.\n- **Sub-tile resolution** : smaller steps.\n- **Smooth edges** : from staircase to ramp.\n- **Background solve** : the heavy work runs on another thread.\n\n\nA pattern kept repeating: Whenever something looked wrong, one piece of data was doing two jobs. Splitting the tile from the real position, the flood from the painting, and the data from its origin solved most of my problems.\n\n\nI didn’t know how to build a lighting system when I started, and that’s why it was worth doing. I came out of it understanding lighting, with full artistic control over the look of my game and far more ideas than I have time for. The things we don’t know how to do are often the ones that teach us the most.\n\n\nIf you’d like to see FloodFill Light in action:\n\n\n- Visit the[Vespertales website](https://nebligames.com/vespertales/)\n- Wishlist[Vespertales on Steam](https://store.steampowered.com/app/4214260)\n- Follow us on Instagram at[@nebligames](https://www.instagram.com/nebligames/)\n\n\n***Explore more Made with Unity games on our[Steam Curator page](https://store.steampowered.com/curator/45049063-Made-With-Unity-Official/) , and check out more stories from Unity developers on the[Unity Blog](https://unity.com/blog) and[Resource Hub](https://unity.com/resources) . Download the[latest version of Unity](https://unity.com/releases/unity-6) to start building games of your own.***",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "first_seen_at": "2026-12-14T23:10:52.306230+00:00",
+  "content_hash": "sha256:c6fce951e17b0bc6f1a0b429a9302f9c74f50d8404124a6de146d3fb860b102a"
+}

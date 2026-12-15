@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "0cc6452240f0ad6b7427b7e620fc72e3baa83855299912c26ebe1d4b4393d0bb",
+  "company_key": "yc-blink-new",
+  "company_name": "Blink",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://blink.new/blog/openclaw-mcp-model-context-protocol-guide-2026",
+  "canonical_url": "https://blink.new/blog/openclaw-mcp-model-context-protocol-guide-2026",
+  "title": "OpenClaw MCP Guide: Connect Any Tool with Model Context Protocol",
+  "summary": "Connect OpenClaw to any tool using MCP (Model Context Protocol). Step-by-step guide: setup MCP servers, GitHub, Notion, custom integrations.",
+  "body_markdown": "Open` openclaw.json` and add or extend the` mcpServers` section. Here is a complete example with three servers wired up:\n\n\n```text\n{\n\"mcpServers\"  : {\n\"github\"  : {\n\"command\"  :   \"npx\"  ,\n\"args\"  : [  \"-y\"  ,   \"@modelcontextprotocol/server-github\"  ],\n\"env\"  : {\n\"GITHUB_PERSONAL_ACCESS_TOKEN\"  :   \"ghp_your_token_here\"\n}\n},\n\"filesystem\"  : {\n\"command\"  :   \"npx\"  ,\n\"args\"  : [\n\"-y\"  ,\n\"@modelcontextprotocol/server-filesystem\"  ,\n\"/home/user/projects\"\n]\n},\n\"postgres\"  : {\n\"command\"  :   \"npx\"  ,\n\"args\"  : [  \"-y\"  ,   \"@modelcontextprotocol/server-postgres\"  ],\n\"env\"  : {\n\"POSTGRES_CONNECTION_STRING\"  :   \"postgresql://user:pass@localhost:5432/mydb\"\n}\n}\n}\n}\n```\n\n\nEach key under` mcpServers` is a logical name you choose (it appears in OpenClaw's tool panel). The` command` and` args` tell OpenClaw how to spawn the server process — for stdio transport, the server runs as a child process. For HTTP/SSE servers, you use` url` instead:\n\n\n```text\n\"my-http-server\"  : {\n\"url\"  :   \"http://localhost:8080/sse\"  ,\n\"headers\"  : {\n\"Authorization\"  :   \"Bearer my-secret-token\"\n}\n}\n```",
+  "published_at": "2026-04-14T00:23:48+00:00",
+  "first_seen_at": "2026-12-14T21:54:53.069169+00:00",
+  "content_hash": "sha256:cba2398f9feb1299d487851e494ff8681ba082290647b7eaeec915c0de4cc11c"
+}
