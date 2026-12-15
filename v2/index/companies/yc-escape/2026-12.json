@@ -29,6 +29,16 @@
       "source_kind": "rss",
       "summary": "NemesIIS is a code injection flaw in the ASP.NET dynamic compilation pipeline on .NET Framework. A single unauthenticated request can run code on the server. Escape DAST detects it and confirms exploitability with proof of execution, not a version number.",
       "title": "NemesIIS (CVE-2026-142748): pre-auth RCE in ASP.NET on .NET Framework, now detected by Escape"
+    },
+    {
+      "company_key": "yc-escape",
+      "company_name": "Escape",
+      "doc_id": "fe23b89aa62197b4f17c0ce99f21b56501e471195ca3b4bb9476ba2cffe9a9fc",
+      "first_seen_at": "2026-12-15T11:07:43.241310+00:00",
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "A BuildKit client could make buildkitd write root-owned files anywhere on the build host, outside its state directory. CVE-2026-147367, fixed in v0.35.2.",
+      "title": "Escape Research found that BuildKit clients could write files as root on shared builders. It's now CVE-2026-147367."
     }
   ],
   "company_key": "yc-escape",
