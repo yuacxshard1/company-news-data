@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "12ad3ee30f71cd635d9c2b6ebcc2276d24c973b9a602754b3364987c231d2be9",
+  "company_key": "yc-nucleo",
+  "company_name": "Nucleo",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://nucleoresearch.substack.com/p/whats-new-in-nucleo-a3f",
+  "canonical_url": "https://nucleoresearch.substack.com/p/whats-new-in-nucleo-a3f",
+  "title": "What’s new in Nucleo",
+  "summary": "A brief overview of recent company and product updates from the Nucleo team.",
+  "body_markdown": "# What’s new in Nucleo\n\n\n### A brief overview of recent company and product updates from the Nucleo team.\n\n\n[Angelica Iacovelli](https://substack.com/@angelicaiacovelli)\n\n\n,[Luca Pegolotti](https://substack.com/@lucapegolotti)\n\n\n, and[Tisha Mazumdar](https://substack.com/@tishamazumdarnucleo)\n\n\nDec 15, 2026\n\n\nNucleo at SCWD 2026\n\n\nTwo updates from the past few weeks: lesion analysis is now in Nucleo, and a rebuilt website.\n\n\n## Lesion analysis: from detection to response assessment\n\n\nIn September, our multi-tumor segmentation model won Best Pan-cancer Segmentation Accuracy at FLARE 2026 at MICCAI, the leading medical imaging conference in the world. Last month our pan-cancer model It was then a research prototype. It is now available in Nucleo, together with a longitudinal follow-up workflow.\n\n\nThat follow-up workflow matters because tumor response is usually judged with RECIST 1.1, which tracks the diameters of a few target lesions measured by hand. Different readers often measure the same lesion differently.\n\n\nIn Nucleo, target and non-target lesions are selected once on the baseline scan. On each follow-up, the model finds the same lesions again and matches them to baseline for review. Diameters are derived from calipers the reader confirms or adjusts. Results export as CSV, CDISC SDTM tables, DICOM-SEG or NIfTI masks, and PDF reports.\n\n\nEvery lesion and measurement stays visible on the scan, so readers can check the model against the image. Detection and segmentation performance is on the\n\n\n[lesion analysis page](https://nucleoresearch.com/products/lesion-analysis/) .\n\n\nLesion analysis is for research use only, not for clinical use. The interpreting physician is responsible for confirming all results.\n\n\nIf you run a trial with an imaging endpoint and measure response by RECIST, we would like to hear from you.\n\n\n## A rebuilt website\n\n\n[nucleoresearch.com](https://nucleoresearch.com/) has been rebuilt, with a dedicated page for each product: body composition, lesion analysis, and organ and fat measurements. Each page sets out the intended use, the training and test data, the reported performance, and the clinical rationale for the measurement, with references.\n\n\nWe were at SCWD in Washington, DC last week, and it was good to meet those of you who were there.\n\n\nWe welcome comments and criticism, particularly from readers running oncology imaging or body composition workflows.\n\n\n[Book a meeting](https://cal.com/angelica-iacovelli-2bebzb/30-minute-call)\n\n\nIf a colleague working in oncologic imaging or body composition would find this useful, please pass it on.\n\n\nThat is it from us for 2026. Thank you for reading this year, and we will see you in January.",
+  "published_at": "2026-12-15T17:01:18+00:00",
+  "first_seen_at": "2026-12-15T19:45:32.377070+00:00",
+  "content_hash": "sha256:9d443e53d127941e0baddb1c88c98f41828c9b501e66173312dd2e13caae5f78"
+}
