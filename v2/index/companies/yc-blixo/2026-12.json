@@ -5,7 +5,7 @@
       "company_name": "Blixo",
       "doc_id": "3aedb2cf62a69ef375a61ed3c324bf17266e23815169f0b0f99c4acb013d45f4",
       "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
-      "published_at": "2026-12-09T17:26:22+00:00",
+      "published_at": "2026-12-08T17:30:07+00:00",
       "source_kind": "html",
       "summary": "In short In short: accounts receivable automation should cover the full path from invoice creation through payment reconciliation. Automating reminders alone leaves your team with the harder post-payment work: matching deposits, allocating partial payments, handling short-pays and deductions, and reconciling one payment across several invoices. Payment reminders get the most attention because they eliminate repetitive chasing. G2 reviewer data supports that focus: 36.6% of reviewers who mention automation specifically name collections follow-up and payment reminder automation as a primary benefit. Your setup should go further by treating cash application and reconciliation as part of the same workflow.",
       "title": "How to Automate Accounts Receivable From Invoice Reminder to Payment Reconciliation"
@@ -35,7 +35,7 @@
       "company_name": "Blixo",
       "doc_id": "4863f4710df0dc2fde783a9f865defadb479bea8e1f7dafac74c49bdbb0f93f1",
       "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
-      "published_at": "2026-12-10T17:26:22+00:00",
+      "published_at": "2026-12-09T17:30:07+00:00",
       "source_kind": "html",
       "summary": "The Short Version In short: accounts receivable automation earns its budget when it removes manual chasing, payment matching, and avoidable customer touches from invoice to cash. APQC identifies invoicing and AR processing as common AI applications in order-to-cash. Its benchmarking puts median collection time at about 38 days, compared with 30 days or less for top performers. Your payback model should start with your own DSO, labor costs, and process gaps.",
       "title": "Investing in AI to Power Automated Collections"
@@ -45,7 +45,7 @@
       "company_name": "Blixo",
       "doc_id": "683ae503faa79b40b4ddf1f004b7a276f803fa422e3f51157d9f295e69fb12c7",
       "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
-      "published_at": "2026-12-08T17:26:22+00:00",
+      "published_at": "2026-12-07T17:30:07+00:00",
       "source_kind": "html",
       "summary": "The Short Version Invoice-to-cash automation spans five stages: billing, dunning, payment collection, cash application, and reconciliation with reporting. A single bank transfer covering three invoices can require remittance parsing, partial-payment allocation, and deduction review before posting. Payment matching combines exact references, customer and amount data, fuzzy confidence signals, and visible queues for unresolved items. Reconciliation records cleared amounts and approved adjustments, preserving each reason, source, timestamp, and user action in the audit trail. AR dashboards can track aging, DSO, cash forecasts, and unapplied balances. Reporting freshness ranges from live updates to manual uploads. Why Five Features Matter More Than Fifty Your invoice-to-cash process crosses five stages: invoicing and recurring billing, dunning, payment collection, cash application, and reconciliation and reporting. Each handoff gives reminders a chance to miss paid invoices, payments a chance to go unmatched, and finance staff another reason to export and rework data.",
       "title": "5 Accounts Receivable Automation Features to Compare for Faster Collections and Reconciliation"
@@ -55,7 +55,7 @@
       "company_name": "Blixo",
       "doc_id": "78146c471cdbf6bb22e05c71af2313f05f880dc9270070f8aba0c9e4b3c07d0c",
       "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
-      "published_at": "2026-12-13T17:26:22+00:00",
+      "published_at": "2026-12-12T17:30:07+00:00",
       "source_kind": "html",
       "summary": "Quick Summary The Short Version: Stripe Billing’s public documentation suggests it handles core billing mechanics: invoicing, payment collection, reminders, failed-payment emails, and configurable retries. Accounts receivable automation covers more ground. It decides whether an unpaid invoice needs another payment attempt, dunning, human outreach, payment matching, cash application, or ledger reconciliation. Your first decision is payment rail. Card payments and ACH debit are pull rails: your collection flow initiates the charge, and supported card failures can receive configured automated retries. ACH credits and wires are push rails: the customer sends the funds, so another Stripe-initiated attempt cannot resolve an unpaid invoice. A past-due card invoice may still be payment-recovery work; an unpaid transfer invoice deserves collections attention sooner. Verify retry settings and events in a demo rather than treating recovery as open-ended.",
       "title": "Accounts Receivable Automation for Stripe Billing: Automate Collections, Payment Matching, Cash Application, Reconciliation"
@@ -75,10 +75,20 @@
       "company_name": "Blixo",
       "doc_id": "8d287ebee5d2f3e916f91afcd9b134ed57622c9b0dd6b1725f9dd131d0e2fed9",
       "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
-      "published_at": "2026-12-12T17:26:22+00:00",
+      "published_at": "2026-12-11T17:30:07+00:00",
       "source_kind": "html",
       "summary": "The Short Version Order-to-cash in Microsoft’s documented process model runs from sales orders through accounts receivable, credit and collections, and performance analysis. The ERP holds the records those stages depend on: customer master data, payment terms, credit limits, holds, aging balances, and the ledger itself. Dynamics 365 documentation lists risk scores, aging snapshots, collections activities, write-offs, interest, and fees as native receivables capabilities. Cash slows down at the handoff. Manual rekeying, separate trackers, remittance review, and exception handling that lives off-system all add days between an invoice going out and money landing. SaaS companies, agencies, consultancies, and B2B distributors feel it hardest once invoice volume or recurring billing grows, because each additional invoice multiplies the follow-up.",
       "title": "ERP vs AR Automation: Where Each Fits in the Order-to-Cash Process"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "9bba4234feeac1d49b9fcdde7641679a2fd43a5abee580660f69d2a6d61568c0",
+      "first_seen_at": "2026-12-15T13:55:23.233926+00:00",
+      "published_at": "2026-12-14T17:30:07+00:00",
+      "source_kind": "html",
+      "summary": "Quick Summary The Short Version: Start accounts receivable automation where your cash delay is easiest to observe. Compare your DSO with the 30-day top-performer, 38-day median, and 46-day bottom-performer reference points. If it sits near or above the median, prioritize invoicing and collections, with dunning closely tied to collections. Standardize billing and customer data before deeper automation, and separate routine late payers from disputes and deliberate delays before personalizing dunning. Leave cash application and reconciliation until remittance and customer records support reliable matching. Sequence the work before choosing a tool.",
+      "title": "When to Automate Invoicing, Collections, Dunning, and Reconciliation"
     },
     {
       "company_key": "yc-blixo",
@@ -95,7 +105,7 @@
       "company_name": "Blixo",
       "doc_id": "baaebd675c424fec74083eb525d7fa3ffd2ac756e993bb817e8daf3014317cc5",
       "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
-      "published_at": "2026-12-07T17:26:22+00:00",
+      "published_at": "2026-12-06T17:30:07+00:00",
       "source_kind": "html",
       "summary": "The Short Version: Where a SaaS Billing Cycle Leaks Time In short: fix the seams between billing, dunning, and cash application before you buy software. The industry analysis of AI-native SaaS receivables cited here attributes 39% of cash-flow slowdown to edge cases — the mismatched invoices and unanswered questions that live between systems. That is why you should audit handoffs first and shop second. Recurring billing, dunning, and cash application form one loop, and every handoff between them is a place cash can stall. Public materials and reviewed documentation suggest Stripe treats billing and payment processing as separate concerns, with cash application in a separate accounting workflow. You are left with three seams to check: billing data that never reaches dunning, dunning that keeps firing after payment lands, and payments that arrive without matching an open invoice.",
       "title": "AR Automation for SaaS: Connect Recurring Billing, Dunning, and Cash Application"
@@ -105,7 +115,7 @@
       "company_name": "Blixo",
       "doc_id": "c5352953c1565ca93160c170e61ffe6c9791e8d347a3e25046a52df755d6a27f",
       "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
-      "published_at": "2026-12-11T17:26:22+00:00",
+      "published_at": "2026-12-10T17:30:07+00:00",
       "source_kind": "html",
       "summary": "The Short Version A clean CSV export is the precondition for reliable accounts receivable automation and automated cash application. Test four gaps in your own data before you migrate or sync anything: column mapping, identifier matching, format normalization, and exception rows. Any unresolved failure should stop the rollout until you know how the destination system handles it. AFP defines automated AR partly around automatically matching payments to invoices and remittance data. The PYMNTS research it cites reports average DSO of 40 days for firms with automated AR versus 47 days without it, while 87% of automated firms reported faster overall processes. Those figures describe automation outcomes and leave the contribution of cleaner CSVs untested.",
       "title": "Accounts Receivable Automation Checklist: Check 4 CSV Sync Readiness Gaps"
@@ -119,6 +129,16 @@
       "source_kind": "html",
       "summary": "The Short Version In short: accounts receivable automation ROI is measurable when you record DSO, manual AR hours, and unapplied cash before go-live, then compare the same measures afterward. For subscription businesses, tracking billing, collections, and cash application together shows whether one system reduces delays and staff effort across the full cash cycle. Metric Plain-language definition How to measure it Where the data lives Review cadence DSO Average days sales remain uncollected; a ratio of receivables to credit sales, scaled by the days in the period. Calculate for a full month or quarter; baseline effort: one close cycle. Difficulty: medium. A/R aging and sales ledger Monthly Weekly manual AR hours Staff time spent on invoicing, collections, and cash application. Log task time for a short baseline sprint. Difficulty: easy with time logs. Time logs Weekly Unapplied cash balance and age Payments received but not matched to invoices, plus how long they remain unmatched. Total unmatched receipts and group by age. Baseline effort: one cash application review. Difficulty: medium. Cash application log Weekly Cash application lag Time from receipt to invoice match. Compare receipt and application timestamps. Difficulty: medium. Cash application log Weekly Collection touches per overdue invoice Number of outreach attempts for each overdue invoice. Count touches and divide by overdue invoices. Difficulty: medium. Collections log Monthly Month-end close days Days needed to complete the close. Record close start and completion. Baseline effort: one full close cycle. Difficulty: easy with close records. Close calendar and time logs Monthly DSO is the anchor because it turns collections performance into a number leadership already recognizes; the other two explain why it moved. Start with those three, then add the remaining measures when you need to show where results changed. If a report omits a metric, that absence alone does not show the feature is unavailable. Verify the data source and the reporting in a live review.",
       "title": "AR Automation ROI: Track DSO, Manual Hours, and Unapplied Cash"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "eb7ad161e2f04de2005bee4ae232790b86f889de1762d6ea19c4cb38302d2a97",
+      "first_seen_at": "2026-12-15T13:55:23.233926+00:00",
+      "published_at": "2026-12-13T17:30:07+00:00",
+      "source_kind": "html",
+      "summary": "Quick Summary The Short Version: For accounts receivable automation, API integration can win on data freshness and error recovery when the vendor documents those capabilities. CSV wins on setup cost and availability. If your team wants to evaluate real-time reconciled revenue data, put Blixo on your evaluation list. Public documentation confirms Xero offers an API and documents idempotency behavior; this article does not establish the same details for other vendors.",
+      "title": "Accounts Receivable Automation: CSV vs API Integration for Sync, Errors, Maintenance"
     },
     {
       "company_key": "yc-blixo",

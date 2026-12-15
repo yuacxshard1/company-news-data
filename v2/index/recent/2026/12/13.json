@@ -731,16 +731,6 @@
       "title": "How to Prepare for KJSEA in 2026: Complete Study Guide"
     },
     {
-      "company_key": "yc-blixo",
-      "company_name": "Blixo",
-      "doc_id": "78146c471cdbf6bb22e05c71af2313f05f880dc9270070f8aba0c9e4b3c07d0c",
-      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
-      "published_at": "2026-12-13T17:26:22+00:00",
-      "source_kind": "html",
-      "summary": "Quick Summary The Short Version: Stripe Billing’s public documentation suggests it handles core billing mechanics: invoicing, payment collection, reminders, failed-payment emails, and configurable retries. Accounts receivable automation covers more ground. It decides whether an unpaid invoice needs another payment attempt, dunning, human outreach, payment matching, cash application, or ledger reconciliation. Your first decision is payment rail. Card payments and ACH debit are pull rails: your collection flow initiates the charge, and supported card failures can receive configured automated retries. ACH credits and wires are push rails: the customer sends the funds, so another Stripe-initiated attempt cannot resolve an unpaid invoice. A past-due card invoice may still be payment-recovery work; an unpaid transfer invoice deserves collections attention sooner. Verify retry settings and events in a demo rather than treating recovery as open-ended.",
-      "title": "Accounts Receivable Automation for Stripe Billing: Automate Collections, Payment Matching, Cash Application, Reconciliation"
-    },
-    {
       "company_key": "yc-knowlify",
       "company_name": "Knowlify",
       "doc_id": "78161127c019e6e857588225b117ba0a95b61eac28bfc18bf5cd6e2e01bfc4b6",
@@ -1319,6 +1309,16 @@
       "source_kind": "html",
       "summary": "A nationwide recall has been announced for a batch of prescription Vitamin D capsules manufactured by Bionpharma Inc. after an unexpected medication mix-up resulted in an anti-seizure drug being discovered inside a bottle. The US Food and Drug Administration (FDA) reported that the affected product may contain valproic acid, a prescription medication used to manage certain seizure disorders. The recall affects a specific lot of Vitamin D (Ergocalciferol Capsules, USP), which was distributed acr",
       "title": "Bionpharma Vitamin D Recall: Anti-Seizure Drug Found in Capsules"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "eb7ad161e2f04de2005bee4ae232790b86f889de1762d6ea19c4cb38302d2a97",
+      "first_seen_at": "2026-12-15T13:55:23.233926+00:00",
+      "published_at": "2026-12-13T17:30:07+00:00",
+      "source_kind": "html",
+      "summary": "Quick Summary The Short Version: For accounts receivable automation, API integration can win on data freshness and error recovery when the vendor documents those capabilities. CSV wins on setup cost and availability. If your team wants to evaluate real-time reconciled revenue data, put Blixo on your evaluation list. Public documentation confirms Xero offers an API and documents idempotency behavior; this article does not establish the same details for other vendors.",
+      "title": "Accounts Receivable Automation: CSV vs API Integration for Sync, Errors, Maintenance"
     },
     {
       "company_key": "yc-dojah-inc",
