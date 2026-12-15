@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9fa9ea065fb5e65bea41e4e32597caad6b52140b86d5d69d67d00137ab493a09",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/build-a-zoom-to-snowflake-integration-without-code-2026",
+  "canonical_url": "https://www.activepieces.com/blog/build-a-zoom-to-snowflake-integration-without-code-2026",
+  "title": "Build a Zoom to Snowflake Integration Without Code (2026)",
+  "summary": "Zoom to Snowflake integration sends meeting event data directly to your warehouse. Follow the no-code setup to map fields and automate table updates.",
+  "body_markdown": "## Zoom to Snowflake integration and the fastest path\n\n\nConnect both accounts in[Activepieces](https://www.activepieces.com/) , which counts **744 integrations in its MIT-licensed open source core** , pick a Zoom trigger, then map its fields into a Snowflake action.\n\n\nA no-code Zoom to Snowflake integration is a workflow, built only from documented triggers and actions, that moves Zoom data into Snowflake tables and sends Snowflake query results back into Zoom, using HTTP requests or webhooks for anything those lists don't cover.\n\n\nWhen a step isn't covered by the documented triggers and actions, it goes through an HTTP request or webhook, so you know where the limits sit before you build.\n\n\nZoom is on the left, a middle box holds the trigger and the field mapping, a Snowflake table is on the right, and a return arrow carries Snowflake results back to Zoom.\n\n\nJudge any new idea by asking which side of the arrow it lives on, because every build in this article is a variation on that one loop.\n\n\n### What people automate between Zoom and Snowflake\n\n\nWhen a meeting finishes, teams log it as a row, so attendance and meeting details sit beside the rest of their warehouse data and can be queried with it.\n\n\nThey also store registrant details from webinars, which lets sales or marketing analysts join sign-ups to customer records.\n\n\nGoing the other way, they run a query on a schedule and post the result into Zoom, so a team sees a daily number without opening a dashboard.\n\n\n### Requirements for Zoom and Snowflake integration\n\n\nYou need a Zoom account whose permissions allow you to authorize an outside app. You also need a Snowflake account with a user, role and warehouse that can write to the target table.\n\n\nCreate that table first, with columns matching the Zoom fields you plan to keep. If the role can't write to it, the run fails at the Snowflake step rather than at the trigger, which makes the cause easy to miss.\n\n\nFinally, an account on the automation platform is needed to hold both connections and build the flow. The **free plan, at $0 with unlimited flows** , is enough for everything in this article, meaning you won't need to pay.\n\n\nAs of 15 December 2026, the triggers, actions and limits described in this article have been checked against the Zoom and Snowflake documentation, and the automation platform's integration listings.\n\n\nIf you read this later, confirm the trigger and action names in the builder before relying on them, because a renamed trigger would break a mapping you copied from here.",
+  "published_at": "2026-12-15T10:44:27+00:00",
+  "first_seen_at": "2026-12-15T15:19:20.086237+00:00",
+  "content_hash": "sha256:e0fe50fc06bb8a8ab7bceb526cb27a4006d22ee0e7af63dd3caf8373da8245a6"
+}

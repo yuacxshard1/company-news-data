@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "bb4f0b69fbee53c289ac2ebd01d5b6c468e4c43f1bcfeb4a9ecb25adfea94738",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/twilio-to-snowflake-integration-no-code-steps",
+  "canonical_url": "https://www.activepieces.com/blog/twilio-to-snowflake-integration-no-code-steps",
+  "title": "Twilio to Snowflake Integration: No-Code Steps",
+  "summary": "Twilio to Snowflake integration captures text messages and database events to sync them between platforms. Build this workflow without writing code.",
+  "body_markdown": "## One Twilio and Snowflake Workflow\n\n\nThis workflow takes one inbound Twilio text message, writes it as a single row in a Snowflake table, and replies to the sender.\n\n\n### Connect Your Twilio and Snowflake Accounts\n\n\nEach app needs its own saved connection. For Twilio, paste in the account SID and auth token from the console.\n\n\nFor Snowflake, enter the account identifier, a user, and a role that can write only to the target table.\n\n\n### Set Up the Twilio Trigger and Fields\n\n\nChoose the Twilio trigger that fires on an incoming message, then point your Twilio number's messaging webhook at the URL the trigger gives you.\n\n\nSend one real text so the builder captures a sample. The sender number, message body and message SID show up as fields, and the SID becomes your row's unique key, so a retried delivery can't create a duplicate.\n\n\n### Add the Snowflake Insert Action and Map Fields\n\n\nAdd a Snowflake action that inserts a row, then fill each column from the trigger's sample data.\n\n\nThe example below is a different flow, but its Send Email step shows the mechanic: the Body holds a badge labeled \"3. Ask AI\", a reference to an earlier step's output rather than typed text.\n\n\nEach badge carries the value from that step on every run, so the SID, sender and body flow into their columns without anything retyped.\n\n\nNext, add a Twilio send-message action that replies to the sender's number. If the Snowflake integration lacks an action you need, such as an update with a custom condition, an HTTP request step calling Snowflake's SQL API fills the gap.\n\n\n### Test the workflow and read the run\n\n\nRun each step against the captured sample, then send a fresh text to run the whole flow.\n\n\nOpen the run and read it step by step: the trigger's output should match what Twilio sent, and the Snowflake step should show a successful insert. The reply step should show a message SID of its own.\n\n\nThen query the table to confirm the row exists.\n\n\nWhen a step succeeds in the run log but leaves no row, the cause is usually the wrong database or schema in the connection.",
+  "published_at": "2026-12-15T12:49:35+00:00",
+  "first_seen_at": "2026-12-15T15:19:20.086237+00:00",
+  "content_hash": "sha256:22811faef53a376f69a12564d74bb825a3f39269bdc4f358dcfba0d7566d0952"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "3e0f9e0249c754ed154fd2511c8c4fd5a9c12c0dfc5dcaef6be30e217c0aca78",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/connect-linear-to-snowflake-without-duplicate-rows",
+  "canonical_url": "https://www.activepieces.com/blog/connect-linear-to-snowflake-without-duplicate-rows",
+  "title": "Connect Linear to Snowflake Without Duplicate Rows",
+  "summary": "Linear to Snowflake integration syncs your issue changes to Snowflake tables as they happen. Build this workflow using no-code platforms like Activepieces.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can I send Linear data to Snowflake in real time?\n\n\nNear real time, yes: Linear pushes a webhook when an issue changes, and the workflow can write the row to Snowflake within seconds of receiving it.\n\n\nWhat can go wrong is delivery. The timeline below shows what Linear does when your endpoint doesn't answer: it expects a 200 within 5 seconds, so the workflow should acknowledge first and write second.\n\n\nLinear retries at 1 minute, 1 hour and 6 hours, so a long outage delays rows by hours rather than losing them.\n\n\nBecause a retry can deliver an event you already processed, the last step matters as much as the first. Merge on the issue ID so a repeated event updates the existing row instead of adding a second one.\n\n\n### How do I backfill old Linear issues into Snowflake?\n\n\nRun a one-off job that pages through every issue in Linear's API and sends each one through the same merge step the live workflow uses.\n\n\nReusing that step means the backfill and the live events can overlap without producing duplicates, so you don't have to time the two perfectly.\n\n\nPage gently and pause when Linear signals you're near its rate limit. A backfill that stalls and resumes is fine, while one that hammers the API and gets rejected leaves gaps you won't notice.\n\n\nWhen it finishes, compare row counts and a few recently edited issues against what Linear shows.\n\n\n### Is it safe to give a workflow my Snowflake credentials?\n\n\nIt's safe if the credentials are narrow and stored properly. Create a dedicated Snowflake user for the workflow, with a role that can write to the one landing table and nothing else, so a leaked credential can't read other data or drop anything.\n\n\nPrefer key-pair authentication over a password where your tooling supports it. Keep the secret in the platform's credential store instead of pasting it into a step, and rotate it on a schedule you can keep.\n\n\nDo the same on the Linear side: use a key scoped to what the workflow reads.\n\n\n### Can I send data from Snowflake back to Linear?\n\n\nYes, as a separate workflow running in the other direction. It starts from something in Snowflake, such as a scheduled query that finds rows needing attention, and calls Linear to create or update an issue.\n\n\nKeep it apart from the inbound flow, and have it record which changes it made.\n\n\nOtherwise an update it writes to Linear comes back as a webhook, lands in Snowflake, and can trigger the reverse flow again, creating a loop. Tag outbound changes with a marker the inbound workflow can recognise and skip.",
+  "published_at": "2026-12-15T13:29:48+00:00",
+  "first_seen_at": "2026-12-15T15:19:20.086237+00:00",
+  "content_hash": "sha256:4539cfe286ee3fffd496f836258335328852607c4ba353ba581e6a81b08a858f"
+}

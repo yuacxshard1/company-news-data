@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e40bd5597dee76247642c276cee6b0010b70c8479f13cf05f09897c4d1539dca",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/google-drive-to-snowflake-integration-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/google-drive-to-snowflake-integration-without-code",
+  "title": "Google Drive to Snowflake Integration Without Code",
+  "summary": "Google Drive to Snowflake integration automatically transfers files from Drive into Snowflake tables. Configure it in 2026 using automation tools.",
+  "body_markdown": "## Frequently asked questions\n\n\nOnce the flow is running and you're widening it carefully, a few practical questions come up, and each has a short answer.\n\n\n### Can I connect Google Drive to Snowflake without code?\n\n\nYes. The Drive trigger fires when a new file appears in a folder, and the Snowflake actions then run the load or the query, so the whole path is built by configuring steps rather than writing a script.\n\n\nThe only SQL you write is the statement inside the Snowflake step, and the role you already restricted limits what that statement can do.\n\n\nIf files or credentials must stay inside your own network, self-hosting helps: every plan of a platform with a self-hosted option can run on infrastructure you control, with the hosted alternative being its EU cloud in Frankfurt.\n\n\nYou then own the upgrades, backups and uptime. If nobody on your team wants that job, the hosted version is the simpler choice.\n\n\nTo send Snowflake query results back to Google Drive, run the query in a Snowflake step, then pass its output to the Drive \"Upload File\" action, which writes a file into a folder you choose.\n\n\nPoint it at a different folder from the one the trigger watches. Otherwise each exported file looks like a new arrival and sends the flow around again.\n\n\n### How often does a Drive trigger check for new files?\n\n\nBecause the trigger polls on a schedule rather than reacting instantly, a file can wait for the next check before it is picked up. That delay is fine for reports and batch drops.\n\n\nIf a load must start the moment a file lands, treat that as a sign you are heading toward Snowflake's native loading. Check the interval your plan allows before promising anyone a turnaround time.\n\n\n### Will this workflow exceed your step limit?\n\n\nCheck the limit on your plan, because it can differ between hosted tiers and a self-hosted install. This route needs few steps: the trigger, an optional file-handling step and the Snowflake action.\n\n\nA flow that stays that small is unlikely to hit a ceiling. If you find yourself chaining many steps to cope with messy files, split the work into separate flows.",
+  "published_at": "2026-12-15T11:13:59+00:00",
+  "first_seen_at": "2026-12-15T15:19:20.086237+00:00",
+  "content_hash": "sha256:ab2e02027117aca924ff3ea44bd1f726f784c8a1a32772f081ffecaa52652723"
+}

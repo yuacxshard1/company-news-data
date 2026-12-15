@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f84b985b1d2a9901c8a26019ce9ad7a64e791ac5b3bbc0da997a5da778d4c4e5",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/tray-io-sso-setup-plan-requirements-and-login-in-2026",
+  "canonical_url": "https://www.activepieces.com/blog/tray-io-sso-setup-plan-requirements-and-login-in-2026",
+  "title": "Tray.io SSO Setup, Plan Requirements and Login in 2026",
+  "summary": "Tray.io SSO uses your company's identity provider for user authentication. Check plan eligibility and follow the configuration and access instructions.",
+  "body_markdown": "## How Tray.io SSO Login Works Step by Step\n\n\nTo get there, you go through four stages. You confirm you have permission to configure SSO, create an app in your identity provider, paste that app's details into Tray, and sign in as one test user before you require it of anyone.\n\n\n### Stage 1: Confirm admin rights and the plan\n\n\nBefore touching either system, check two things: your Tray account holds an administrator role for the organization, and your contract includes SSO.\n\n\nWhen the plan lacks SSO, the settings may simply not appear, which is why the plan gate is the one that stalls rollouts.\n\n\nAsk your Tray account contact to confirm in writing, and compare their answer with Tray's current documentation page, dated the day you read it.\n\n\nYou also need administrator access to your identity provider (Okta, Microsoft Entra ID or similar), since you'll create an application there. This stage leaves you with a yes or no on entitlement and the right people in the room.\n\n\n### Stage 2: Create the app in your identity provider\n\n\nIn your identity provider, add a new application for Tray using the protocol Tray's documentation specifies. Tray supplies the values the provider asks for, typically a sign-in (callback) address and an entity identifier.\n\n\n**Copy them exactly from Tray's docs** or settings page, as a single wrong character produces a generic failure later.\n\n\nAssign only your test user to the app for now. When this stage is done, the provider has an app that can issue sign-in assertions, but nothing in Tray uses it yet, so no one's login changes.\n\n\n### Stage 3: Enter the identity provider details in Tray\n\n\nOpen Tray's organization security or SSO settings and enter what the provider generated: usually a sign-in URL, an issuer or entity ID, and a signing certificate or metadata file.\n\n\nThis article hasn't confirmed Tray's exact field labels, so match them against the live screen rather than against any name given here.\n\n\nSave the configuration but leave enforcement off. Password login continues to work, which means a mistake here can't lock out your administrators.\n\n\n### Stage 4: Test with one user before enforcing\n\n\nSign in as the assigned test user, using the identity provider route rather than the password form. Success means landing in the correct Tray organization with the expected permissions. Also try a user without an assignment to the app and confirm the provider refuses them.\n\n\nOnly then widen the assignment, and enforce SSO last.\n\n\nKeep one administrator on password login until enforcement has held for a few days.",
+  "published_at": "2026-12-15T12:41:28+00:00",
+  "first_seen_at": "2026-12-15T15:19:20.086237+00:00",
+  "content_hash": "sha256:779ef9f0e915b6a6b8d7cc101b88f44ad9b912c8d095dc44e1097ef88a87a1e5"
+}
