@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "bd5339c317591a143f9d7d471657288c14c0caa33ceaabae03e89470b9da50a0",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/sync-google-cal-to-outlook-two-way-guide-for-2026",
+  "canonical_url": "https://www.activepieces.com/blog/sync-google-cal-to-outlook-two-way-guide-for-2026",
+  "title": "Sync Google Cal to Outlook: Two-Way Guide for 2026",
+  "summary": "Sync Google Cal to Outlook by adding your Google account directly rather than using a subscription feed, which only downloads copies on a delay.",
+  "body_markdown": "## Automating Google Calendar to Outlook with Activepieces\n\n\nAn Activepieces workflow can copy Google Calendar events into Outlook by pairing a Google Calendar trigger with an Outlook Calendar action. It earns its place only where built-in sync falls short.\n\n\nBoth integrations sit among the 751 integrations in its open-source monorepo, which you can count folder by folder in packages/integrations/community on GitHub, and the core is MIT-licensed.\n\n\nThe test-on-sample-data habit carries over directly, because the builder lets you run each step and read what it produced.\n\n\nFor one personal calendar that you only need to read in Outlook, a workflow adds nothing. A subscription link or the built-in account connection already shows your events, and a workflow would add another account, another authorization to keep alive, and another service to watch.\n\n\nChoose the simpler method and run the test event.\n\n\n### When to use a workflow for calendar sync\n\n\nA workflow helps when you need a copy that is writable on the Outlook side. It also helps when you want to filter or reshape events on the way over, for instance copying only events with a certain keyword, or only from one calendar.\n\n\nThe trigger fires on \"New or Updated Event\", and the action creates or updates the Outlook entry.\n\n\nIn the screenshot, a Gmail \"Send Email\" action stands in for the Outlook one. The Run Details panel on the left records each step's execution time and its input and output JSON.\n\n\nThe failed run at the bottom, with its Edit Run button, shows where a broken step announces itself.\n\n\nSwap in the Outlook Calendar action and the same routine applies. Press Test flow, create an event in Google Calendar, and open the failed or successful run to confirm the event arrived with the right time and attendees.\n\n\n### Loop-prevention for two-way copies\n\n\nRun two flows, one in each direction, and they will loop unless you stop them. The flow copies an event to Outlook, the Outlook trigger sees a new event and copies it back, and the cycle repeats and spawns duplicates.\n\n\nTwo safeguards work together: stamp every copy with a marker, such as a tag in the description or a stored source event ID, and start each flow with a condition that ends the run if the marker is already present.\n\n\nTest the loop guard on purpose by creating one event on each side, then checking that each appears exactly once.",
+  "published_at": "2026-12-15T06:35:59+00:00",
+  "first_seen_at": "2026-12-15T08:46:26.645757+00:00",
+  "content_hash": "sha256:c9a5cf0aeb505df48f6eed9516ebc88cea1d543b9b971ec50ba5e1998e51a963"
+}

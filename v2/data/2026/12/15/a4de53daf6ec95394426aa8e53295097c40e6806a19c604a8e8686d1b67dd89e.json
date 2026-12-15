@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a4de53daf6ec95394426aa8e53295097c40e6806a19c604a8e8686d1b67dd89e",
+  "company_key": "yc-newsblur",
+  "company_name": "NewsBlur",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://forum.newsblur.com/t/option-to-adjust-story-title-font-weight-in-the-ios-mac-story-list/14008#post_1",
+  "canonical_url": "https://forum.newsblur.com/t/option-to-adjust-story-title-font-weight-in-the-ios-mac-story-list/14008",
+  "title": "Option to adjust story title font weight in the iOS/Mac story list",
+  "summary": "I’d love an option to change the font weight of story titles in the story list on the iOS and Mac apps. Alternatively, it would be great if the font setting could apply to the story list titles as well. This might be specific to Japanese text, but at the current weight the titles look a bit thin, which I think makes them harder to read for users reading in Japanese. Compared with the default fonts in other apps like Reeder and NetNewsWire, the titles in NewsBlur look noticeably lighter. I’ve at...",
+  "body_markdown": "I’d love an option to change the font weight of story titles in the story list on the iOS and Mac apps. Alternatively, it would be great if the font setting could apply to the story list titles as well.\n\n\nThis might be specific to Japanese text, but at the current weight the titles look a bit thin, which I think makes them harder to read for users reading in Japanese. Compared with the default fonts in other apps like Reeder and NetNewsWire, the titles in NewsBlur look noticeably lighter. I’ve attached screenshots of the same feed in Reeder (left) and NewsBlur (right) for comparison.\n\n\n[IMG_1 1206×2462 316 KB](https://forum.newsblur.com/uploads/default/original/2X/7/7459ee659fb43648ddd551a32257e4c25c61d3ab.jpeg)\n\n\n[IMG_2 1206×2481 411 KB](https://forum.newsblur.com/uploads/default/original/2X/f/f5bb600ebcdc4dbacf482cdf7aa4698808c0adee.jpeg)\n\n\nMy guess is that the font NewsBlur uses for story titles doesn’t include Japanese glyphs, so Japanese characters fall back to the iOS system font, apparently at its thinnest weight. As a result, within the same title, the Japanese text looks noticeably thinner than the English letters and numbers next to it.\n\n\nI also tried turning on Bold Text only for NewsBlur via iOS Settings > Accessibility > Per-App Settings. The text in NewsBlur’s settings screens became bold, but the story titles in the story list stayed the same weight. So it seems the story list doesn’t respect the system Bold Text setting.\n\n\nEven a simple “Regular / Medium / Bold” toggle, honoring the system Bold Text setting in the story list, or using a matching weight for the fallback Japanese font would make a big difference for readability.\n\n\nThanks for all your work on NewsBlur. I really enjoy using it and I’m looking forward to what comes next!",
+  "published_at": "2026-12-15T06:13:17+00:00",
+  "first_seen_at": "2026-12-15T08:37:18.424183+00:00",
+  "content_hash": "sha256:975769d8ffd695a020bf8d4e10bf161ee71e3330c91efe150f4ebef2f992009e"
+}
