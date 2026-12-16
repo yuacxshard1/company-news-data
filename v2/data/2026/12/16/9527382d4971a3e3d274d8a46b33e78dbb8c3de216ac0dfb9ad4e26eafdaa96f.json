@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9527382d4971a3e3d274d8a46b33e78dbb8c3de216ac0dfb9ad4e26eafdaa96f",
+  "company_key": "yc-easypost",
+  "company_name": "EasyPost",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.easypost.com/blog/fedex-will-require-shipper-and-recipient-emails-on-international-shipments-starting-feb-28-2027/",
+  "canonical_url": "https://www.easypost.com/blog/fedex-will-require-shipper-and-recipient-emails-on-international-shipments-starting-feb-28-2027/",
+  "title": "FedEx Will Require Shipper and Recipient Emails on International Shipments Starting Feb. 28, 2027",
+  "summary": "FedEx international shipments will need shipper and recipient emails starting Feb. 28, 2027. See which EasyPost fields to update to avoid customs delays.",
+  "body_markdown": "Starting February 28, 2027, FedEx will require a shipper email address and a recipient email address on all international shipments. FedEx says the change will help prevent delays in transit and at customs. Here’s what’s changing, who it affects, and how to get ready on EasyPost.\n\n\n##\n\n\n**What’s new**\n\n\n- **Two required fields:** FedEx label requests for all international shipments will need an email address for both the shipper and the recipient.\n\n\n- **Every international destination:** The requirement covers FedEx international shipments to any destination.\n\n\n- **Two familiar API fields:** In EasyPost, the shipper email goes in from_address.email and the recipient email goes in to_address.email.\n\n\n- **Available now:** FedEx already accepts both fields, so you can add them today, ahead of the deadline.\n\n\n- **Effective date:** The requirement takes effect February 28, 2027.\n\n\n##\n\n\n**Who it affects and why it matters**\n\n\nThis update applies to anyone who creates international FedEx shipments through EasyPost, whether you call the API directly or ship through a platform or integration.\n\n\nFedEx is adding the requirement to prevent transit and customs delays. Once it takes effect, international shipments missing either email may fail to create labels or run into delays in transit and at customs. Adding both fields now keeps your international labels generating and your packages moving.\n\n\n##\n\n\n**How to get ready**\n\n\n1. Review your FedEx international shipments and confirm each one includes from_address.email (shipper) and to_address.email (recipient).\n\n\n2. If you already send both, you don’t need to do anything.\n\n\n3. If you create shipments through a platform or integration, check that it passes both email addresses to EasyPost.\n\n\n4. Make any updates before February 28, 2027.\n\n\nBecause FedEx already accepts both fields, there’s no reason to wait for the deadline. Updating now gives your team time to test and confirm every international label generates as expected.\n\n\n##\n\n\n**Questions?**\n\n\nSee the[EasyPost API docs for address fields](https://docs.easypost.com/docs/addresses) , or contact our Support team at support@easypost.com. We’re here to help keep your international FedEx shipments moving without interruption.",
+  "published_at": "2026-12-16T19:13:25+00:00",
+  "first_seen_at": "2026-12-16T22:05:46.675976+00:00",
+  "content_hash": "sha256:62e5de53538c443af6f3734c051fbccf58b98a880a5eae8cf5c4ae3f35030f07"
+}

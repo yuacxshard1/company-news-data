@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "fee4beb032748103fe95b57426820b610e404266f7be403efd088c7a0b548b09",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/claude-integrations-how-to-connect-your-apps-in-2026",
+  "canonical_url": "https://www.activepieces.com/blog/claude-integrations-how-to-connect-your-apps-in-2026",
+  "title": "Claude Integrations: How to Connect Your Apps in 2026",
+  "summary": "Claude integrations connect your existing software stack to Anthropic’s models. You can evaluate which connection method best suits your data needs.",
+  "body_markdown": "## Step 1: Enabling native connectors in Claude.AI settings\n\n\nWithout managing external API keys or middleware, native connectors allow users to link data sources directly to the chat interface.\n\n\nThis integration enables[Claude Fable 5.2](https://docs.anthropic.com/en/docs/about-claude/models/overview) to perform long-horizon reasoning across your existing documents.[Claude Haiku 5.5](https://docs.anthropic.com/en/docs/about-claude/models/overview) can be utilized for high-volume routing of incoming data from these sources.\n\n\n**Bridging the gap for niche software:** An open-source automation engine provides an MIT-licensed core that connects Claude to niche or proprietary software that lacks a native Anthropic integration.\n\n\nRoughly 60% of integrations in the community-led catalog are contributed by users, ensuring that even specialized business tools are reachable as Claude tools, which means the platform benefits from a rapidly expanding and diverse ecosystem of automation capabilities.\n\n\nThis guide was compiled to help users navigate these integration options effectively.\n\n\n### Enabling connectors in the Feature Preview menu\n\n\nLook to the user profile menu at the bottom-left corner of the Claude.ai dashboard to find the integration menu. Selecting \"Feature Preview\" opens a modal containing experimental and stable integration toggles.\n\n\nActivating a toggle here adds a specialized attachment icon to the main chat bar for pulling live data into a conversation.\n\n\n### Authenticating third-party app permissions\n\n\nA popup window initiates an OAuth 2.0 handshake with the third-party provider to establish a secure link once a connector is toggled on. Authentication is scoped to the individual user.\n\n\n### Choosing specific files and folders to share\n\n\nClaude doesn't ingest an entire external account to prevent context window saturation. Clicking the connector icon in the chat bar opens a file picker that mirrors the directory structure of the linked app.\n\n\nThese items appear as \"Context chips\" above the message input area once selected.",
+  "published_at": "2026-12-16T19:53:56+00:00",
+  "first_seen_at": "2026-12-16T23:00:03.635423+00:00",
+  "content_hash": "sha256:ccc033020c998cf3f1be4b57d50da35a6ec068a0bf43e9fe7ca6fcfd9421c041"
+}

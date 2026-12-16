@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8fd446bb184dc63286259720caeff92ea5515fef457772fbd20c63fb635a1368",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+  "title": "AWS IAM Identity Center now supports multiple external identity providers",
+  "summary": "Discover more about what's new at AWS with AWS IAM Identity Center now supports multiple external identity providers",
+  "body_markdown": "AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Your users sign in with their existing credentials to access their assigned AWS accounts and applications.\n\n\nPreviously, IAM Identity Center supported one external IdP per instance. Organizations with users in more than one IdP had to consolidate them into a single IdP, use a third-party IdP broker, or create a separate IAM Identity Center instance for each IdP. Each of these options added cost and management overhead.\n\n\nNow, you can connect the IdPs of your subsidiaries, business units, or acquired companies to one IAM Identity Center instance. You can manage access to AWS accounts and applications for users from all connected IdPs in one IAM Identity Center instance. You can also give external partners access to your AWS accounts and applications through their own IdP. You control sign-in for each connected IdP, and adding an IdP doesn't affect how users from your existing IdP sign in.\n\n\nThis feature is available at no additional cost for IAM Identity Center instances that use an external IdP with SCIM provisioning as their identity source, in the[17 enabled-by-default commercial AWS Regions](https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-regions.html#manage-acct-regions-regional-availability?trk=d8ec3b19-0f37-4f8c-8c12-189f913e205c&sc_channel=el) . For Regional availability, visit the[AWS Capabilities by Region](https://builder.aws.amazon.com/build/capabilities/explore?trk=d8ec3b19-0f37-4f8c-8c12-189f913e205c&sc_channel=el) . To learn more, see[Connect multiple external identity providers](https://docs.aws.amazon.com/singlesignon/latest/userguide/connect-multiple-idps.html) in the[IAM Identity Center User Guide](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html) .",
+  "published_at": "2026-12-16T08:00:00+00:00",
+  "first_seen_at": "2026-12-16T23:01:32.161370+00:00",
+  "content_hash": "sha256:56afed96b1437afd262d0665c3a413562417ce37b479e366a71c6ea380699bee"
+}
