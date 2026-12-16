@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "6d77883cc918464a0d50365c2d80d64e75fb1ec8b865ae20312269c739d64299",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-use-a-slack-incoming-webhook-to-post-messages",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-use-a-slack-incoming-webhook-to-post-messages",
+  "title": "How to Use a Slack Incoming Webhook to Post Messages",
+  "summary": "A Slack webhook lets external systems send messages to your Slack channels. You'll know how to set one up and integrate it into your applications.",
+  "body_markdown": "## Frequently asked questions\n\n\nOnly short questions are left. If one channel and a one-way alert is all you need, the answers below are the ones that tend to change what you build.\n\n\n### Are Slack incoming webhooks free on every plan?\n\n\nYou can test on a free workspace before anyone approves a budget, because creating an app and activating Incoming Webhooks doesn't require a paid plan.\n\n\nIf an install is blocked, ask an admin rather than upgrading: a workspace owner can restrict who may install apps. Check Slack's current plan documentation before relying on this for a production workspace.\n\n\n### Can a Slack webhook post to more than one channel?\n\n\nNo, **each webhook URL's bound to the single channel** you picked when you added it to the workspace. Overriding the destination in the JSON payload isn't something to build on for apps created today.\n\n\nIf you need three channels, create three webhooks and store three URLs, each as a secret. If you need dozens, or the destination changes at runtime, move to a bot token and the` chat.postMessage` API, which lets you choose the channel on every call.\n\n\n### Can a Slack webhook send a direct message?\n\n\nOnly in a narrow sense: the install screen lets you point a webhook at a conversation with a particular person, but that URL then reaches only that person.\n\n\nMessaging whichever user triggered an event needs a bot token with the` chat:write` scope, because a webhook can't look anyone up. If your alert has a fixed recipient, a webhook's fine, and if the recipient varies, it's not.\n\n\n### Does a Slack webhook URL expire?\n\n\nNo, the URL has no expiry timer and keeps working until someone removes the webhook, uninstalls the app, or Slack revokes it. That's why a leaked URL's dangerous: nothing will retire it for you.\n\n\nWhen Slack finds URLs posted publicly, such as in a public code repository, it has been known to revoke them, but treat that as a safety net, not a plan. Rotate by deleting the webhook and creating a new one.\n\n\n### How do I post another app's events to Slack without code?\n\n\nUse an automation service such as Zapier or n8n: it receives the event from the other app and posts to Slack for you.\n\n\nThis is the better choice when the source app offers a \"send to Zapier\" style integration but no way to shape custom JSON.\n\n\nYou're now depending on a third party's Slack connection instead of a URL you control, and that's the trade-off. If you own the sending system and can write a few lines, a webhook's simpler and has fewer moving parts.",
+  "published_at": "2026-12-16T04:57:06+00:00",
+  "first_seen_at": "2026-12-16T07:00:01.546171+00:00",
+  "content_hash": "sha256:b30d27a4298b48016defbcefb16f4b75a34600646a55a54360af2401bb52c935"
+}
