@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f7b9770089417a5c7769c4220bd7f13d574f1eed8c589be4c3439ce987dcaffc",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/n8n-concurrency-limit-how-to-set-it-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/n8n-concurrency-limit-how-to-set-it-2026-guide",
+  "title": "n8n Concurrency Limit: How to Set It (2026 Guide)",
+  "summary": "The n8n concurrency limit controls simultaneous workflow executions. Configure it on self-hosted setups or determine what your n8n Cloud plan allows.",
+  "body_markdown": "## Frequently asked questions\n\n\nDoes the n8n concurrency limit apply to manual executions? No. The limit caps production executions, the ones started by triggers and webhooks on active workflows.\n\n\nManual runs from the editor sit outside it, so a test click still fires while production runs wait. That's also why a workflow can look fine while you build it and stall once it goes live.\n\n\n### Can I set a different concurrency limit per workflow in n8n?\n\n\nNot as a native setting. The limit is instance-wide, one value shared by every workflow. If one noisy workflow starves the rest, the fix lives in your design: split it onto its own instance or worker pool, batch its work, or throttle at the trigger.\n\n\nRaise the global number and the noisy workflow only gets more room to crowd out the others.\n\n\n### Why are my n8n executions stuck in Queued?\n\n\nBecause every concurrency slot is taken, or because nothing is picking jobs up. Check the first cause by looking for long-running executions holding slots, such as a workflow waiting on a slow API.\n\n\nCheck the second by confirming workers are running and connected to the same Redis and database as the main instance.\n\n\nWhen a worker has crashed or points at the wrong Redis, it looks identical from the editor: jobs pile up and nothing moves.\n\n\n### Does n8n Community Edition have a concurrency limit?\n\n\nIt depends on the mode. In regular mode you can set a production concurrency limit through configuration.\n\n\nIn queue mode, concurrency is set per worker, so your real ceiling is the per-worker value multiplied by the number of workers, bounded by what your database and Redis can handle.\n\n\nOn Cloud, the plan sets its own ceiling, and that one isn't yours to change.\n\n\n### How do I check the current limit on my instance?\n\n\nRead the configuration the process actually started with, not the one you remember writing.\n\n\nOn a self-hosted instance, inspect the environment variables on the main container and on each worker, since they can differ. Then compare against the startup logs, which report the concurrency value in use.\n\n\nOn cloud, the limit comes from your plan, so check the plan details in your account rather than hunting for a variable.",
+  "published_at": "2026-12-16T12:43:57+00:00",
+  "first_seen_at": "2026-12-16T16:20:22.612032+00:00",
+  "content_hash": "sha256:4daf4f8d259dbfc33fd4b4bf255c5c1ae83dd6cba338b9b4e7eb6fa92b116dab"
+}

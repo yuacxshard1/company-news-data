@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d0df802ef869b3b75457bd6a7c04e02490cd3d9dd20dd4070052fb9015b38f41",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/self-host-mistral-small-guide-for-private-automation-2026",
+  "canonical_url": "https://www.activepieces.com/blog/self-host-mistral-small-guide-for-private-automation-2026",
+  "title": "Self-Host Mistral Small for Private Business Automation",
+  "summary": "Mistral Small 24B allows teams to run private automation workflows on standard workstations. You can determine the hardware needed for local deployment.",
+  "body_markdown": "## Activepieces connects private Mistral Small to your business tools\n\n\nActivepieces provides the MIT-licensed core that binds self-hosted Mistral Small 4 to internal business applications. It does this without requiring data to traverse the public internet.\n\n\nBy utilizing this open-source automation engine, teams can build complex logic flows that trigger based on internal events, such as a new entry in a local SQL database, and compare it with other[business automation software](https://www.activepieces.com/blog/top-business-automation-tools-for-small-business) .\n\n\n### Building a local-only workflow\n\n\nConstructing a private stack requires an orchestrator that supports on-premises deployment to ensure that sensitive operational metadata never leaves the corporate network.\n\n\nLocal Compute (GPU) sits at the core to handle raw processing. Mistral Small 4 sits in the middle ring to provide the linguistic intelligence. The Business Tools occupy the outer ring to execute the final output.\n\n\n### Replacing OpenAI steps with self-hosted endpoints\n\n\nMigrating away from third-party APIs involves swapping standardized cloud connectors for the Activepieces HTTP Request integration. This is directed at your internal Mistral Small 4 endpoint.\n\n\nUnlike public providers where usage spikes can lead to unexpected billing tiers, a self-hosted endpoint maintains a flat cost regardless of request volume.\n\n\n### Keeping Mistral Small data behind your firewall\n\n\nCritical security benefits are gained by keeping the entire automation loop behind a firewall.\n\n\n15 GB of cloud storage is offered by public tiers like the[Google](https://gemini.google/subscriptions) free plan, but they necessitate moving data into a shared cloud environment, which raises potential privacy and security concerns for sensitive corporate information.\n\n\nAir-gapped means full control, not a fraction. Activepieces provides enterprise governance features like SSO, SCIM, and custom RBAC in its Enterprise Edition, which can be deployed in an air-gapped environment.\n\n\nOrganizations like MoneyGram and Alan run this production-ready edition to ensure PII remains entirely within their physical infrastructure.",
+  "published_at": "2026-12-16T13:12:51+00:00",
+  "first_seen_at": "2026-09-09T12:05:17.266774+00:00",
+  "content_hash": "sha256:c4ec11329ec9a25f7d646bd505e6e98c119e54f2ab95766da61a1eaa4cc52025"
+}

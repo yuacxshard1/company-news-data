@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "58832134670a9e0f318fb36279b64c540915ebbcc98c3238ca7b8243cd5cb153",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/docusign-and-okta-integration-without-code-2026",
+  "canonical_url": "https://www.activepieces.com/blog/docusign-and-okta-integration-without-code-2026",
+  "title": "DocuSign Okta Integration: No-Code Setup Guide (2026)",
+  "summary": "Docusign Okta integration triggers Okta actions when documents are signed. Build your first workflow in under an hour with no code required.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Does Docusign have a native Okta integration?\n\n\n**Not as a two-way workflow** : the native link covers sign-in, not events. Okta can act as the identity provider for Docusign, but nothing built in reacts to a completed envelope by changing an Okta user. That's why the event-driven workflows described above are needed.\n\n\nStart with a Docusign trigger such as an envelope being completed, and finish with an Okta action, or an HTTP request where Okta's action list falls short.\n\n\n### Can I sign in to Docusign with Okta single sign-on?\n\n\nYes, Docusign accepts SAML-based single sign-on, and Okta can serve as the identity provider. You configure it in the Docusign admin console, claim your email domain, and assign the app to users in Okta.\n\n\nKeep sign-in separate from any workflow. It decides how people log in, while the workflows decide what happens to their Okta accounts afterward. Setting up sign-in doesn't connect envelope events to anything.\n\n\n### Do I need a developer to connect Docusign and Okta?\n\n\nNot for the common cases. A trigger-and-action workflow is assembled in a visual builder by someone comfortable with admin consoles, using the Docusign trigger and the Okta action you need.\n\n\nWhen you hit a gap and need an HTTP request with a custom payload, or when you write the small receiver for a Docusign Connect webhook, a developer becomes useful. Even then the code is short, because each workflow does one job.\n\n\n### Can Okta users be deprovisioned after a document is signed?\n\n\nYes. Treat it as its own small workflow: the trigger is an envelope reaching completed status, and the action is deactivating or suspending the matching Okta user.\n\n\nMatch on the signer's email address, and check for a found user before acting, so an unknown signer doesn't end in an error or the wrong account. Suspend first and deactivate later if you want a recovery window.\n\n\nTest with a non-production account before pointing it at real people, because deactivation affects someone's access to everything else they use.\n\n\n### Can I self-host the workflow so identity data stays with me?\n\n\nPartly. You can run the automation engine on your own infrastructure and have Docusign Connect send its webhook to an endpoint you control, so the logic and any logs it keeps stay in your environment.\n\n\nEven so, Docusign and Okta are still hosted services, and the envelope event and the Okta API call still travel between them and your server. Self-hosting narrows where your workflow data sits. It doesn't take either vendor out of the path.",
+  "published_at": "2026-12-16T13:41:48+00:00",
+  "first_seen_at": "2026-12-15T08:46:26.645757+00:00",
+  "content_hash": "sha256:4ff7a317eeb29620e3b38b7f6f078ee7439a4a480e4e89e649a02b1a90fcb75e"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "784c1e55ee03bda7e08a7f8902bc671fa735005321244e3b2cb46f62ed3fcf86",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/zoom-linkedin-integration-how-to-connect-them-2026",
+  "canonical_url": "https://www.activepieces.com/blog/zoom-linkedin-integration-how-to-connect-them-2026",
+  "title": "Zoom LinkedIn Integration: How to Connect Them (2026)",
+  "summary": "Zoom LinkedIn integration transfers Zoom meetings and recordings to LinkedIn.",
+  "body_markdown": "## Frequently asked questions\n\n\nWhen a Zoom to LinkedIn build has gaps, they tend to come down to four questions, and the answers depend on what each app's listed triggers and actions cover.\n\n\n### Does Zoom connect to LinkedIn without code?\n\n\nYes, for whatever the two apps list. Zoom's meeting-ended or recording-available events can start a workflow only through a webhook or HTTP request, and LinkedIn's listed actions, such as creating a post, can finish it., and LinkedIn's listed actions, such as creating a post, can finish it.\n\n\nWhen a step you need isn't on either list, code or an HTTP request comes in. Check the live lists in your automation tool before you design around a step, because they change.\n\n\n### Can I post to a LinkedIn company page from Zoom events?\n\n\nPossibly, since the LinkedIn piece offers a \"Create Company Update\" action that lists company pages as a destination.\n\n\nIf the action you are using doesn't, an HTTP request to LinkedIn's API is the usual bridge.\n\n\nThat requires a LinkedIn developer app approved to post for organizations, and an admin role on the page for the connected account.\n\n\nWhichever route you take, put an approval step before the post so a person reads it before it appears under your company's name.\n\n\n### What if the step I need is not available?\n\n\nUse an HTTP request or a webhook, in that order of preference. An HTTP request lets your workflow call an API endpoint the tool has no ready-made step for, such as fetching a transcript or posting somewhere the LinkedIn action doesn't reach.\n\n\nThe other way round, a webhook has the other service call your workflow when something happens, which suits a Zoom event the tool doesn't offer as a trigger.\n\n\nBoth depend on the vendor's own API documentation, so read the endpoint's required permissions and plan limits first.\n\n\n### Is it safe to connect my LinkedIn account?\n\n\nIt's reasonably safe if you treat it as granting a specific permission rather than handing over your login.\n\n\nThe connection uses LinkedIn's sign-in flow, so your password is never entered into the automation tool, and you can see and revoke the connection from your LinkedIn account settings.\n\n\nGrant only the permissions the workflow needs.\n\n\nThe larger risk is what the workflow posts rather than how it connects, which is why a human approval step should sit between any AI-drafted text and publication.",
+  "published_at": "2026-12-16T13:58:18+00:00",
+  "first_seen_at": "2026-12-16T16:20:22.612032+00:00",
+  "content_hash": "sha256:bf10871a5b3a69b4f4386060118cee8a32417d7649b660364a85b8407cabca3e"
+}

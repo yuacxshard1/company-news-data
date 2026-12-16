@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2866914e87d769afe02ad944ab7d477dfcff7a5f4c5a0799789721cb75526759",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/zoom-woocommerce-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/zoom-woocommerce-integration-how-to-set-it-up-2026",
+  "title": "Zoom WooCommerce Integration: How to Set It Up (2026)",
+  "summary": "Zoom WooCommerce integration automates customer registration in Zoom when orders are placed. Set up the automation using Activepieces without code.",
+  "body_markdown": "## Build the order-to-registration workflow step by step\n\n\nBuild it in four stages, each ending with something that works: a trigger that fires, a Zoom connection, mapped fields, and one real test order before you publish.\n\n\n### Stage 1: connect WooCommerce and get a trigger firing\n\n\nIn WooCommerce, generate REST API keys under the advanced settings and give them read/write access if the flow updates orders; read access alone only suffices when the trigger just needs to see orders. Paste the consumer key and secret into your automation tool's connection dialog, then choose the order event that fires when payment completes.\n\n\nRegistering a buyer for a session the moment their payment clears is the most common job\n\n\nDo not expect WooCommerce in the screenshot below: it uses a sample trigger from a demo app. It shows the state to reach before adding anything else: a single-step flow with the trigger selected, a connection attached, and sample data loaded successfully.\n\n\n### Stage 2: connect Zoom and pick the meeting or webinar\n\n\nAdd a Zoom step that registers an attendee, then authorise your Zoom account in the connection dialog. Choose the specific meeting or webinar from the list the tool loads.\n\n\nIf it doesn't appear, check that registration's switched on for that session in Zoom, and that your account's plan includes webinars if you're targeting one.\n\n\n### Stage 3: map order fields to registrant fields\n\n\nBefore mapping, add a filter between trigger and Zoom so the flow continues only when the order contains the product tied to this session. Without it, every paid order in the shop, including a t-shirt, tries to create a registrant.\n\n\nThen map the fields. Zoom needs an email address and a first name at minimum, so take those from the order's billing email and billing first name.\n\n\nUse the billing details rather than the account's login email, because guest checkouts don't have an account.\n\n\n### Stage 4: test with one order and publish\n\n\nPlace one genuine low-value order for the filtered product, using an email address you control. Open the run history and check each step in turn: the trigger received the order, the filter let it through, and Zoom returned a registration.\n\n\nThen confirm the registrant appears in Zoom and that the join email arrived. A step marked successful isn't proof that the right person was registered, so check the registrant record itself.",
+  "published_at": "2026-12-16T13:25:49+00:00",
+  "first_seen_at": "2026-12-16T16:20:22.612032+00:00",
+  "content_hash": "sha256:156bc947059307d8681db60010fff1a5b3635bb5eb5bc7d77b42f177b2976d85"
+}

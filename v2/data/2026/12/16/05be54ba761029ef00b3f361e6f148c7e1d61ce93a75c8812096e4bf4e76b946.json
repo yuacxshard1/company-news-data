@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "05be54ba761029ef00b3f361e6f148c7e1d61ce93a75c8812096e4bf4e76b946",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/spotify-zoom-integration-how-to-connect-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/spotify-zoom-integration-how-to-connect-without-code",
+  "title": "Spotify Zoom Integration: How to Connect Without Code",
+  "summary": "Spotify Zoom integration with Activepieces triggers actions between apps, not audio. Use Zoom's share-sound to include music in meetings.",
+  "body_markdown": "## Frequently asked questions\n\n\nOnce a first run works, the leftover questions are mostly about what the connection can and can't do, and the answers are short.\n\n\nCan Zoom play Spotify music for everyone in a meeting? Yes, but through screen sharing, not through the integration.\n\n\nShare your screen or the Spotify window with the computer-audio option switched on, and participants hear what your machine plays. An automation connecting the two apps can react to meeting events, such as starting a playlist when a meeting begins.\n\n\n**It doesn't carry audio into the call** .\n\n\n### Does the Spotify integration need a Premium account?\n\n\nFor anything that controls playback, such as starting a track, pausing or skipping, expect to need Premium. Spotify restricts playback control in its developer interface to Premium accounts.\n\n\nSteps that only read data or change a playlist, such as adding a track or creating a playlist, are a different matter, so check what your flow actually does before upgrading anything.\n\n\nIs Zoom's Spotify app the same as an automation connection? No. An app inside Zoom is something you use within Zoom's own interface, during or around a meeting.\n\n\nAn automation connection is an authorisation you grant so a workflow can read events from one account and act on the other. You can have one without the other, and neither one streams music into a call.\n\n\n### Can I run this on a free Zoom plan?\n\n\nFor music, the part that matters is screen-sharing with computer audio, and it isn't what the automation depends on.\n\n\nThe automation side depends on whether your Zoom account lets you authorise a connection and which meeting events it can see, and that varies by plan and by account permissions.\n\n\nTest the trigger with one real meeting. If the connection authorises and the event arrives, the plan isn't your constraint.\n\n\n### Do I need to write code to connect Zoom and Spotify?\n\n\nNot for the events the connectors list. You pick a Zoom trigger, such as a meeting starting, and a Spotify action, such as starting playback or adding a track to a playlist, then map the fields between them.\n\n\nIf a step you want isn't listed, an HTTP request step can call the vendor's public interface directly. That needs the endpoint address and an access token from the vendor's documentation, and it's configuration more than programming.",
+  "published_at": "2026-12-16T11:22:56+00:00",
+  "first_seen_at": "2026-12-16T16:20:22.612032+00:00",
+  "content_hash": "sha256:9a4868fb4d2d36cc17ac6e4ad8ec7cdc8b623fb8a775173f86172472389e5897"
+}
