@@ -37,7 +37,7 @@
       "first_seen_at": "2026-11-16T18:07:25.500347+00:00",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Most real estate teams never sustain Yardi auto reconciliation because the upstream bank data environment, not Yardi's capability, lacks the format consistency and delivery reliability the feature requires across the full portfolio.",
+      "summary": "Most real estate teams never sustain Yardi auto reconciliation because their bank data lacks the format consistency and delivery reliability it requires.",
       "title": "Why Most Real Estate Teams Never Turn On Yardi Auto Reconciliation"
     },
     {
@@ -587,7 +587,7 @@
       "first_seen_at": "2026-11-16T18:07:25.500347+00:00",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Third party property managers reconcile across multiple owner Yardi databases they do not control, and every owner adds a different GL structure, different banks, and different configurations that multiply complexity rather than simply adding to it.",
+      "summary": "Third party property managers reconcile across owner Yardi databases they don't control. Each owner adds its own GL structure, banks and configurations.",
       "title": "You Manage 40 Properties Across 6 Owner Yardis. Reconciliation Should Not Require 6 Different Processes."
     },
     {
@@ -1177,7 +1177,7 @@
       "first_seen_at": "2026-11-16T18:07:25.500347+00:00",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "BAI2 files fail Yardi import not because they are invalid but because the standard allows more variation than Yardi's parser tolerates, and the same five failure points appear across every portfolio.",
+      "summary": "BAI2 files fail Yardi import not because they are invalid, but because the standard allows more variation than Yardi's parser tolerates. Five failure points.",
       "title": "The Bank Says It Sends BAI2. Yardi Says It Cannot Read It. Here Is Where the File Breaks."
     },
     {
@@ -2731,16 +2731,6 @@
       "title": "Inside the 2026 Construction Payments Report"
     },
     {
-      "company_key": "carmax-inc",
-      "company_name": "CarMax Inc",
-      "doc_id": "3f04a1e6fd56465c92adea9f5952d599d499ee68aee2047dac158f94d1b8b2b6",
-      "first_seen_at": "2026-11-25T01:35:06.436560+00:00",
-      "published_at": "2026-11-24T22:00:00+00:00",
-      "source_kind": "rss",
-      "summary": "",
-      "title": "CarMax Announces Third Quarter Conference Call"
-    },
-    {
       "company_key": "newegg-commerce-inc-common-shares",
       "company_name": "Newegg Commerce Inc. Common Shares",
       "doc_id": "3f0602933a982e3e89b7d41737dcf37c70dae391f0c8552acd17d2cf09bbd7a9",
@@ -2867,7 +2857,7 @@
       "first_seen_at": "2026-11-16T18:07:25.500347+00:00",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Regional and community banks required by lenders lack the file delivery and BAI2 capability that Yardi auto reconciliation depends on, and those accounts grow with every acquisition the portfolio makes.",
+      "summary": "Regional and community banks required by lenders lack the file delivery and BAI2 support Yardi auto reconciliation needs, and they grow with each acquisition.",
       "title": "Regional Bank Yardi Integration Is Where Auto Reconciliation Goes to Stall"
     },
     {
@@ -2949,6 +2939,16 @@
       "source_kind": "rss",
       "summary": "Join us March 6–10, 2027, in Albuquerque, New Mexico, for an engaging program featuring cutting-edge research, innovative technologies, thought-provoking scientific discussions, and valuable opportunities to connect with colleagues and industry partners. Come share ideas, explore new possibilities, and be part of the conversations shaping the future of proteomics.",
       "title": "US HUPO 2027"
+    },
+    {
+      "company_key": "carmax-inc",
+      "company_name": "CarMax Inc",
+      "doc_id": "44e00285311bb475b80d1d4fed579cc7cdf46abc8e39676befe3042f1c94a4c8",
+      "first_seen_at": "2026-11-25T02:01:27.863230+00:00",
+      "published_at": "2026-11-24T22:00:00+00:00",
+      "source_kind": "rss",
+      "summary": "",
+      "title": "CarMax Announces Third Quarter Conference Call"
     },
     {
       "company_key": "kelly-services-inc",
@@ -3307,7 +3307,7 @@
       "first_seen_at": "2026-11-16T18:07:25.500347+00:00",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Yardi can auto reconcile, but most banks deliver data with format variations or no BAI2 at all, and the pipeline to transform and deliver that data is where the process stalls across the portfolio.",
+      "summary": "Yardi can auto reconcile, but most banks send data with format variations or no BAI2 at all. The pipeline to transform and deliver that data is where it stalls.",
       "title": "Yardi Can Auto Reconcile. The Hard Part Is Getting Every Bank's Data Into Yardi in a Format It Can Use."
     },
     {
@@ -4227,7 +4227,7 @@
       "first_seen_at": "2026-11-16T18:07:25.500347+00:00",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Manual bank reconciliation at 500 accounts consumes hundreds of labor hours every month that never appear on a report, and the barrier to automation is not Yardi's capability but the upstream bank data infrastructure required to make it work.",
+      "summary": "Manual bank reconciliation at 500 accounts eats hundreds of unreported labor hours a month. The barrier is upstream bank data infrastructure, not Yardi.",
       "title": "Yardi Manual Bank Reconciliation at 500 Accounts: The Monthly Cost Nobody Has Quantified"
     },
     {
@@ -5447,7 +5447,7 @@
       "first_seen_at": "2026-11-16T18:07:25.500347+00:00",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Yardi auto reconciliation is not a feature toggle but a readiness project across six dimensions, and most portfolios stall because bank file compatibility, delivery reliability, and transaction code mapping are not addressed before activation.",
+      "summary": "Yardi auto reconciliation is a readiness project, not a toggle. Most portfolios stall on bank file compatibility, delivery and transaction code mapping.",
       "title": "You Turned On Yardi Auto Reconciliation. Half Your Banks Did Not Work. Here Is What to Check First."
     },
     {
@@ -6039,6 +6039,16 @@
       "source_kind": "rss",
       "summary": "Momentum continues in Phase 3 trial enrollment and dosing CHICAGO, Nov. 24, 2026 (GLOBE NEWSWIRE) -- MAIA Biotechnology, Inc. (NYSE American:…...",
       "title": "MAIA Biotechnology Begins Dosing Patients in Spain for Pivotal Phase 3 THIO-104 Clinical Trial in Non-Small Cell Lung Cancer"
+    },
+    {
+      "company_key": "assurant-inc-common-stock",
+      "company_name": "Assurant Inc.",
+      "doc_id": "96a9bdda03c8e390a00cd795b667d6941c09d7d977f66b240bdf356b016e4787",
+      "first_seen_at": "2026-12-16T18:30:43.250797+00:00",
+      "published_at": "2026-11-24T12:00:00+00:00",
+      "source_kind": "html",
+      "summary": "Assurant reports higher smartphone trade-in values in Q3, with average values rising 18% for iPhones and 27% for Android devices despite longer ownership.",
+      "title": "Q3 2026 Mobile Trade-In Report | Assurant"
     },
     {
       "company_key": "yc-sunsama",
@@ -8657,7 +8667,7 @@
       "first_seen_at": "2026-11-16T18:07:25.500347+00:00",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Real estate portfolios accumulate point to point bank connections into Yardi that nobody designed, and managing 30 separate feeds with 30 separate formats turns accountants into systems administrators.",
+      "summary": "Real estate portfolios pile up point to point bank connections into Yardi. Managing 30 feeds in 30 formats turns accountants into systems administrators.",
       "title": "One Bank Feed for Every Yardi Database: Why Real Estate Needs a Bank Data Layer"
     },
     {

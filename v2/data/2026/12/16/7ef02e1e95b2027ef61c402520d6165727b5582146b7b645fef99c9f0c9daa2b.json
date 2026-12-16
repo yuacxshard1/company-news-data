@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "7ef02e1e95b2027ef61c402520d6165727b5582146b7b645fef99c9f0c9daa2b",
+  "company_key": "yc-depot",
+  "company_name": "Depot",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://depot.dev/blog/optimizing-log-block-worker",
+  "canonical_url": "https://depot.dev/blog/optimizing-log-block-worker",
+  "title": "From 13 minutes to 8 seconds: optimizing our log block worker",
+  "summary": "We cut our log block worker's p99 task duration from 13 minutes to 8 seconds. Profiling and changes across services reduced memory use, lock contention, and wasted S3 reads.",
+  "body_markdown": "Profile the worker first. More lanes won't remove a shared lock, and they can leave more goroutines waiting on it. Our lanes queued on the sort buffer one row at a time; appending 1,024 rows per lock made the 8-lane benchmark take 35% less time. Try lane counts and batch sizes against your own workload, and measure task duration and peak memory together.",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-16T18:33:41.377217+00:00",
+  "content_hash": "sha256:732d86beb1edb0d80fc5a0cc206d95d0836327c0227331dc5f401e6b6b7873ba"
+}
