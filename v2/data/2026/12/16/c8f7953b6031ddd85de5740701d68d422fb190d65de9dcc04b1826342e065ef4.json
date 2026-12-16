@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c8f7953b6031ddd85de5740701d68d422fb190d65de9dcc04b1826342e065ef4",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/connect-twitch-to-youtube-without-code-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/connect-twitch-to-youtube-without-code-2026-guide",
+  "title": "Connect Twitch to YouTube Without Code (2026 Guide)",
+  "summary": "Set up Twitch to YouTube automation in minutes using Activepieces. Build a complete workflow without writing any code.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can I send Twitch clips to YouTube automatically?\n\n\nYes, as long as something can notice a new clip and something can upload the file. If your automation tool has no Twitch trigger for new clips, run a scheduled workflow that asks Twitch's clips endpoint for recent ones through an HTTP request.\n\n\nThen pass only unseen clip IDs to the next step, or you'll upload the same clip on every run.\n\n\nYou need no code on the common path of connecting Twitch and YouTube. Triggers and actions the apps already expose are configured with form fields.\n\n\nA plain HTTP request step covers a gap with a URL, a header and a body. You only write code if you want to reshape data between steps, and even then a small mapping is usually enough.\n\n\n### Can you upload stream recordings to YouTube?\n\n\nOnly if its YouTube step lists a video upload action, so check the action list before you build around it. If it doesn't, call YouTube's upload endpoint from an HTTP request step with your authorised credentials.\n\n\nHarder still is the file itself: Twitch's API describes a recording and links to its page, but doesn't hand you a clean file to forward. You need a source for the video file before any upload step can work.\n\n\nNothing is charged for calling the Twitch and YouTube APIs, but the automation tool's plan and your own hosting may cost you. YouTube also enforces a daily quota on API use, and uploads consume far more of it than reads.\n\n\nA workflow that uploads every clip from a busy channel will hit that ceiling, so filter to the clips worth publishing.\n\n\n### Can I self-host the workflow?\n\n\nYes, if the tool you choose is open source or ships a self-hosted edition. The catch is reachability.\n\n\nBecause Twitch delivers event notifications to an HTTPS address, a self-hosted instance needs a public URL with a valid certificate, or it will never receive them.\n\n\nIf it sits behind a home router, either expose it properly or fall back to scheduled polling, which needs no inbound connection.\n\n\nAlmost always, a trigger that doesn't fire comes down to one of three things. The workflow isn't published, the Twitch authorisation lapsed, or the event subscription never registered because the callback address was unreachable. Check those in that order before rebuilding anything.",
+  "published_at": "2026-12-16T10:32:47+00:00",
+  "first_seen_at": "2026-12-16T13:01:33.519074+00:00",
+  "content_hash": "sha256:b2c915fc2465dd3390421959264aa1a7701b8bab0cf3e76a70740ea0dda83b7b"
+}
