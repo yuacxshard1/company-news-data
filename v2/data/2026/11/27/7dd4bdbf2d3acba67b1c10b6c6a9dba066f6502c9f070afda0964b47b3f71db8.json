@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "7dd4bdbf2d3acba67b1c10b6c6a9dba066f6502c9f070afda0964b47b3f71db8",
+  "company_key": "yc-windmill",
+  "company_name": "Windmill",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.windmill.dev/changelog/two-factor-authentication",
+  "canonical_url": "https://www.windmill.dev/changelog/two-factor-authentication",
+  "title": "Two-factor authentication for password logins",
+  "summary": "Users who log in with an email and password can require a code from an authenticator app, set up from their user settings. SSO and SAML logins leave the second factor to the identity provider.",
+  "body_markdown": "### [Two-factor authentication for password logins](https://www.windmill.dev/changelog/two-factor-authentication)\n\n\nSecurity\n\n\n[v1.887.0](https://github.com/windmill-labs/windmill/releases/tag/v1.887.0)\n\n\n[Docs](https://www.windmill.dev/docs/core_concepts/authentication#two-factor-authentication)\n\n\nUsers who log in with an email and password can require a code from an authenticator app, set up from their user settings. SSO and SAML logins leave the second factor to the identity provider.\n\n\n#### New features\n\n\n- Set up from Two-factor authentication in user settings, by confirming your password and scanning a QR code.\n- A password login then also asks for a code from the authenticator app, or one of the single-use recovery codes shown at setup.\n- A superadmin can remove the second factor of a user who lost their authenticator, from global users in instance settings.\n- One user per instance on the Community Edition, no limit on Enterprise Edition.",
+  "published_at": "2026-11-27T00:00:00+00:00",
+  "first_seen_at": "2026-12-16T19:36:10.710625+00:00",
+  "content_hash": "sha256:48222b8f8da3d712a81a891991732927931a2bcb3c859eeae51e52891324d83a"
+}

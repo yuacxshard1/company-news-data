@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "137cb1879585d5b45696896d4f42704b3fd6127a5046ea0bc175fea3548ecb81",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/greenhouse-gmail-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/greenhouse-gmail-integration-how-to-set-it-up-2026",
+  "title": "Greenhouse Gmail Integration: How to Set It Up (2026)",
+  "summary": "Greenhouse Gmail integration with Activepieces connects recruitment events to email actions. Automate emails when applications arrive or hires are made.",
+  "body_markdown": "## Frequently asked questions\n\n\nOnce you copy a working workflow, a few questions come up that the build steps don't settle.\n\n\nDoes Greenhouse have a native Gmail integration? Partly. Greenhouse can sync a recruiter's mailbox so messages sent and received are logged against the candidate.\n\n\n**It has no trigger-to-action link** that sends a Gmail message when a Greenhouse event fires. That's why you build the workflow yourself. Check your Greenhouse integrations page, since available options can vary by plan.\n\n\n### Can I send from a shared recruiting address in Gmail?\n\n\nYes, as long as the Google account your workflow connects to is allowed to send as that address.\n\n\nEither connect the shared mailbox's own account, or add the shared address as a \"send as\" alias on the connected account and set it as the From address in the Gmail action.\n\n\nTest with a real send, because a misconfigured alias often falls back to the account's primary address without warning.\n\n\nIf a workflow emails every applicant for a busy job, it can hit the daily cap on how many messages an account can send, and the cap differs between free and Workspace accounts.\n\n\nCheck Google's current limits against your hiring volume. If you're near them, route bulk sends through a different sender.\n\n\n### What if the Greenhouse event I need isn't a listed trigger?\n\n\nUse a webhook. Greenhouse can post events to any URL you give it, and its webhook events are grouped by candidate, application and job activity.\n\n\nAdd a webhook trigger to your workflow, paste its URL into Greenhouse's webhook settings, and pick the event. Send a real event, then map the fields from the payload it actually delivers.\n\n\nFor data a webhook doesn't carry, add an HTTP request step that calls Greenhouse's API.\n\n\nDo you need to write code to connect Greenhouse and Gmail? Not for the common case. Listed triggers and the Gmail send action are configured through forms and field mapping.\n\n\nCode only comes in when you want to reshape a webhook payload or build an HTTP request, and even then it's usually a short expression rather than a program.\n\n\n### Can I self-host this workflow to keep candidate data in-house?\n\n\nYes, if the automation tool you chose has a self-hosted edition. That keeps credentials, run history and payloads on your own infrastructure.\n\n\nIt doesn't keep the data inside your walls entirely, because Greenhouse and Gmail are still hosted services and the email still passes through Google. Self-hosting narrows who else stores candidate data; it doesn't remove Google from the path.",
+  "published_at": "2026-12-16T14:54:09+00:00",
+  "first_seen_at": "2026-12-16T19:51:11.636914+00:00",
+  "content_hash": "sha256:07c14ceb85ead32ac063cc9a6741bc55514c85d554d35d45abd33e9c74198fdf"
+}

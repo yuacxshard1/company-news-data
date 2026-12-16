@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e70f2ff7dafe5acad90da6975dfee680d238f7c890c777b250030e6c8d0f33b8",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/pagerduty-microsoft-teams-integration-steps-for-2026",
+  "canonical_url": "https://www.activepieces.com/blog/pagerduty-microsoft-teams-integration-steps-for-2026",
+  "title": "PagerDuty Microsoft Teams Integration Steps for 2026",
+  "summary": "PagerDuty Microsoft Teams integration allows your team to receive real-time incident notifications directly within your existing collaboration channels.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Does PagerDuty have a built-in Microsoft Teams integration?\n\n\nYes, PagerDuty publishes its own Microsoft Teams app, and it's worth trying first. If it already delivers every alert to the right channel, you have no gap to close.\n\n\nThe workflow in this article is for when that app doesn't cover your routing, such as a particular channel, message layout, or filter.\n\n\n### Can I acknowledge or resolve a PagerDuty incident from Teams?\n\n\nYes, if you use PagerDuty's native Teams app, which lets responders act on incidents from the conversation. The workflow built here only posts the alert. Acknowledging stays in PagerDuty unless your automation tool's PagerDuty connector offers an acknowledge or resolve action.\n\n\nCheck its action list before promising your team this, because a button that appears to work but doesn't is worse than no button.\n\n\n### Do I need to write code to connect PagerDuty and Microsoft Teams?\n\n\nNo. The steps use a PagerDuty trigger and a Teams action chosen from each connector's menu, with fields mapped by selection.\n\n\nYou'll still make decisions, such as which events start the flow, which channel receives the message, and which fields it carries. Those are configuration choices, and the test run from the previous section shows whether you made them correctly.\n\n\n### Can I self-host the workflow so alert data stays on my servers?\n\n\nIt depends on the automation tool. Some can run on your own infrastructure and some are hosted only, so check this before you commit.\n\n\nSelf-hosting keeps the workflow engine and its run history on your servers. PagerDuty and Teams are still cloud services, so the alert content still travels between them and your tool.\n\n\nIf your concern is where the engine and its logs live, self-hosting answers it. If it's that alert text must never leave your network, it doesn't.\n\n\n### How do I know the integration is still working?\n\n\nYou'll know only if you check, because a silent failure looks exactly like a quiet night. Send a test incident on a regular schedule and confirm it lands once, in the right channel, with every field filled.\n\n\nTurn on failure notifications in your automation tool, and send them somewhere other than the Teams channel the workflow feeds. Otherwise the same break that stops the alerts also hides the warning about it.",
+  "published_at": "2026-12-16T17:18:16+00:00",
+  "first_seen_at": "2026-12-16T19:51:11.636914+00:00",
+  "content_hash": "sha256:a9388248748768ce4913d9d9f1e1ad8524d7390fab8331bd2383409df1035591"
+}

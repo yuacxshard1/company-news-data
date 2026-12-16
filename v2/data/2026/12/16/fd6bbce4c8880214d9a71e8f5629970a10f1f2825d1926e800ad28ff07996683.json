@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "fd6bbce4c8880214d9a71e8f5629970a10f1f2825d1926e800ad28ff07996683",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/bigcommerce-xero-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/bigcommerce-xero-integration-how-to-set-it-up-2026",
+  "title": "BigCommerce Xero Integration: How to Set It Up (2026)",
+  "summary": "A BigCommerce Xero integration converts store events into accounting entries, so paid orders become invoices and refunds become credit notes.",
+  "body_markdown": "## Frequently asked questions\n\n\nDoes BigCommerce have a built-in Xero connection? No. **BigCommerce doesn't ship its own Xero connector** , so the link comes from a third-party app or from a workflow like the one in this article.\n\n\nThe practical difference is control: a marketplace app decides which orders become invoices and how, while your own workflow lets you change the mapping when your accounting rules change.\n\n\n### Can I sync historical orders into Xero?\n\n\nYes, but not with the order trigger. That trigger reacts to new events, so it never sees orders placed before you switched it on.\n\n\nFor a backfill, build a separate one-off flow that calls BigCommerce's orders endpoint through an HTTP request step, loops over the results, and feeds each order into the same Xero action.\n\n\nCheck each order number against Xero first, or you'll create duplicate invoices for anything already entered by hand.\n\n\n### Can I self-host the workflow so order data stays on my servers?\n\n\nThat depends on the automation tool, and some can be run on your own infrastructure. Self-hosting keeps the workflow engine and its run logs under your control, but it doesn't take BigCommerce or Xero out of the path.\n\n\nOrder data still travels from one cloud service to the other through your server, so the gain is where the logs and credentials live, not an isolated data flow.\n\n\n### What happens if Xero is down when an order arrives?\n\n\nWhen Xero is down, the step that calls it fails, and the run's recorded as failed instead of vanishing. BigCommerce's side's more forgiving: it retries webhook deliveries that fail, for a limited window, so a short Xero outage rarely costs you an order.\n\n\nA long one can, so check the run history after any known outage and re-run failed runs by hand.\n\n\nKeep an eye on webhooks BigCommerce has stopped sending to after repeated failures, since those won't recover on their own.\n\n\n### Do I need to code to connect BigCommerce and Xero?\n\n\nNot for the main path. The order trigger and the Xero invoice action are configured through forms, and field mapping's point-and-click.\n\n\nYou'll want light technical comfort for the gaps. When a trigger or action you need isn't offered, a webhook trigger or a custom API call step lets you reach the endpoint directly.\n\n\nThat means reading a vendor's API reference and pasting in a JSON body, not writing an application.",
+  "published_at": "2026-12-16T16:06:34+00:00",
+  "first_seen_at": "2026-12-16T19:51:11.636914+00:00",
+  "content_hash": "sha256:36eaa7b1a368390ca00eea16704b57c1e3773b35f5a70e7a8f3ba54d85b81a03"
+}

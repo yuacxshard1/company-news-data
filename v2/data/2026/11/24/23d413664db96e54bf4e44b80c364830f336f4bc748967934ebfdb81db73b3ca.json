@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "23d413664db96e54bf4e44b80c364830f336f4bc748967934ebfdb81db73b3ca",
+  "company_key": "yc-windmill",
+  "company_name": "Windmill",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.windmill.dev/changelog/rerun-failed-iterations",
+  "canonical_url": "https://www.windmill.dev/changelog/rerun-failed-iterations",
+  "title": "Rerun only the failed iterations of a parallel loop",
+  "summary": "Restarting a flow at a parallel for-loop or branch-all can rerun only the iterations (branches) that failed, keeping the results of the ones that succeeded. Select the loop, or any step inside it, then pick \"Failed only\" or \"All\" in the restart menu.",
+  "body_markdown": "### [Rerun only the failed iterations of a parallel loop](https://www.windmill.dev/changelog/rerun-failed-iterations)\n\n\nFlow editor\n\n\n[v1.884.0](https://github.com/windmill-labs/windmill/releases/tag/v1.884.0)\n\n\n[Docs](https://www.windmill.dev/docs/flows/test_flows#restart-from-step-iteration-or-branch)\n\n\nRestarting a flow at a parallel for-loop or branch-all can rerun only the iterations (branches) that failed, keeping the results of the ones that succeeded. Select the loop, or any step inside it, then pick \"Failed only\" or \"All\" in the restart menu.\n\n\n#### New features\n\n\n- Each failed iteration reruns in its original position, on the item it originally ran on.\n- Turn on \"From the failed step\" to resume each failed iteration at the step where it failed instead of its first step.\n- On Enterprise Edition, the same rerun is available from the run page, and from the API and the CLI with the \\`failed_only\\` and \\`from_failed_step\\` restart parameters (\\`wmill job restart <job_id> --step <step_id> --failed-only --from-failed-step\\`).",
+  "published_at": "2026-11-24T00:00:00+00:00",
+  "first_seen_at": "2026-12-16T19:36:10.710625+00:00",
+  "content_hash": "sha256:4ab3ebce1365662fc6b2d6b91258baa78a7a5f85f0c816551475377201eab60a"
+}

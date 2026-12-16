@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "59cb69244d4cac8ff7bd919adae1cfe074af1700eae62e047356a545091dddd6",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+  "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+  "summary": "Discover more about what's new at AWS with AWS Quick extends trusted identity propagation to IAM-federated users",
+  "body_markdown": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and AWS CloudTrail records which user made it. For data governed by AWS Lake Formation, permissions defined in Lake Formation, including table- and column-level access, are enforced for that user rather than relying only on a shared execution role. Customers can extend their existing data governance to analytics and AI experiences while retaining their IAM federation setup. This expands the existing support in Quick through IAM Identity Center to IAM-federated accounts.\n\n\nTo get started, administrators configure trusted identity propagation on their IAM SAML provider, then turn it on in Quick for each data source or knowledge base that needs per-user access. For Athena and Redshift, administrators also grant Quick access to those services and assign users the required permissions in Lake Formation. For Athena, they configure a customer-managed engine version 3 workgroup for trusted identity propagation. For provisioned Redshift, they configure a Lake Formation external schema or catalog mount to use the user's session identity, and grant the required SQL permissions separately. This configuration covers same-account data access.\n\n\nTrusted identity propagation for IAM-federated users is available for customers with AWS Quick Essential, Professional, and Enterprise plans using IAM and IdC, in all[AWS Regions where AWS Quick is available](https://docs.aws.amazon.com/quick/latest/userguide/regions.html) .\n\n\nFor steps to get started, see[Trusted identity propagation in AWS Quick](https://docs.aws.amazon.com/quick/latest/userguide/trusted-identity-propagation.html) . To learn more about knowledge bases, see[Bring your own Amazon Bedrock managed knowledge base](https://docs.aws.amazon.com/quick/latest/userguide/quick-byo-bedrock-kb.html) .",
+  "published_at": "2026-12-15T18:52:00+00:00",
+  "first_seen_at": "2026-12-16T19:52:43.990987+00:00",
+  "content_hash": "sha256:b99832717748b142e819ebdc477f79bc949a205b33d259b3fe6f69502cd01b05"
+}

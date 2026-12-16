@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "1ff57bd52427280df3cac5c4d2389d9dd55c1304b8c35740465cd24cf54b74ea",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/greenhouse-to-google-sheets-integration-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/greenhouse-to-google-sheets-integration-without-code",
+  "title": "Greenhouse to Google Sheets Integration Without Code",
+  "summary": "Greenhouse Google Sheets integration links hiring events to spreadsheets with no code, using workflow tools like Activepieces. Setup takes under an hour.",
+  "body_markdown": "## Frequently asked questions\n\n\nCan Greenhouse send data to Google Sheets without code? Yes: a no-code automation platform can watch a Greenhouse event and add a row to a sheet using only form fields and dropdowns.\n\n\nYou pick the event, map its fields to columns, and test. Nothing in that path asks you to write a script, which is why the whole setup fits in an hour.\n\n\nDoes Greenhouse have a built-in Google Sheets integration? The route this article uses is a connector on an automation platform, not a feature inside Greenhouse itself. That matters because the connector, not Greenhouse, decides which events you can pick from.\n\n\nCheck the trigger list on your platform before you design the sheet, since the events on offer shape which rows you can ever collect.\n\n\n### Can I write changes from Google Sheets back into Greenhouse?\n\n\nYes, but only for what Greenhouse's API lets you change, and it needs an HTTP request step rather than a ready-made action.\n\n\nThe pattern is a Sheets trigger on a changed row, followed by a request to Greenhouse's Harvest API using an API key you create.\n\n\nBecause this edits live candidate records, test it on a single dummy row first. **A wrong column mapping will overwrite real data without warning.**\n\n\n### What do I do if the connector lacks the trigger I need?\n\n\nUse a webhook. Greenhouse can send an HTTP message to a URL whenever a chosen event happens, and your automation platform can supply that URL as a catch step.\n\n\nWhen the message arrives as raw fields, you map them to sheet columns just as you would with a connector trigger. If the event you need isn't offered by the connector, the webhook route covers it, and the rest of the flow stays the same.\n\n\n### Is candidate data in Google Sheets a privacy risk?\n\n\nIt can be, because a sheet is easier to share by accident than an applicant tracking system is. Names, contact details, and interview notes in a spreadsheet follow the sheet's sharing settings, not Greenhouse's permissions. Reduce the exposure in three ways:\n\n\n1. Send only the columns your reporting needs, and leave out free-text notes and anything sensitive.\n2. Restrict the sheet to named people instead of anyone with the link.\n3. Delete or anonymise rows when your retention policy says to.\n\n\nYour own data-protection obligations depend on where your candidates live, so confirm the details with whoever handles that for your company.",
+  "published_at": "2026-12-16T15:07:52+00:00",
+  "first_seen_at": "2026-12-16T19:51:11.636914+00:00",
+  "content_hash": "sha256:b6bd330595e8237ba206cb2e4138bffbd96ea0f4fc779cda532ec761d986301a"
+}
