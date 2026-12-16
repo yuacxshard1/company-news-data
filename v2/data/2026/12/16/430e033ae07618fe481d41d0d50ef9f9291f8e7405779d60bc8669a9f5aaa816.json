@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "430e033ae07618fe481d41d0d50ef9f9291f8e7405779d60bc8669a9f5aaa816",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-set-up-zoom-webhooks-and-test-the-endpoint",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-set-up-zoom-webhooks-and-test-the-endpoint",
+  "title": "How to Set Up Zoom Webhooks and Test the Endpoint",
+  "summary": "A Zoom webhook sends HTTP POST requests to your URL when events occur. Set up yours through a Marketplace app's Event Subscription settings.",
+  "body_markdown": "## Frequently asked questions\n\n\nIs a Zoom webhook free on every plan? Mostly yes: setting up the app and subscribing to events doesn't depend on a paid plan, but which events actually fire does.\n\n\nA recording-completed event, for example, needs cloud recording, which is a paid feature, so a free account will never produce it. Check the event you need against your plan before debugging the endpoint.\n\n\n### Can I test a Zoom webhook on localhost?\n\n\nNot directly, because Zoom must reach your endpoint over public HTTPS. Run a tunnelling tool such as ngrok or Cloudflare Tunnel, which gives your local server a public address, and paste that address into the app's event subscription.\n\n\nZoom will send its validation challenge to it immediately, so your receiver must already be running and answering correctly.\n\n\nWhen a free tunnel restarts, its address often changes. The old URL in your Marketplace app is then dead, so update it and validate again rather than assuming your code broke.\n\n\n### Do Zoom webhooks work for meetings I do not host?\n\n\nGenerally no. Events are delivered for the account that owns or authorizes the app, so you receive them for meetings hosted by users in that account. Joining someone else's meeting as a guest doesn't send your app that meeting's events.\n\n\nIf you need events from other people's meetings, those hosts or their account admins have to install and authorize your app. Decide this before building, because no endpoint fix will make a missing authorization produce events.\n\n\n### How do I send Zoom events to Slack or a spreadsheet?\n\n\nKeep the receiver's job small: verify the request, return success straight away, then pass the payload on. Slack accepts a message through an incoming webhook URL, which is a private address you post JSON to.\n\n\nA spreadsheet can be filled by a small script or automation step that appends one row per event.\n\n\nDo the forwarding after you've answered Zoom, or in a background queue. If the Slack or spreadsheet call is slow or fails while Zoom is waiting, Zoom sees a failed delivery and may retry.\n\n\nThose retries then produce duplicate messages or rows, so store each event's identifier and skip any you've already handled.",
+  "published_at": "2026-12-16T06:35:59+00:00",
+  "first_seen_at": "2026-12-16T09:58:33.259184+00:00",
+  "content_hash": "sha256:e926c87dc3852c92e5efafb7620c326b444f7fba27a8c7b9406fb1dd244e28cd"
+}

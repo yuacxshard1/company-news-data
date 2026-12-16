@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d4daebd72ae5b43f0ad8f9cc1ad585d9838cfc328d327e4752c79646935ed8d0",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-connect-snowflake-to-google-sheets-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-connect-snowflake-to-google-sheets-without-code",
+  "title": "How to Connect Snowflake to Google Sheets Without Code",
+  "summary": "Snowflake to Google Sheets connections let you automatically sync table rows into spreadsheets using no-code platforms like Activepieces.",
+  "body_markdown": "## Build your first Snowflake sheet workflow\n\n\nPick the report someone on your team rebuilds by hand every week. That one already has a known output, a known reader and a person who'll notice if it's wrong. Build only that flow, on a small warehouse, and leave the other ideas for later.\n\n\nWhen teams automate between the two apps, three cases are common.\n\n\nThey're a weekly sales or signups summary that a manager reads in Sheets, a list of accounts to follow up that a sales rep works through, and a finance table that gets checked line by line.\n\n\nAll three have the same shape: a query returns rows, and a sheet receives them.\n\n\nIf your report needs a pivot, a chart and three tabs of formatting, send the raw rows to one tab and let the existing formulas do the rest.\n\n\nSettle these before you open the builder, because most first attempts stall on access, not on the workflow:\n\n\n- the report you currently rebuild by hand, with the exact query behind it\n- a Snowflake role that can read the tables in that query, plus use of a small warehouse\n- the receiving Google Sheet and the tab the rows will land in\n- a one-row test, meaning the query limited to a single row so you can check the columns arrive in the right cells\n- the schedule, chosen after the test passes\n\n\nGet the role right first: if it can't see a table, the Snowflake step fails, and a small warehouse keeps the cost of a mistaken query low while you test. Writing to a named tab means a rename later won't quietly break the flow.\n\n\nOnce the one-row test lands correctly, widen the query to the full report, then switch on the schedule.\n\n\nIf your team prefers other no-code automation services, such as Zapier and Make, both also have Snowflake and Google Sheets steps, so the same pattern works there.\n\n\nGoogle's Apps Script, the scripting layer built into Sheets, can reach Snowflake too, but it means writing and maintaining code, which defeats the purpose for a non-technical owner.\n\n\nActivepieces puts the query step, the sheet step and a schedule in one visible flow, and its MIT-licensed core can run on your own infrastructure.\n\n\nIt fits when you want that flow open to the people who own the report, and when you may want to host it yourself.\n\n\nIf your team already has a tool that does the same job, use that instead. The pattern matters more than the product.\n\n\nOpen Activepieces, add the Snowflake step with your one-row query, connect the Google Sheets step to your tab, and run the test.\n\n\n> The pattern matters more than the product.",
+  "published_at": "2026-12-16T07:26:18+00:00",
+  "first_seen_at": "2026-12-16T09:58:33.259184+00:00",
+  "content_hash": "sha256:5a5a4f26704ba1058f423860ff322628aea27c45029004941db29ea62a66eaed"
+}

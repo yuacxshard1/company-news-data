@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "95995d9b7548b40ecb2ce5a15f35eb8765755a7b29e27eb6d03bb3fabc22b5fa",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/what-are-the-limits-of-greenhouse-automation",
+  "canonical_url": "https://www.activepieces.com/blog/what-are-the-limits-of-greenhouse-automation",
+  "title": "What Are the Limits of Greenhouse Automation?",
+  "summary": "Greenhouse automation within the ATS moves candidates and sends emails, but each layer operates within constraints that affect what you can configure.",
+  "body_markdown": "## Frequently asked questions\n\n\nThe plan above leaves a few practical questions open, and these are the ones readers ask most.\n\n\nDoes Greenhouse automation require a specific plan? Some of it does, because access to the API and to certain automation features depends on your plan and contract.\n\n\nAsk your Greenhouse account team which features you have before you design around them, since a workflow built on a feature you can't enable is wasted work.\n\n\nCan Greenhouse auto-reject candidates? Yes, through its own settings, which can reject applicants automatically when they meet rules you define, such as a disqualifying answer to a required question.\n\n\nStart there before writing code. Rules in settings need no hosting and no monitoring, and they show up in the candidate's history.\n\n\nIs the Harvest API free to use? Greenhouse doesn't, as far as we know, charge per call, but access is tied to your plan and an administrator must create the key.\n\n\nConfirm the terms in your contract. Even without a fee, rate limits still apply, so budget requests rather than assuming unlimited volume.\n\n\n### How do I know if my Greenhouse webhook is failing?\n\n\nYou usually won't be told, so build your own detection. Log every delivery on your receiving end, return a success response quickly and do the heavy work afterward.\n\n\nSet an alert for when expected events stop arriving. A silent endpoint looks identical to a quiet hiring week, so the alert on silence is what catches the failure.\n\n\nKeep enough in your logs to rebuild a missed event from the Harvest API.\n\n\nCan AI features in Greenhouse replace workflow automation? No. AI features help with tasks inside the product, such as drafting or summarizing, but they don't route data between systems or enforce your process steps.\n\n\nUse them to save recruiter time and use settings, webhooks or the API for the handoffs that must happen the same way every time.",
+  "published_at": "2026-12-16T05:26:07+00:00",
+  "first_seen_at": "2026-12-16T09:58:33.259184+00:00",
+  "content_hash": "sha256:c67fd154f1b062c31b0fe23feed56b6e69d79cc0c4b2d9fdc128d47b0ff0a1e5"
+}

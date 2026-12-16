@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c9322fb193604b5477c40dc2dc21e0f5c0b3e6e1763855e3152d5d8e7a60642d",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/slack-youtube-integration-how-to-set-it-up-in-2026",
+  "canonical_url": "https://www.activepieces.com/blog/slack-youtube-integration-how-to-set-it-up-in-2026",
+  "title": "Slack YouTube Integration: How to Set It Up in 2026",
+  "summary": "Slack YouTube integration automates tasks between the apps through triggers and actions. Configure automation rules using tools like Activepieces.",
+  "body_markdown": "## Frequently asked questions\n\n\nCan I connect Slack and YouTube without code? Yes. Both apps expose triggers and actions in no-code builders, so a new-video trigger can post to a Slack channel using only form fields and dropdowns.\n\n\nCode only enters when you need something the apps don't expose, and there an HTTP request step usually covers the gap.\n\n\nDoes the integration work with private Slack channels? Yes, but only after the Slack app or bot has been invited to the channel.\n\n\nSlack bots can't post to a private channel they aren't a member of, so a \"channel not found\" error is almost always a missing invite rather than a broken connection.\n\n\nAdd the app from the channel's settings, then rerun the test.\n\n\n### How often does the YouTube trigger check for new videos?\n\n\nIt checks on a polling schedule, not instantly, and the interval depends on your builder and plan. A new upload can therefore reach Slack some minutes late, so don't use this setup for anything where a delay matters.\n\n\nLook at the trigger's settings or your plan's limits for the exact interval.\n\n\nBecause each check also draws on your YouTube API quota, a tighter schedule uses it up faster.\n\n\n### Is it free to connect Slack and YouTube?\n\n\nOften, at small scale. Slack's free workspaces allow apps within their limits, and the YouTube Data API gives each project a daily quota at no charge.\n\n\nExpect the cost to come from the builder: free tiers cap how many runs or steps you get each month, so a busy channel can push you onto a paid plan. Check your builder's current pricing before you commit.\n\n\nCan I self-host a Slack and YouTube integration? Only if the builder itself can be self-hosted. Open-source builders can run on your own server, while hosted-only products can't.\n\n\nSelf-hosting doesn't remove Slack's permission model or YouTube's quota, since both are enforced on the vendors' side. You'll still create your own Slack app and Google Cloud project, and that's where the limits apply.",
+  "published_at": "2026-12-16T08:24:21+00:00",
+  "first_seen_at": "2026-12-16T09:58:33.259184+00:00",
+  "content_hash": "sha256:daedddfd7383c4d877bfe7b7f25169cc0e22883eb6a9cd669bbabf5d304a3952"
+}

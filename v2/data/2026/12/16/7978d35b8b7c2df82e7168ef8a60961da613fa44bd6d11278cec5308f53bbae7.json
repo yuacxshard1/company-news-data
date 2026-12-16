@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "7978d35b8b7c2df82e7168ef8a60961da613fa44bd6d11278cec5308f53bbae7",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/twitch-slack-integration-setup-without-code-2026",
+  "canonical_url": "https://www.activepieces.com/blog/twitch-slack-integration-setup-without-code-2026",
+  "title": "Twitch Slack Integration: Setup Without Code (2026)",
+  "summary": "Twitch Slack integration automates notifications without code using Activepieces. Build your workflow in 20 minutes and verify it works.",
+  "body_markdown": "## Twitch to Slack workflow stages\n\n\nFrom an empty canvas to a Slack message, there are four stages, and each one leaves you with something you can check before you move on.\n\n\n### Stage 1: Create the workflow and add the Twitch trigger\n\n\nCreate a new workflow and name it for what it does, such as \"Stream live to Slack\". In the chat, describe the flow in one sentence: when my channel goes live, post the title and a link in a Slack channel.\n\n\nYou don't hire for this, you describe it: the chat publishes a Twitch stream-online trigger feeding a Slack message action, the flow a builder would otherwise wire by hand.\n\n\nIt runs under the same RBAC, audit logs and run traces as any manually built flow, and anyone on the team can read the trace without a certification. If it can't find a Twitch trigger, ask for a webhook trigger instead.\n\n\nThen register a Twitch EventSub subscription for stream-online events with an HTTP request step, pointing it at the webhook's address. Twitch will send a verification challenge to that address before any events arrive, so the webhook must answer it.\n\n\n### Stage 2: Connect your Twitch account\n\n\nOpen the trigger and fill the required Connection field first. Choose to create a new connection, sign in to Twitch in the dialog that opens, and approve the permissions it asks for.\n\n\nThe selected trigger carries a yellow warning until its required Connection and Form fields are filled in, and Test Trigger and Use Mock Data buttons sit below them. When the warning clears and the connection shows as active, this stage is done.\n\n\n### Stage 3: Add the Slack action and map the fields\n\n\nAdd the Slack action that sends a message to a channel and connect your workspace the same way. Pick the destination channel, then click into the message text field to open the data picker.\n\n\nInsert the streamer name, the stream title and the channel link from the trigger's output, with plain text around them:\n\n\n> {streamer name} is live: {stream title} {channel link}\n\n\nIf the Slack integration lacks a field you need, an HTTP request step posting to a Slack incoming webhook covers it.\n\n\n### Stage 4: Test, publish and confirm the first message\n\n\nClick Test Trigger. If no stream is live, choose Use Mock Data so the Slack step still has values to send. Run the Slack step and check that the message appears in the right channel with the title and link filled in.\n\n\nThen click Publish, go live on Twitch, and open the Runs tab. A successful run with a message in Slack confirms the flow works with real events, not just sample data.",
+  "published_at": "2026-12-16T07:48:09+00:00",
+  "first_seen_at": "2026-12-16T09:58:33.259184+00:00",
+  "content_hash": "sha256:0b19e656c21be2bc6a66a63f7d5342ea02e1893292ffce25dc4191ec130a8a6d"
+}
