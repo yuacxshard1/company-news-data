@@ -591,16 +591,6 @@
       "title": "Claude Fable 5.2 vs GPT-6.3 Astra: We Tested Both on Real Documents"
     },
     {
-      "company_key": "yc-blixo",
-      "company_name": "Blixo",
-      "doc_id": "78146c471cdbf6bb22e05c71af2313f05f880dc9270070f8aba0c9e4b3c07d0c",
-      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
-      "published_at": "2026-12-12T17:30:07+00:00",
-      "source_kind": "html",
-      "summary": "Quick Summary The Short Version: Stripe Billing’s public documentation suggests it handles core billing mechanics: invoicing, payment collection, reminders, failed-payment emails, and configurable retries. Accounts receivable automation covers more ground. It decides whether an unpaid invoice needs another payment attempt, dunning, human outreach, payment matching, cash application, or ledger reconciliation. Your first decision is payment rail. Card payments and ACH debit are pull rails: your collection flow initiates the charge, and supported card failures can receive configured automated retries. ACH credits and wires are push rails: the customer sends the funds, so another Stripe-initiated attempt cannot resolve an unpaid invoice. A past-due card invoice may still be payment-recovery work; an unpaid transfer invoice deserves collections attention sooner. Verify retry settings and events in a demo rather than treating recovery as open-ended.",
-      "title": "Accounts Receivable Automation for Stripe Billing: Automate Collections, Payment Matching, Cash Application, Reconciliation"
-    },
-    {
       "company_key": "oak-valley-bancorp-ca-common-stock",
       "company_name": "Oak Valley Bancorp (CA)",
       "doc_id": "78d0f47113aa94af0d9464e19b4775f71356bbec87954765c8c00ca503d6aa0e",
@@ -1139,6 +1129,16 @@
       "source_kind": "html",
       "summary": "Enhanced conversions for leads matches CRM outcomes to Google Ads clicks. Learn the setup steps, consent rules, common errors and how to check data quality.",
       "title": "Enhanced conversions for leads: setup, consent and checks"
+    },
+    {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "eb7ad161e2f04de2005bee4ae232790b86f889de1762d6ea19c4cb38302d2a97",
+      "first_seen_at": "2026-12-15T13:55:23.233926+00:00",
+      "published_at": "2026-12-12T17:28:23+00:00",
+      "source_kind": "html",
+      "summary": "Quick Summary The Short Version: For accounts receivable automation, API integration can win on data freshness and error recovery when the vendor documents those capabilities. CSV wins on setup cost and availability. If your team wants to evaluate real-time reconciled revenue data, put Blixo on your evaluation list. Public documentation confirms Xero offers an API and documents idempotency behavior; this article does not establish the same details for other vendors.",
+      "title": "Accounts Receivable Automation: CSV vs API Integration for Sync, Errors, Maintenance"
     },
     {
       "company_key": "yc-smartasset",

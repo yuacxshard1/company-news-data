@@ -2831,6 +2831,16 @@
       "title": "Respiratory Risk Report"
     },
     {
+      "company_key": "yc-blixo",
+      "company_name": "Blixo",
+      "doc_id": "78146c471cdbf6bb22e05c71af2313f05f880dc9270070f8aba0c9e4b3c07d0c",
+      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
+      "published_at": "2026-12-11T17:28:23+00:00",
+      "source_kind": "html",
+      "summary": "Quick Summary The Short Version: Stripe Billing’s public documentation suggests it handles core billing mechanics: invoicing, payment collection, reminders, failed-payment emails, and configurable retries. Accounts receivable automation covers more ground. It decides whether an unpaid invoice needs another payment attempt, dunning, human outreach, payment matching, cash application, or ledger reconciliation. Your first decision is payment rail. Card payments and ACH debit are pull rails: your collection flow initiates the charge, and supported card failures can receive configured automated retries. ACH credits and wires are push rails: the customer sends the funds, so another Stripe-initiated attempt cannot resolve an unpaid invoice. A past-due card invoice may still be payment-recovery work; an unpaid transfer invoice deserves collections attention sooner. Verify retry settings and events in a demo rather than treating recovery as open-ended.",
+      "title": "Accounts Receivable Automation for Stripe Billing: Automate Collections, Payment Matching, Cash Application, Reconciliation"
+    },
+    {
       "company_key": "angel-studios-inc-class-a-common-stock",
       "company_name": "Angel Studios Inc.",
       "doc_id": "795432795c0d1cc8041fd40af87b2dda989645292e897366ff9dfb200935e5dc",
@@ -3299,16 +3309,6 @@
       "source_kind": "rss",
       "summary": "The post MetroWest Businesses Get State Grants appeared first on Kopin .",
       "title": "MetroWest Businesses Get State Grants"
-    },
-    {
-      "company_key": "yc-blixo",
-      "company_name": "Blixo",
-      "doc_id": "8d287ebee5d2f3e916f91afcd9b134ed57622c9b0dd6b1725f9dd131d0e2fed9",
-      "first_seen_at": "2026-12-14T23:26:22.857327+00:00",
-      "published_at": "2026-12-11T17:30:07+00:00",
-      "source_kind": "html",
-      "summary": "The Short Version Order-to-cash in Microsoft’s documented process model runs from sales orders through accounts receivable, credit and collections, and performance analysis. The ERP holds the records those stages depend on: customer master data, payment terms, credit limits, holds, aging balances, and the ledger itself. Dynamics 365 documentation lists risk scores, aging snapshots, collections activities, write-offs, interest, and fees as native receivables capabilities. Cash slows down at the handoff. Manual rekeying, separate trackers, remittance review, and exception handling that lives off-system all add days between an invoice going out and money landing. SaaS companies, agencies, consultancies, and B2B distributors feel it hardest once invoice volume or recurring billing grows, because each additional invoice multiplies the follow-up.",
-      "title": "ERP vs AR Automation: Where Each Fits in the Order-to-Cash Process"
     },
     {
       "company_key": "yc-aqua-voice",

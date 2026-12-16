@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f9e49cdc0bb68d0561394b54ad381113dc7f6865562f0827796590eaf8617328",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/bigquery-slack-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/bigquery-slack-integration-how-to-set-it-up-2026",
+  "title": "BigQuery Slack Integration: How to Set It Up (2026)",
+  "summary": "BigQuery Slack integration sends query results directly to Slack using Activepieces. Configure workflows to run queries, map columns, and post results.",
+  "body_markdown": "## Building one BigQuery to Slack workflow in Activepieces\n\n\nAdd the BigQuery trigger as the first step, and Activepieces opens its connection dialog. Sign in with a Google account that can read the dataset you want to watch.\n\n\nThe BigQuery and Slack steps are two of the **753 integrations counted in the open source monorepo** , whose core is MIT-licensed, so the code behind each step is public.\n\n\nThen fill in the trigger's project and dataset fields. If the account lacks access, this is where it fails, so fix permissions now rather than after publishing.\n\n\n### Stage 2: connect Slack and pick a channel\n\n\nAdd the Slack action that sends a message to a channel, one of the 29 actions in the Slack integration. The builder asks you to authorise your Slack workspace, then lists channels in the channel field.\n\n\nFor a private channel, invite the Activepieces app to it first, or the post will have nowhere to land.\n\n\nBefore you build, confirm the action name on the[Slack piece](https://www.activepieces.com/pieces/slack) , which lists every trigger and action it offers.\n\n\n### Stage 3: map the fields and test\n\n\nClick **Test step** on the BigQuery trigger. The builder loads sample output as JSON, and that sample is what you map from.\n\n\nIn the Slack message field, type your text and insert the output fields where the values belong, such as a row's name or a metric.\n\n\nTest the Slack step next, and a message should appear in the channel with real values in it.\n\n\nAdding a filter, a query step and a formatting step to this flow doesn't change what it costs.\n\n\nThe Activepieces pricing page lists 1 credit per flow run, any number of steps, while Zapier's pricing page bills per task and Make's bills per module, so on those platforms each extra step adds to the bill.\n\n\n### Stage 4: publish and check the first run\n\n\nPublish the flow, and it starts watching for the trigger event. The builder shows a run like the one below: a trigger, an action and an End node, with Run Details on the left listing each step's execution time and its input and output JSON.\n\n\nThough the example uses Google Calendar and Gmail, the layout is the one your BigQuery flow uses, and a failed run appears at the bottom with an **Edit Run** button.\n\n\nOnce BigQuery next produces new data, open that first run and compare the Slack message with the step's output. If the values match, the flow is done.",
+  "published_at": "2026-12-16T01:15:11+00:00",
+  "first_seen_at": "2026-12-16T04:06:51.672644+00:00",
+  "content_hash": "sha256:0d5e386e1377fb70586ad6725804bf524a79f902ea6233e40d8e3ae98a50a0b7"
+}
