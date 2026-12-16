@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "59c030ccebfb0b2b75f1b6c1c08afce2011e3695699f521979f4d11d52d9c4e3",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+  "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+  "summary": "Discover more about what's new at AWS with Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+  "body_markdown": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how many exports and imports have completed successfully, and how many failed.\n\n\nAmazon FSx for Lustre provides fully managed file systems built on Lustre, the world's most popular open-source high-performance file system. You can use the CompletedOperations and FailedOperations metrics alongside the existing AgeOfOldestQueuedMessage and RepositoryRenameOperations metrics to improve the observability of automatic export and import. For example, if AgeOfOldestQueuedMessage is rising for automatic export, you can check the corresponding CompletedOperations metric to confirm whether exports are actively progressing. You can also use FailedOperations to monitor the rate of errors in automatic export and import, and set up Amazon CloudWatch alarms to be notified when they occur.\n\n\nThese metrics are available at no additional cost for all FSx for Lustre file systems with automatic export or import enabled, in all AWS Regions where Amazon FSx for Lustre is available, excluding the Amazon Web Services China Regions. For complete regional availability, see the[AWS Region Table](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) . To learn more, see[Monitoring automatic export](https://docs.aws.amazon.com/fsx/latest/LustreGuide/autoexport-data-repo-dra.html#monitoring-autoexport) and[Monitoring automatic import](https://docs.aws.amazon.com/fsx/latest/LustreGuide/autoimport-data-repo-dra.html#monitoring-autoimport) in the[Amazon FSx for Lustre User Guide](https://docs.aws.amazon.com/fsx/latest/LustreGuide/what-is.html) .",
+  "published_at": "2026-12-15T08:00:00+00:00",
+  "first_seen_at": "2026-12-16T00:38:10.410278+00:00",
+  "content_hash": "sha256:97a4a326f4fd54b6b753bc712256bc7f569453258c33273a4cf7ee7abdb876dd"
+}

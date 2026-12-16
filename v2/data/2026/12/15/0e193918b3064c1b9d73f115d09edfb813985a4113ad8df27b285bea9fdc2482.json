@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "0e193918b3064c1b9d73f115d09edfb813985a4113ad8df27b285bea9fdc2482",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+  "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+  "summary": "Discover more about what's new at AWS with AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+  "body_markdown": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs.[AWS HealthOmics](https://aws.amazon.com/healthomics/) is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.\n\n\nData providers, research consortia, and sequencing partners often share large datasets in Requester Pays buckets, where the account that reads the data pays the request and data transfer charges. With this launch, HealthOmics now reads inputs directly from Requester Pays buckets, and you can now optionally enable Requester Pays when you start a run. Requester Pays is turned off by default and is set for each run, so you decide which runs can incur these charges. When data is read from a Requestor Pays bucket, standard S3 request and data transfer charges apply. There are no additional AWS HealthOmics charges to access a Requester Pays S3 bucket.\n\n\nS3 Requester Pays support for runs is now available in all AWS HealthOmics Regions: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Asia Pacific (Singapore, Seoul, Tokyo), and Israel (Tel Aviv). To learn more, visit the HealthOmics[S3 Requester Pays](https://docs.aws.amazon.com/omics/latest/dev/workflows-run-inputs.html#s3-run-input-requester-pays) documentation.",
+  "published_at": "2026-12-15T22:56:00+00:00",
+  "first_seen_at": "2026-12-16T00:38:10.410278+00:00",
+  "content_hash": "sha256:3baffb689d53098d316123709c8314546481bcf8468f9d2f0ce8cbd6280ed78c"
+}
