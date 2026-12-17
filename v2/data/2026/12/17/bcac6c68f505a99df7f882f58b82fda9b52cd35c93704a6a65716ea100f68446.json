@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "bcac6c68f505a99df7f882f58b82fda9b52cd35c93704a6a65716ea100f68446",
+  "company_key": "yc-reactwise",
+  "company_name": "ReactWise",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.reactwise.com/news/an-optimizer-cannot-add-a-solvent-it-was-never-given",
+  "canonical_url": "https://www.reactwise.com/news/an-optimizer-cannot-add-a-solvent-it-was-never-given",
+  "title": "An optimizer cannot add a solvent it was never given.",
+  "summary": "Read the latest news and updates from ReactWise about AI-driven chemistry and process optimization.",
+  "body_markdown": "An optimizer cannot add a solvent it was never given.\n\n\nA Bayesian optimizer searches the space you defined, and it is very good at that. It just has no mechanism for telling you the space was drawn wrong.\n\n\nIt respects constraints, so an impurity threshold stays a threshold rather than something traded away for yield. It balances exploring what it does not know against exploiting what works, so it does not settle into the first local optimum.\n\n\nAnd because the model is probabilistic, what comes out is not one best condition but a surface with uncertainty attached - a region you can operate in.\n\n\nWhat it cannot do is change the space.\n\n\nYou screen three solvents. The optimizer finds the best conditions in each one, ranks them, and tells you which of the three wins. What it cannot tell you is that all three are capped around 50%, and that a fourth solvent nobody put on the list gets you to 90%.\n\n\nThat solvent is not a worse option in the model. It does not exist in the model.\n\n\nThis is where a model reasoning over chemical descriptors does something the optimizer structurally cannot. Look at what has been screened, look at what else sits in that chemical space, propose a level that was never there.\n\n\nIt is a hypothesis, not a recommendation. A chemist accepts or rejects it, and the optimizer takes over again inside the new space.\n\n\nThat is how we treat hybrid optimization at @ReactWise. MemoryBO runs the optimization and gives you the operating window. Vera reasons about whether the window is in the right place. Neither does the other's job.\n\n\n‍",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "first_seen_at": "2026-12-16T07:54:59.432628+00:00",
+  "content_hash": "sha256:e94f962368b2f537119880774f87d9a0a1739fc012b4b4b7c49f256e1ee3e61a"
+}
