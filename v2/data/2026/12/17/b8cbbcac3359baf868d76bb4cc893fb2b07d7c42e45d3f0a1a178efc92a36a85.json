@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "b8cbbcac3359baf868d76bb4cc893fb2b07d7c42e45d3f0a1a178efc92a36a85",
+  "company_key": "yc-mezmo",
+  "company_name": "Mezmo",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.mezmo.com/newsroom/the-four-pillars-of-agentic-operations",
+  "canonical_url": "https://www.mezmo.com/newsroom/the-four-pillars-of-agentic-operations",
+  "title": "The Four Pillars of Agentic Operations",
+  "summary": "Mezmo's Andre Elizondo explains in Techstrong.ai why production agents need context, memory, governance, and a ledger before on-call teams can trust them.",
+  "body_markdown": "*As featured in Techstrong.ai, contributed by Andre Elizondo, Director of Innovation at Mezmo.*\n\n\nAI has made software development dramatically faster, but operations hasn't seen the same gains. Off-hours pages and incident rates are both climbing, and production work has requirements development doesn't: it's live, shared across teams, and has to be governed. In development, code is the output. In operations, code is how an action gets taken, so agents working in production have to be built for collaboration and control from the start.\n\n\nIn this article, Andre lays out four problems operators need to solve before agents can carry real weight in production. They're framed as problems, not as specific technologies:\n\n\n- **Context.** Give agents prepared, consistent context instead of raw telemetry, so they can investigate components in parallel and avoid chasing false leads.\n- **Memory.** Keep a central, curated record of resolved incidents, so agents don't repeat investigations and can reuse human-validated fixes when conditions match.\n- **Governance.** Enforce deterministic guardrails and scoped, default-deny access rather than relying on prompts. Clear rules are what could eventually allow low-risk changes to run unattended.\n- **Ledger.** Record incident context, investigation steps, and actions as an audit trail that humans and agents can both read, which matters for regulated industries and for teams losing hands-on familiarity with automated systems.\n\n\nOn-call doesn't go away in this model. The agent arrives with a diagnosis, and possibly a proposed fix, so the engineer can approve, escalate, or dig in, often from a phone.",
+  "published_at": null,
+  "first_seen_at": "2026-12-17T06:07:27.843841+00:00",
+  "content_hash": "sha256:b94489768f71eac2e91f34201ac619bb2c9fc031ed6a3dc01c2fadd11fe5c0e9"
+}
