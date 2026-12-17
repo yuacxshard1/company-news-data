@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "0ea98270d21dba0c2b5ea0f75eba200c42bcaadf751ebab67e32e8cee14fdcaa",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/microsoft-teams-gitlab-integration-setup-guide-for-2026",
+  "canonical_url": "https://www.activepieces.com/blog/microsoft-teams-gitlab-integration-setup-guide-for-2026",
+  "title": "Microsoft Teams GitLab Integration: Setup Guide for 2026",
+  "summary": "Microsoft teams gitlab integration streamlines developer workflows by delivering automated repository alerts directly into your chosen channel.",
+  "body_markdown": "## Frequently asked questions about Teams and GitLab?\n\n\nAs long as your automation engine can reach the GitLab API over your internal network or a VPN, connecting a self-hosted GitLab instance to Microsoft Teams is possible.\n\n\nThis ensures that you can meet strict data residency requirements without exposing your source code to the public internet to receive real-time updates.\n\n\nTo maintain this secure communication, a containerized deployment allows you to keep all webhook traffic within your private infrastructure.\n\n\nThe following diagram illustrates how a Docker Compose environment manages the flow of data from a private GitLab server to Microsoft Teams through a dedicated backend.\n\n\nHosting the intermediary service on your own hardware provides full control over the memory and processing power allocated to automation tasks. After deployment, you can apply logic to specific repository events.\n\n\nSelf-hosted instances are supported provided the automation server has network line-of-sight to your GitLab URL. This allows you to use GitLab Ultimate on-premises to trigger the same notification workflows as those on the cloud-hosted version.\n\n\nBy adding a conditional step after the GitLab trigger that checks the branch name in the webhook payload, you can handle branch filtering. This prevents your \"Production\" Teams channel from being cluttered with notifications for feature branches or experimental drafts.\n\n\nThe number of channels you can notify is limited only by the rate limits of the Microsoft Graph API, which governs how many requests a single app can make to Teams.\n\n\nThis means large organizations can scale their notifications across hundreds of project-specific channels without needing multiple separate integrations. The integration can access any CI/CD variables that GitLab includes in its outgoing webhook data. You can use these variables to include environment-specific details, such as a deployment URL or a build version, directly within the Teams message.",
+  "published_at": "2026-12-17T06:04:44+00:00",
+  "first_seen_at": "2026-12-17T08:54:46.101848+00:00",
+  "content_hash": "sha256:f7b2a317b3de78a80fbc8970f826bc12a6ea54e8735d4131cbe65c88531ce070"
+}
