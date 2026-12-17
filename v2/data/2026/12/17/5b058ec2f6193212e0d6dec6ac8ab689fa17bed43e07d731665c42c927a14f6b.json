@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "5b058ec2f6193212e0d6dec6ac8ab689fa17bed43e07d731665c42c927a14f6b",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+  "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+  "summary": "Discover more about what's new at AWS with AWS Lambda now supports layers with tag-based access control for all layer versions",
+  "body_markdown": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions.\n\n\nPreviously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-based policies. Now you can manage layer versions within a layer, and you can share or delete a layer and all of its layer versions in one operation. Layers support tags, so you can use tag-based policies to control access to a layer and its layer versions.\n\n\nLayers, layer tagging, and ABAC are available in all AWS Regions where AWS Lambda is available, at no additional charge.\n\n\nYou can manage and tag layers using the AWS Lambda console, AWS CLI, AWS SDKs, and AWS CloudFormation. Your existing layer versions and publishing workflows keep working with no changes. To use tag-based policies, create the layer first. To get started, visit[Creating and managing a layer](https://docs.aws.amazon.com/lambda/latest/dg/layers-resource.html) in the AWS Lambda Developer Guide.",
+  "published_at": "2026-12-17T08:00:00+00:00",
+  "first_seen_at": "2026-12-17T22:30:46.382006+00:00",
+  "content_hash": "sha256:ae74f6d960d10269d4f2b7b798708e6be067edc0aa97831ddaa030682b56748a"
+}

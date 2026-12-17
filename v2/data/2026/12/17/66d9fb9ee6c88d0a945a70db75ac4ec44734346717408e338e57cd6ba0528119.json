@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "66d9fb9ee6c88d0a945a70db75ac4ec44734346717408e338e57cd6ba0528119",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+  "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+  "summary": "Discover more about what's new at AWS with AWS WAF now detects Agentic Offensive Framework infrastructure",
+  "body_markdown": "Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. This rule group is built from Amazon threat intelligence, including[MadPot](https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/) . AWS updates these IP addresses as threat activity changes and helps protect customers from AI powered attacks.\n\n\nThreat actors use AOFs to automate reconnaissance, find vulnerabilities in web applications and APIs, and run attacks faster and at larger scale. With this update, AWSManagedIPReputationList rule now blocks requests from infrastructure tied to these frameworks, with no customer action needed. Because these frameworks switch source addresses when blocked, we recommend using the rule group together with the Anonymous IP list managed rule group, rate-based rules, and AWS WAF Bot Control.\n\n\nThis update complements AWS Network Firewall active threat defense, which[added](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks/) indicators for the same frameworks in December 2026, so you can block AOF infrastructure at both the network and application layers.\n\n\nThe Amazon IP reputation list is available at no additional charge beyond standard AWS WAF pricing. To get started, add the rule group to your protection pack (web ACL) in the AWS WAF console, or refer to the documentation. This feature is available in all AWS Regions where AWS WAF is available.",
+  "published_at": "2026-12-17T08:00:00+00:00",
+  "first_seen_at": "2026-12-17T22:30:46.382006+00:00",
+  "content_hash": "sha256:5fe80934ec1b687a57b7a087e7b9578a151b04a11aeba2c81285efb4b204cf31"
+}

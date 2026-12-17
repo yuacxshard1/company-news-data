@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "5ab9836544e22dbfb02c567cea5d7f1e1e233c7d2236e93ee10224d5a400adaf",
+  "company_key": "yc-opalite-health",
+  "company_name": "Opalite Health",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://opalitehealth.com/blog/safety-alerts-ai-interpretation",
+  "canonical_url": "https://opalitehealth.com/blog/safety-alerts-ai-interpretation",
+  "title": "Real-Time Alerts in AI Medical Interpretation",
+  "summary": "Learn how AI medical interpreter alerts flag language mismatches, clinical red flags, EHR prompts, and audio issues during interpreted visits.",
+  "body_markdown": "###\n\n\nA clinical red flag alert should fire when the conversation contains a symptom pattern, dosage conflict, or allergy mention that the clinician may not have caught, such as a patient describing chest tightness during a routine refill visit. Alerts that flag minor conversational hesitations or routine phrases burn clinician attention fast, so tier by severity and tune thresholds per site. Track dismissal rates; a rising rate is a sign the alerts are set too broadly.\n\n\n###\n\n\nSnapshot compares live conversation against chart data, including the patient's documented preferred language, active medications, and allergies, to surface mismatches and concerning patterns in real time. When Opalite launches from a patient chart through the Epic integration, that context is passed automatically; without EHR integration, Snapshot still flags mismatches and red flags from the conversation itself, but the prompts are less targeted. Session defaults run three hours, extendable to ten.\n\n\n###\n\n\nReal-time alerts during interpreted visits catch language mismatches, flagged dosages, and unclear audio while the clinician can still ask a follow-up question. Post-visit review tells you what went wrong after the patient has left, which is useful for identifying patterns but cannot change what happened during that encounter. For patients with limited English proficiency, where a dropped negation or swapped dose may go unnoticed until discharge, real-time alerts are more useful for in-visit repair because the clinician can still ask, repeat, or verify before the patient leaves.\n\n\n###\n\n\nTier every alert by severity so an emergency signal never looks identical to a routine language confirmation, and attach a specific next step to each one, such as \"confirm the dose with the patient\" or \"reselect the dialect.\" Research on drug safety alerts in prescribing systems found override rates between 49% and 96%, so track dismissal rates by alert tier and treat any rising rate as a configuration problem to fix, not a clinician behavior problem to manage.\n\n\n###\n\n\nOpalite gives clinicians instant access to 150+ languages and dialects plus Snapshot alerts during the visit; LanguageLine and similar human interpreter services provide a qualified person on the line without chart-aware prompting. Many hospitals run both: Opalite for everyday interpreted visits where speed and documentation matter, and a human interpreter for patient preference or specific organizational policy decisions. A contained pilot that tracks alert accuracy, dismissal rates, and time to connect a backup interpreter will tell you which setup fits your sites.",
+  "published_at": "2026-12-17T15:36:22.226+00:00",
+  "first_seen_at": "2026-12-17T20:45:27.740408+00:00",
+  "content_hash": "sha256:de8ea7496627070ca53407ae5faed2b34841e31be76bb002c2c2b81d5b06dc50"
+}
