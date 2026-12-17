@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "93a1eee2ee370aa144b35f28f4409fb25060304f7d49b2ace9931d53344c4635",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+  "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+  "summary": "Discover more about what's new at AWS with Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+  "body_markdown": "Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read replica. Separately, you can now restore a DB instance directly from an encrypted DB snapshot that another AWS account shared with you.\n\n\nPreviously, you could turn on storage encryption only when you created a DB instance, so changing it meant taking a snapshot, copying the snapshot with a new key, and restoring the copy. Now you pass KmsKeyId to RestoreDBInstanceFromDBSnapshot, RestoreDBInstanceToPointInTime, or CreateDBInstanceReadReplica to encrypt an unencrypted source or move an encrypted instance to a different KMS key. For minimal downtime, set TargetKmsKeyId in a blue/green deployment to build the green environment with the new key, then switch over.\n\n\nFor cross-account DB snapshot restores, you previously had to copy the shared encrypted snapshot into the target account and then restore the copy. You can now restore it directly in the target account, which removes the copy step, its storage cost, and the leftover snapshot, and shortens total restore time. The snapshot must be a manual snapshot encrypted with a customer managed key, and the source account must grant you access to that key.\n\n\nThese capabilities are available for all Amazon RDS database engines in all commercial AWS Regions and the AWS GovCloud (US) Regions. To get started, use the Amazon RDS console, AWS Command Line Interface (CLI), or AWS SDKs. To learn more, see[Encrypting Amazon RDS resources](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html#Overview.Encryption.Changing) and[Restoring from a DB snapshot](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_RestoreFromSnapshot.html) in the Amazon RDS User Guide.",
+  "published_at": "2026-12-16T16:30:00+00:00",
+  "first_seen_at": "2026-12-17T02:21:33.341226+00:00",
+  "content_hash": "sha256:e15caf7fbcdab8f2d12c51ed488a85c0192b34498dc3f13748f0cb390561651d"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "703008c7a0f6644847130e328524c9678fcb7d5986d4564ab9598dfab778c136",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
+  "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+  "summary": "Discover more about what's new at AWS with Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+  "body_markdown": "Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where their fleets are hosted.\n\n\nWhen WorkSpaces network optimization is enabled, users' streaming traffic enters the AWS global network at a location close to them and travels across it to the fleet's Region, instead of crossing the public internet the whole way. This will help in reducing lag and stuttering for users connecting across long distances. Along the way, traffic may be routed through other AWS Regions closer to users, including commercial and opt-in Regions that the customer hasn't affirmatively selected. In those Regions, it is processed in memory and no session content is stored.\n\n\nThe feature is off by default. Administrators can turn it on for each stack in the streaming experience settings. WorkSpaces network optimization is available in all commercial AWS Regions where WorkSpaces Applications is supported.\n\n\nTo get started, open the WorkSpaces Applications console and enable WorkSpaces network optimization in your stack's streaming experience settings. To learn more, visit the[Amazon WorkSpaces Applications documentation](https://docs.aws.amazon.com/appstream2/latest/developerguide/network-optimization.html) .",
+  "published_at": "2026-12-16T19:00:00+00:00",
+  "first_seen_at": "2026-12-17T02:21:33.341226+00:00",
+  "content_hash": "sha256:a9f969f19ae7015e98f394bfaffe937caf874b2d6838307c6fcd8c9b720fc307"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "151cbcb5416583c2247bdcf6584cf6235b2331b8a28967a5e7b5080cbd390032",
+  "company_key": "yc-versa",
+  "company_name": "Versa",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://versa.org/blog/events-api",
+  "canonical_url": "https://versa.org/blog/events-api",
+  "title": "The Events API: send Versa your bookings and we'll retrieve the receipts",
+  "summary": "Travel platforms can now post hotel bookings to Versa, update or cancel them as plans change, and have the folio retrieved from the hotel after checkout.",
+  "body_markdown": "Until now, Versa has learned about a hotel stay after the fact, from a card charge or an expense report. By then the guest has checked out, and the first the hotel hears from us is a request for a receipt for a stay it has already closed.\n\n\nToday we're releasing the Events API, which lets a travel platform tell us about a stay when it is booked. It is the basis of our partnerships with travel platforms: the platform posts each booking to Versa, and Versa retrieves the receipt, with nothing for the traveler to do.\n\n\n## How it works\n\n\n- **Post the booking.** Send an event with whatever you have: the property, the dates, the amount, the confirmation number, the guest. The more complete the booking, the better we can match it and retrieve the receipt.\n- **Update it when plans change.** Events are immutable, so a change of dates or a new rate is a new event that names the same booking, by your own booking ID or by ours.\n- **Cancel it if the trip is called off.** A canceled booking is taken out of the queue, which can avoid a charge for retrieving a receipt that will never exist.\n- **We retrieve the receipt.** After checkout, Versa requests the itemized folio from the hotel. When it is ready you can see it in your dashboard or receive it by webhook.\n\n\n## Built for platforms\n\n\nA travel platform books for many companies. Each event can carry handles, such as the customer's email address or a code you assign to each of your customers, which tell Versa whose booking it is so the receipt reaches the right company's finance systems.\n\n\nBookings have their own schema, released today as part of schema version 2.3.0. It adds a booking date, a status for a booking that has been canceled or refunded, and a trip that groups related bookings.\n\n\n## For developers\n\n\nA booking is one request:` POST https://api.versa.org/events` with an` event_type` of` booking` . Give it your own ID as` merchant_transaction_id` and you can update or cancel the booking later without storing anything of ours. The full reference, with examples, is in the[Events API documentation](https://docs.versa.org/events_api) .\n\n\n## Get started\n\n\nIf you run a travel platform, or book through one and want your hotel receipts collected for you, write tohello@versa.org and our sales team will be in touch.",
+  "published_at": "2026-04-20T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T01:35:07.887167+00:00",
+  "content_hash": "sha256:4a3d74d6786fdcfdca781e0c10152cf07daa5daceaec92d0df61eda35688a99d"
+}

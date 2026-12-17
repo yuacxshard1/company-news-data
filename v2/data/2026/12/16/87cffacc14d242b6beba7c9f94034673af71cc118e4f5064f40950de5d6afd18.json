@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "87cffacc14d242b6beba7c9f94034673af71cc118e4f5064f40950de5d6afd18",
+  "company_key": "yc-wideframe",
+  "company_name": "Wideframe",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://try.wideframe.com/blog/check-enhanced-dialogue-stays-in-sync/",
+  "canonical_url": "https://try.wideframe.com/blog/check-enhanced-dialogue-stays-in-sync/",
+  "title": "How do I check whether enhanced dialogue still lines up with my edit?",
+  "summary": "Test audio cleanup on a locked picture and catch padding, timing changes, or broken track layout before swapping in enhanced dialogue.",
+  "body_markdown": "Before buying an audio enhancement tool, try dropping its output back into a cut that’s already in sync. A cleaner voice is only useful if you can replace the original without sliding dialogue against picture or rebuilding the surrounding edits.\n\n\n## Send a test with timing you already know\n\n\nOn a copy of a locked cut, export a dialogue pass with the exact range marked, including a short stretch of quiet at the start and end. Start with PCM WAV at the sample rate your edit uses, if the tool accepts it. Keep the unprocessed pass as your timing reference. Use material you’re allowed to upload for a cloud trial.\n\n\nChoose a test that has an obvious syllable or transient near the start, another after an internal pause, and one near the end. If your project uses separate mics or stereo dialogue, test the channel layout you plan to send instead of a convenient mono demo.\n\n\n## Compare three landmarks, not just the first one\n\n\nImport the enhanced file onto a new track and put it at the same timeline start as the reference. Solo one track at a time to avoid hearing two versions at once. Compare the audible landmarks against each other and against picture; don’t expect a cleanup pass to leave identical waveforms. Check whether the file length and channel layout are what you expected.\n\n\nIf each landmark is late by the same amount, you may be able to fix the offset with one move. If the first landmark aligns but the last one doesn’t, check whether the processor removed pauses, changed speed, or changed the way the file is interpreted. An output that trimmed internal silence won’t be fixed by moving the entire file. Disable timing changes and rerun the test if the tool allows it.\n\n\n## Listen through the edit with the rest of the mix\n\n\nPlay the corrected pass under music and ambience and look for clicks, missing breaths, and speech that now ends too close to a picture cut. If the pass doesn’t stay aligned, keep the original and use the enhanced result only on passages where you can verify sync independently. For frequent round trips, favor a tool that returns a file you can drop back in without per-line repairs.\n\n\nTRY IT\n\n\n### Stop scrubbing. Start creating.\n\n\nWideframe gives your team an AI agent that searches, organizes, and assembles Premiere Pro sequences from your footage. 7-day free trial.\n\n\n[Start free trial](https://try.wideframe.com/onboarding/?source=blog) REQUIRES APPLE SILICON\n\n\nWE\n\n\nWideframe Editorial\n\n\nThis article was written with AI assistance and reviewed by the author.",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T01:42:37.588323+00:00",
+  "content_hash": "sha256:8f85f2865f2158e83dd701a06ac9256dadf51a87974ed9f22d412095da7e6843"
+}

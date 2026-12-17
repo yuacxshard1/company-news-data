@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "b64e41244333abee589fdf660402ff7ef6897fdf7640b28a907a5a7a00abda82",
+  "company_key": "yc-wideframe",
+  "company_name": "Wideframe",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://try.wideframe.com/blog/measure-object-speed-from-video-footage/",
+  "canonical_url": "https://try.wideframe.com/blog/measure-object-speed-from-video-footage/",
+  "title": "Can motion tracking measure how fast an object moves in video?",
+  "summary": "Tell screen motion from real-world speed, then test whether your footage has the scale and timing needed for a defensible speed estimate.",
+  "body_markdown": "A motion tracker can tell you how far a point moved **on screen** . To turn that into a speed on the ground, you need a reliable distance reference in the same plane as the motion and the elapsed time in the original shot. A tracker alone doesn’t supply either.\n\n\n## Start with the question the graphic needs to answer\n\n\nAn arrow that follows a cyclist can use screen coordinates. A “12 km/h” label makes a claim about the real world. For that, the easiest usable shot has a fixed camera and two visible points a known distance apart along the cyclist’s path. Tracking tools such as[After Effects’ motion tracker](https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html) can help follow a feature, but for two clear crossings you can mark the frames by hand.\n\n\nChoose one consistent feature, such as the point where the front tire meets the ground, and mark the frame where it crosses each line. Check the frames on either side. If motion blur or an obstruction makes a crossing ambiguous, keep the range of plausible frames rather than pretending the exact crossing is visible.\n\n\n## Calculate from the source, not a retimed edit\n\n\nFor constant-frame-rate source footage at 30 fps, crossings at frames 100 and 160 are 60 frame intervals apart, or two seconds. If the marks are six meters apart along the path, the average speed between them is three meters per second, or about 11 km/h. That’s not the peak speed. If the source is variable frame rate, use actual source timestamps rather than dividing frame count by a nominal rate. Don’t measure elapsed time in a timeline with slow motion or speed ramps.\n\n\nA single pixels-per-meter number usually fails if the subject moves toward the camera, the camera zooms, or the distance marker sits at a different depth. When you can’t establish distance or timing, report screen motion or leave the numeric label out. For a consequential measurement, use calibrated footage or independent data instead of treating an editorial estimate as proof.\n\n\nTRY IT\n\n\n### Stop scrubbing. Start creating.\n\n\nWideframe gives your team an AI agent that searches, organizes, and assembles Premiere Pro sequences from your footage. 7-day free trial.\n\n\n[Start free trial](https://try.wideframe.com/onboarding/?source=blog) REQUIRES APPLE SILICON\n\n\nWE\n\n\nWideframe Editorial\n\n\nThis article was written with AI assistance and reviewed by the author.",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T01:42:37.588323+00:00",
+  "content_hash": "sha256:d579720537619b2c6941cb998fb9669a538030e20d45b6d8c93ebaed69d55d24"
+}

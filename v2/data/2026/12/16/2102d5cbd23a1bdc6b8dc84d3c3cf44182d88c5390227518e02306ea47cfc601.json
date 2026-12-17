@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2102d5cbd23a1bdc6b8dc84d3c3cf44182d88c5390227518e02306ea47cfc601",
+  "company_key": "yc-wideframe",
+  "company_name": "Wideframe",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://try.wideframe.com/blog/benchmark-video-search-with-known-shots/",
+  "canonical_url": "https://try.wideframe.com/blog/benchmark-video-search-with-known-shots/",
+  "title": "How do I test whether a video search tool can find shots I already know are there?",
+  "summary": "Use a small set of known shots and near misses to compare search tools on how quickly they get an editor to the usable moment.",
+  "body_markdown": "Before buying a video search tool, give each contender the same footage and a list of shots whose locations you already know. Count a hit only if you can get from the results to a usable moment. A result that sends you to the right 45-minute file is less useful than one that gets you to the right action.\n\n\n## Build an answer key before searching\n\n\nInclude requests you would actually hand an assistant editor: a close-up of a sleeve going on a coffee cup, a wide shot of the counter before opening, and a line where the owner explains why she changed the menu. For each, record the filename, time range and what makes the shot usable. Include alternatives you would genuinely cut with, plus a near miss such as a shot of the sleeve still sitting on the counter.\n\n\nGive each tool the same source files, with the same transcripts and descriptive metadata if those are part of the workflow. Let ingest finish; if a clip wasn’t processed, record that as an ingest problem rather than interpreting its absence as a bad ranking.\n\n\n## Score what it takes to reach the moment\n\n\nChoose a cutoff you would actually inspect, such as the first five results. Run the same first query in each tool. Note the rank of the first verified hit, whether it points to the shot or just the file, and how long it takes to open and confirm it. Log rephrasing as a separate attempt. If you find a usable alternate not in the key, confirm it against the original shot criteria before counting it.\n\n\nInclude a request for something that isn’t in the footage and check whether the tool returns lookalikes. A search miss is not proof that a shot doesn’t exist; similarly, a plausible description isn’t proof that a clip shows the action you asked for.\n\n\n## Check the handoff as well as the search\n\n\n[Wideframe](https://try.wideframe.com/) can describe footage, pull selects into a string-out and prepare a Premiere project linked to the original media. If that’s the workflow you’re evaluating, open the handoff in Premiere and check that you can review the candidate in context. Decide based on the time to verify a usable shot, not just how many results a tool returns.\n\n\nTRY IT\n\n\n### Stop scrubbing. Start creating.\n\n\nWideframe gives your team an AI agent that searches, organizes, and assembles Premiere Pro sequences from your footage. 7-day free trial.\n\n\n[Start free trial](https://try.wideframe.com/onboarding/?source=blog) REQUIRES APPLE SILICON\n\n\nWE\n\n\nWideframe Editorial\n\n\nThis article was written with AI assistance and reviewed by the author.",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T01:42:37.588323+00:00",
+  "content_hash": "sha256:3e8055f792a2518759f020073b69bc43adbdaa4419f50dc6bcc7d79b46932935"
+}

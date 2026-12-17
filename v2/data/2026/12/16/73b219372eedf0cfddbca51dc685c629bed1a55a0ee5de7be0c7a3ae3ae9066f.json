@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "73b219372eedf0cfddbca51dc685c629bed1a55a0ee5de7be0c7a3ae3ae9066f",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+  "title": "Amazon Aurora DSQL now supports savepoints",
+  "summary": "Discover more about what's new at AWS with Amazon Aurora DSQL now supports savepoints",
+  "body_markdown": "[Amazon Aurora DSQL](https://aws.amazon.com/rds/aurora/dsql/) now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction.\n\n\nA savepoint marks a point inside a transaction. If a later statement fails, for example with a unique key violation, ROLLBACK TO SAVEPOINT undoes the statements that ran after the savepoint, and the transaction continues from there. You can define multiple savepoints in one transaction, release a savepoint to keep its changes, and roll back to the same savepoint more than once.\n\n\nSavepoints are available in all[AWS Regions](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) where Aurora DSQL is available, at no additional cost. To learn more, see[SAVEPOINT](https://docs.aws.amazon.com/aurora-dsql/latest/userguide/savepoint-syntax-support.html) ,[RELEASE SAVEPOINT](https://docs.aws.amazon.com/aurora-dsql/latest/userguide/release-savepoint-syntax-support.html) , and[ROLLBACK TO SAVEPOINT](https://docs.aws.amazon.com/aurora-dsql/latest/userguide/rollback-to-savepoint-syntax-support.html) in the Aurora DSQL User Guide.",
+  "published_at": "2026-12-16T21:55:00+00:00",
+  "first_seen_at": "2026-12-17T02:21:33.341226+00:00",
+  "content_hash": "sha256:dccc958fbb565f818488d2e69d324ab757f1688c10dea3fc1e34655a90f8a786"
+}

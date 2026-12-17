@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a17baa5d96424533e32480d660057b073f94b72e0f86080004efe70a43c908de",
+  "company_key": "yc-wideframe",
+  "company_name": "Wideframe",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://try.wideframe.com/blog/reconcile-video-analytics-dashboard-with-export/",
+  "canonical_url": "https://try.wideframe.com/blog/reconcile-video-analytics-dashboard-with-export/",
+  "title": "How do I check whether a video analytics dashboard matches its export?",
+  "summary": "Reconcile a campaign dashboard against a CSV before buying a reporting tool or using its totals in a client report.",
+  "body_markdown": "Before choosing a video analytics tool, see whether you can rebuild one dashboard total from its export. A chart can look right in a demo and still leave you unable to explain the numbers in a client report. Start with one finished reporting period and one metric the client actually uses.\n\n\n## Make the comparison on the same terms\n\n\nChoose a week that ended long enough ago for data to settle. Write down the reporting time zone, date range, platform or account, paid versus organic filter, and video IDs. Check how the tool defines the metric. A view may not mean the same thing across platforms, and a total of unique viewers isn’t necessarily the sum of each video’s unique viewers.\n\n\nExport the data with the dashboard’s filters applied. If the tool lets you, include video IDs, dates, and platform in the export. Start with an additive count like plays for one video, one platform, and one day, using the same definition on both sides. Don’t sum rates or use an average of daily percentages to reproduce a weekly rate.\n\n\n## Trace one mismatch down to a row\n\n\nSuppose the export shows 1,040 plays and the dashboard shows 980. Check whether the CSV includes an extra day at a date boundary, a duplicate introduced by a breakdown, or a source filtered out of the chart. Compare export and refresh timestamps before concluding any rows are missing. If the week still doesn’t match, go back to a day you can inspect in the source platform and see which number it supports.\n\n\nThen test the report your client will receive. If it uses a completion rate, find out which events are in the numerator and denominator, and whether the export includes both. Confirm that sharing the dashboard or downloading the CSV preserves the filters you relied on.\n\n\n## Buy for the reporting you can reproduce\n\n\nKeep one worked example with the filters, export, and any explanation for a discrepancy. A documented refresh delay may be fine for a weekly report. If you can’t reproduce or explain a key metric with the data the plan makes available, treat that as a buying constraint, not something the client has to discover later.\n\n\nTRY IT\n\n\n### Stop scrubbing. Start creating.\n\n\nWideframe gives your team an AI agent that searches, organizes, and assembles Premiere Pro sequences from your footage. 7-day free trial.\n\n\n[Start free trial](https://try.wideframe.com/onboarding/?source=blog) REQUIRES APPLE SILICON\n\n\nWE\n\n\nWideframe Editorial\n\n\nThis article was written with AI assistance and reviewed by the author.",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T01:42:37.588323+00:00",
+  "content_hash": "sha256:6f1540e0165d043d1405d81076beced556f9df27a203986fa94f51e50903a639"
+}
