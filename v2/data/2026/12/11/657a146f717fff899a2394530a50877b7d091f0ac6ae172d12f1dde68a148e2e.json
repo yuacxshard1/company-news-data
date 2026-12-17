@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "657a146f717fff899a2394530a50877b7d091f0ac6ae172d12f1dde68a148e2e",
+  "company_key": "yc-windmill",
+  "company_name": "Windmill",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.windmill.dev/changelog/workspace-models-in-flows-agents-and-scripts",
+  "canonical_url": "https://www.windmill.dev/changelog/workspace-models-in-flows-agents-and-scripts",
+  "title": "Run AI steps and scripts on the workspace AI settings",
+  "summary": "AI agent and AI decision steps, saved agents, eval judges and scripts can run on the models enabled in the Windmill AI settings, instead of each naming an AI resource. Admins can turn this off per workspace or for the instance.",
+  "body_markdown": "### [Run AI steps and scripts on the workspace AI settings](https://www.windmill.dev/changelog/workspace-models-in-flows-agents-and-scripts)\n\n\nAI\n\n\nFlow editor\n\n\nTypeScript\n\n\nPython\n\n\n[v1.908.0](https://github.com/windmill-labs/windmill/releases/tag/v1.908.0)\n\n\n[Docs](https://www.windmill.dev/docs/core_concepts/ai_generation#workspace-models-in-flows-agents-and-scripts)\n\n\nAI agent and AI decision steps, saved agents, eval judges and scripts can run on the models enabled in the Windmill AI settings, instead of each naming an AI resource. Admins can turn this off per workspace or for the instance.\n\n\n#### New features\n\n\n- Pick \"Workspace\" in the provider picker of an AI agent or AI decision step, a saved agent or an eval judge; the flow definition stores the provider resource as $ai_settings.\n- Scripts get connection options for the OpenAI or Anthropic client from wmill.getAiSettingsConnection (TypeScript) or wmill.get_ai_settings_connection (Python), with Vercel AI SDK and LangChain variants in TypeScript.\n- The provider key, configured once by an admin in the AI settings, never reaches the job.\n- Only models enabled in the AI settings are served, within their output limits; Google AI (Gemini) and AWS Bedrock still need an AI resource.\n- Turn it off in the \"Workspace models in flows, agents and scripts\" card of the workspace or instance AI settings.",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T18:21:51.983353+00:00",
+  "content_hash": "sha256:5d770d717bdb64ff41dbf19fbb3cc83ca440589d85b675b324235680543da8ec"
+}

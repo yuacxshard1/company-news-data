@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "605406e5e79bfa50a576cd1e95608e00d139e4716616d705cc4ec23f68f2670e",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/power-automate-migration-how-to-plan-it-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/power-automate-migration-how-to-plan-it-2026-guide",
+  "title": "Power Automate Migration: How to Plan It (2026 Guide)",
+  "summary": "Power automate migration requires manually rebuilding workflows since no converter exists.",
+  "body_markdown": "## Frequently asked questions\n\n\nBecause four questions recur often enough, they get brief answers here, though the inventory answers most of what comes up during a migration.\n\n\nWe know of no automatic converter from Power Automate to any other platform that we would trust with production flows.\n\n\nPower Automate expressions, connector actions and approval steps don't map one-to-one onto another platform's integrations, so a converter would only produce a first draft that someone still has to check.\n\n\nUse your inventory as the specification and rebuild each flow from it.\n\n\nHow long a migration takes depends on how many flows you have and how well you know them, and the inventory is what makes the estimate reliable.\n\n\nA team with a complete list of workflows, connections and owners can plan in batches and finish quickly. A team without one can't tell how much work is left, so the schedule keeps moving.\n\n\n### What prevents duplicate actions during cutover?\n\n\nYes, but only for flows that are safe to run twice. A flow that sends emails, writes records or charges a customer will do it twice if both versions are live on the same trigger.\n\n\nFor those flows, point the new version at a test target, or switch the old one off at the moment the new one goes live. Read-only and reporting flows can run side by side during testing without harm.\n\n\nPast runs stay in Power Automate, so the new platform starts with an empty history. Export what you need for audit or troubleshooting before you switch off the old flows and delete them.\n\n\nKeep that export alongside the inventory so you can answer \"what did this flow do last quarter?\" after cutover.",
+  "published_at": "2026-12-17T13:14:51+00:00",
+  "first_seen_at": "2026-12-17T18:53:19.630302+00:00",
+  "content_hash": "sha256:81be5e9b35f90a4cc2a777ca7d117fe0b0ff8d89d02b4bab35a1db8876089e3f"
+}

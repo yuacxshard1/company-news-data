@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "fce6ef5632ccc08ca134bb31f910079eecabe51e121b9ee247ff813764c77d7a",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
+  "title": "Amazon SES now helps identify auto-replies in event notifications",
+  "summary": "Discover more about what's new at AWS with Amazon SES now helps identify auto-replies in event notifications",
+  "body_markdown": "[Amazon Simple Email Service (SES)](https://aws.amazon.com/ses/) now helps you identify auto-replies, such as out-of-office messages through a new bounce subtype. Previously, SES reported an auto-reply the same way as a temporary delivery problem, which made it hard to know whether an email actually reached the recipient.\n\n\nThe new bounce subtype AutoReply reported under the Transient bounce type can now be used to inform if an email is an auto reply. You can use this field as a signal to help you better understand which emails reached the recipient, and focus on the emails that actually failed to deliver. The subtype is included automatically in Amazon SNS bounce notifications and event publishing destinations.\n\n\nThis feature is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available. To learn more, refer to the documentation in the[Amazon SES Developer Guide](https://docs.aws.amazon.com/ses/latest/dg/notification-contents.html#bounce-types) .",
+  "published_at": "2026-12-17T08:00:00+00:00",
+  "first_seen_at": "2026-12-17T18:54:36.038682+00:00",
+  "content_hash": "sha256:33bc6fe3d3819d9eb5dd5242819ddddacfd5394dff358ef1505f883dc7a28ff2"
+}

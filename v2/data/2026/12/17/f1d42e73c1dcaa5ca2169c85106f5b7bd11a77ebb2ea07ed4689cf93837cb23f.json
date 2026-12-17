@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f1d42e73c1dcaa5ca2169c85106f5b7bd11a77ebb2ea07ed4689cf93837cb23f",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+  "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+  "summary": "Discover more about what's new at AWS with Amazon WorkSpaces Applications adds storage connector re-authentication",
+  "body_markdown": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming URL retained their storage authentication across multiple sessions, which could pose security risks in shared workstation scenarios or environments with strict compliance requirements. With the new StorageConnectorAuthentication setting, customers can now control authentication behavior through the WorkSpaces Applications APIs or Console.\n\n\nThis feature helps organizations maintain tighter control over access to external cloud storage resources and reduces the risk of unauthorized access. Development teams that regularly access design files stored in Google Drive or documentation in OneDrive can ensure that each connection is explicitly authorized, resulting in reduced security exposure. Enterprises with strict compliance requirements or those handling sensitive data across multiple cloud platforms can now self-service this security control per stack.\n\n\nRe-authentication is turned off by default. Existing stacks keep their current behavior until you turn the setting on.\n\n\nThis feature is available in all AWS Regions where WorkSpaces Applications is available.\n\n\nTo learn more, see[Enabling Re-authentication for Storage Connectors](https://docs.aws.amazon.com/appstream2/latest/developerguide/onedrive-reauthentication.html) in the WorkSpaces Applications documentation.",
+  "published_at": "2026-12-17T16:00:00+00:00",
+  "first_seen_at": "2026-12-17T18:54:36.038682+00:00",
+  "content_hash": "sha256:fdf4dda488a3f6196f2da2dece13f69f3867ddec9fefc095a23eaa5f5fce36d8"
+}
