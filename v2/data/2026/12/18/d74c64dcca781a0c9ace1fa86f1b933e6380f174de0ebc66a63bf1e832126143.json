@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d74c64dcca781a0c9ace1fa86f1b933e6380f174de0ebc66a63bf1e832126143",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-set-up-vercel-datadog-integration",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-set-up-vercel-datadog-integration",
+  "title": "How to Set Up Vercel Datadog Integration",
+  "summary": "Vercel Datadog integration via Activepieces allows developers to route deployment logs and performance metrics into a single monitoring dashboard.",
+  "body_markdown": "## Connecting Vercel and Datadog for automated observability\n\n\n### Real-time deployment tracking\n\n\nEvery[Vercel](https://vercel.com/docs/plans/enterprise) deployment triggers a corresponding event in Datadog when tracking is automated. This allows teams to overlay deployment markers directly onto performance dashboards.\n\n\nWhen a metric deviates from its baseline, an on-call engineer can instantly see if the shift coincided with a new production build.\n\n\nAn automation engine can be used to orchestrate these event flows, allowing developers to customize exactly which metadata is sent to the monitoring stack. Adding the branch name or commit author provides granular context.\n\n\nThis reduces the time spent searching through Git history during an active incident.\n\n\n### Performance and error monitoring\n\n\nContinuous collection of Core Web Vitals and server-side errors is made possible by integrating these platforms. This ensures that frontend regressions are caught before they impact the broader user base.\n\n\n> Continuous collection of Core Web Vitals and server-side errors is made possible by integrating these platforms.\n\n\nWhen Vercel detects a **5xx status code** or a slow response from a Serverless Function, the integration pushes that trace to Datadog for deeper inspection.\n\n\nBottlenecks in compute execution are easier to identify with serverless function traces, preventing unnecessary costs. Monitoring Core Web Vitals like Cumulative Layout Shift and Largest Contentful Paint helps maintain SEO rankings.\n\n\nBy aggregating client-side exceptions from the browser, teams can prioritize fixes for the most frequent crashes.\n\n\n### Log management and analysis\n\n\nA persistent, searchable record of application behavior is created by centralizing Vercel logs within Datadog. This record extends beyond Vercel’s native log retention limits. Long-term storage is essential for compliance audits and historical trend analysis, such as comparing traffic patterns during seasonal peaks.\n\n\nOrganizations can redact Personally Identifiable Information to maintain security standards because the integration layer can filter sensitive data before it leaves the Vercel edge. They do this without sacrificing the ability to debug production issues.\n\n\nThis structured approach transforms raw text streams into actionable datasets for building long-term reliability reports.",
+  "published_at": "2026-12-18T01:20:22+00:00",
+  "first_seen_at": "2026-12-18T05:15:21.426532+00:00",
+  "content_hash": "sha256:81ab2bf095e0f2f66fbcd5f3c18e5e659b9bb892e1a4dbe33cfd8085aa696da7"
+}

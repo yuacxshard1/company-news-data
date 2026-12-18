@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f9cd69b7cea9cfaaa2dcdb567b6686af57ec30c2db732d77f7bb1c8481469e37",
+  "company_key": "yc-supabase",
+  "company_name": "Supabase",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://supabase.com/changelog/restricted-projects-can-clean-up-storage",
+  "canonical_url": "https://supabase.com/changelog/restricted-projects-can-clean-up-storage",
+  "title": "Restricted projects can now clean up Storage",
+  "summary": "Restricted projects can now clean up Storage",
+  "body_markdown": "Projects restricted under the[Fair Use Policy](https://supabase.com/docs/guides/platform/billing-faq) for exceeding their Storage size or egress quota can now clean up Storage. Before this change, every API request from a restricted project returned a 402.\n\n\nRestricted projects can now:\n\n\n- List buckets and objects\n- View bucket and object details\n- Delete objects, empty buckets, and delete buckets\n- View, set, and remove bucket lifecycle rules\n\n\nThese operations work through the[Storage API](https://supabase.com/docs/reference/self-hosting-storage/introduction) , the[client libraries](https://supabase.com/docs/reference/javascript/storage-from-remove) , and the[S3 protocol](https://supabase.com/docs/guides/storage/s3/compatibility) . Anything that downloads or uploads file contents still returns a 402. That includes signed URLs, image transformations, copy, and move. All other services stay restricted.\n\n\nDeleting files does not lift the restriction right away. Storage size is measured in GB-Hrs, so your usage is the average across the billing period, not the live size. It drops gradually after you delete files. Egress that already happened still counts until the billing period resets. Restrictions due to usage limits lift at the start of the next billing cycle. To lift them right away, upgrade to Pro (Free Plan) or disable the spend cap (Pro Plan). Read more in[Delete objects](https://supabase.com/docs/guides/storage/management/delete-objects) ,[Manage Storage size usage](https://supabase.com/docs/guides/platform/manage-your-usage/storage-size) , and[Manage Egress usage](https://supabase.com/docs/guides/platform/manage-your-usage/egress) .",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-18T04:09:11.150177+00:00",
+  "content_hash": "sha256:30ffe0970f7e3ced8ce85840851de4b1ab393819062b2656a6fe042b52c41847"
+}
