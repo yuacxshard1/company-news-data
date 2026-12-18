@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "25e7a13d82a111e197738ab34051f1f38ac0405d4190b2e569bc2ea963c94940",
+  "company_key": "unity-software-inc-common-stock",
+  "company_name": "Unity Software Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "rss",
+  "url": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
+  "canonical_url": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
+  "title": "Difficulty and balancing in video games: What to change",
+  "summary": "Too hard” and “too easy” aren’t fixes. Learn the specific levers behind difficulty and balancing, and how to describe what’s wrong in your own game today.",
+  "body_markdown": "## Diagnose with testers, not guesses\n\n\n[A tester can tell you a level is too hard](https://unity.com/blog/how-to-playtest-your-first-video-game) . They usually can’t tell you why. That’s your job. Watch what they do.\n\n\n### Players describe symptoms, not causes.\n\n\nHere is how common player reactions align with gameplay elements that you can adjust to smooth out the experience.\n\n\n- **Failing in the same spot again and again?** Look at that spot: enemy count, attack gaps, or a checkpoint that’s too far back.\n- **Getting hit by things they “didn’t see”?** Look at warnings and readability.\n- **Saying “I pressed jump!”?** Look at forgiveness: grace windows and hit areas.\n- **Using one move for everything?** Look for a dominant strategy.\n- **Bored, or waiting around?** Gaps between challenges may be too long, or patterns too simple.\n- **Struggling in the first minute?** It might be the controls, not the challenge. Learning the controls is often the first difficulty spike.\n\n\n### Change one lever at a time.\n\n\nIf you change enemy speed, health, and checkpoint distance at once, you won’t know which one helped. Change one, test again, and keep notes. Big changes can also make your earlier test results less useful, so retest after them.\n\n\n### Try values live before you commit to them.\n\n\nIn Unity Spark, the assistant can create custom controls called[tweaks](https://docs.unity.com/en-us/unity-spark/create/assistant/tweaks) for values in your project, such as a slider for jump height or damage dealt. You can adjust these while the game runs, so you can test one lever, play, and nudge it again without describing every change in chat. Many changes made in Play mode revert when you exit, so once a value feels right, don’t forget to ask the assistant to make it the default.\n\n\n### Mixed results might mean you’re close.\n\n\nIf some testers say “too hard,” some say “too easy,” and some say “just right,” you may be closer than you think. That’s a sign to fine-tune, or to add difficulty options, rather than to overhaul.",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T23:07:56.783497+00:00",
+  "content_hash": "sha256:eea4f4e66ce038c4cc3b870210b83b0f8a25e3ebe429d487aa5df2fb50d302b3"
+}
