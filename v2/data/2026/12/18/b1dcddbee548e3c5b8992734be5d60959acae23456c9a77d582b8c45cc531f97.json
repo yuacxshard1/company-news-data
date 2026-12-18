@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "b1dcddbee548e3c5b8992734be5d60959acae23456c9a77d582b8c45cc531f97",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+  "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+  "summary": "Discover more about what's new at AWS with AWS Lambda durable functions now supports stopping executions in bulk",
+  "body_markdown": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale in production.\n\n\nWith Lambda durable functions, you can build resilient multi-step applications and AI workflows that run for up to one year, with built-in checkpointing and automatic retries. With this launch, you can now stop executions in bulk by calling the new[StopDurableExecutionsByFunction](https://docs.aws.amazon.com/lambda/latest/api/API_StopDurableExecutionsByFunction.html) API. The new API starts a background job that stops all executions for a given function, or the set of executions that you specify. You can specify the function version, a started before time, and whether to stop running or paused executions. Before running the bulk stop operation, you can preview the job by running the API in dry run mode. You can track the job using the[GetDurableExecutionJob](https://docs.aws.amazon.com/lambda/latest/api/API_GetDurableExecutionJob.html) and[ListDurableExecutionJobs](https://docs.aws.amazon.com/lambda/latest/api/API_ListDurableExecutionJobs.html) APIs and cancel it with[CancelDurableExecutionJob](https://docs.aws.amazon.com/lambda/latest/api/API_CancelDurableExecutionJob.html) . Use the new API to end executions stuck after an upstream outage or a bad deployment, stop executions using an old version of code, and clear paused executions or executions left over from a test or a one-time backfill.\n\n\nThe new APIs for stopping executions in bulk are available in all commercial AWS Regions where Lambda durable functions is available. There is no added cost to use the new APIs. To learn more, see[Durable execution jobs](https://docs.aws.amazon.com/lambda/latest/dg/durable-execution-jobs.html) and[Stopping executions in bulk](https://docs.aws.amazon.com/lambda/latest/dg/durable-execution-jobs-stop.html) in the[AWS Lambda Developer Guide](https://docs.aws.amazon.com/lambda/latest/dg/durable-functions.html) .",
+  "published_at": "2026-12-18T17:37:00+00:00",
+  "first_seen_at": "2026-12-18T18:22:41.231520+00:00",
+  "content_hash": "sha256:0b6b31b768dbf65df3de4b92202692141c5e90c46f688d372a820d4377a322f8"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "869efbe792bd2e0644cb9ca0e67e57d0780ee426da0f0256757c0803556cbfd7",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+  "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+  "summary": "Discover more about what's new at AWS with Amazon SES now supports automatic domain verification with Domain Connect",
+  "body_markdown": "[Amazon Simple Email Service (SES)](https://aws.amazon.com/ses/) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf.\n\n\nPreviously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail.\n\n\nTo get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.\n\n\nTo learn more, refer to the documentation in the[Amazon SES Developer Guide](https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc) .",
+  "published_at": "2026-12-18T08:00:00+00:00",
+  "first_seen_at": "2026-12-18T18:22:41.231520+00:00",
+  "content_hash": "sha256:ae4604e16c87e0d0c460b39f557e84dc4e7767795a2e83f8d1696550ba9dce0c"
+}

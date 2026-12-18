@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "621d6bcd12ff7211cd5984db958cb783ec46363798364730e9f8e2a734be626e",
+  "company_key": "yc-supabase",
+  "company_name": "Supabase",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://supabase.com/changelog/55497-metrics-api-auth-postgrest-deprecation",
+  "canonical_url": "https://supabase.com/changelog/55497-metrics-api-auth-postgrest-deprecation",
+  "title": "Auth and PostgREST metrics changes for Metrics API",
+  "summary": "Auth and PostgREST metrics changes for Metrics API",
+  "body_markdown": "We are moving Auth and PostgREST to multi-tenant infrastructure. This happens per project, not on a single date. After a project moves, these two endpoints stop returning Auth and PostgREST metrics for that project:\n\n\n- ` https://<project-ref>.supabase.co/customer/v1/privileged/metrics`\n- ` https://api.supabase.com/v1/projects/<project-ref>/analytics/endpoints/metrics`\n- ` https://api.supabase.com/v1/projects/<project-ref>/analytics/metrics`\n- ` https://api.supabase.com/v0/projects/<project-ref>/analytics/endpoints/metrics`\n\n\nMetrics we know are affected include` http_server_request_duration_seconds` ,` http_status_codes_total` , and` pgrst_db_pool_waiting` . We will confirm the full list in a follow-up notice.\n\n\nPgBouncer metrics (` pgbouncer_*` ): status to be confirmed in the follow-up notice.\n\n\n## Who is affected\n\n\nOrganizations that scrape one of these endpoints and use Auth or PostgREST metrics in dashboards or alerts. The Supabase dashboard is not affected.\n\n\n## What to do\n\n\nNo action today. Check which Auth and PostgREST metrics your dashboards and alerts use. We will publish the replacement and migration steps before the removal date.\n\n\n## Timeline\n\n\nDate Milestone\n\n\nDecember 2026 This notice\n\n\nBefore the first projects move Follow-up: replacement, confirmed metrics list, migration steps\n\n\nEarly 2027 to March 1, 2027 (target) Projects move to multi-tenant Auth and PostgREST. Metrics are removed from both endpoints per project as each one moves\n\n\n## Migration steps\n\n\nMigration steps will be published in the follow-up notice.",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "first_seen_at": "2026-12-18T18:32:28.296521+00:00",
+  "content_hash": "sha256:5d0c4b3f47b20aea76f78b678c35582cc33941550e367d90e257a79680a654a0"
+}
