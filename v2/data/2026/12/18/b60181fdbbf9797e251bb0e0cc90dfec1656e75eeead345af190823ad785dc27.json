@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "b60181fdbbf9797e251bb0e0cc90dfec1656e75eeead345af190823ad785dc27",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/intercom-mcp-server-vs-intercom-api-whats-the-difference",
+  "canonical_url": "https://www.activepieces.com/blog/intercom-mcp-server-vs-intercom-api-whats-the-difference",
+  "title": "Intercom MCP Server vs Intercom API: What's the Difference?",
+  "summary": "Intercom MCP enables AI agents to access and modify help desk data directly. You will be able to integrate these systems for real-time customer support.",
+  "body_markdown": "## How Activepieces centralizes Intercom MCP security\n\n\nActivepieces provides the managed infrastructure required to move Intercom MCP from a local experiment to an enterprise-grade support tool. By acting as a centralized host, it eliminates the security silos created by local configuration files.\n\n\nInstead of developers storing Intercom API keys in plaintext on their machines, Activepieces stores these credentials in an encrypted vault.\n\n\nThis ensures that when an AI agent queries your support data, it does so through a governed gateway where every \"List Tools\" and \"Call Tool\" request is logged for audit purposes.\n\n\nThe platform transforms the Intercom API into a set of granular, version-controlled tools that can be instantly shared across a team. Under the MIT License, Activepieces allows organizations to self-host their MCP server, ensuring that sensitive customer conversations never leave their private cloud.\n\n\nThis architecture solves the problem of \"shadow AI\" by giving IT leaders a single dashboard to monitor which models are accessing Intercom and what specific actions they are performing.\n\n\nIf a security anomaly is detected, access can be revoked globally with one click, rather than manually updating every developer's local JSON file.\n\n\nFor teams using Fin AI or custom agents, Activepieces serves as a unified catalog where Intercom actions are registered once and exposed everywhere. This removes the engineering overhead of manually mapping tools for different clients like Claude Desktop or Cursor.\n\n\nBecause the platform supports **751+ integrations** , you can ground your AI's responses in Intercom data while simultaneously allowing it to check shipping status in Shopify or subscription tiers in Stripe, all through a single, secure MCP connection.\n\n\nThis multi-tool orchestration ensures that support agents remain accurate and grounded in real-time business logic.",
+  "published_at": "2026-12-18T05:02:03+00:00",
+  "first_seen_at": "2026-12-18T08:26:39.632762+00:00",
+  "content_hash": "sha256:689e670c62567f2b5d99cc7ba685ceb99c100b648b29ffa7d8e1cf3dfb9acf13"
+}
