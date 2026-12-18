@@ -5,7 +5,7 @@
       "company_name": "NewsBlur",
       "doc_id": "08eff0290116fe561d79a649cb425e43b8487af1ac8dd4c87554bfaefe5204a1",
       "first_seen_at": "2026-12-02T09:35:15.519596+00:00",
-      "published_at": "2026-12-01T18:09:31+00:00",
+      "published_at": "2026-12-01T18:37:25+00:00",
       "source_kind": "rss",
       "summary": "As you can see by my selection I have some custom css, but it’s invisible.",
       "title": "Text is invisible in cutom css and javascript fields"
@@ -119,6 +119,16 @@
       "source_kind": "rss",
       "summary": "Hello Samuel, I noticed my CNBC feed has not been fetching properly since Thursday, 11/19. Previously, the feed would fetch stories every five to 10 minutes. I woke up on Friday, 11/20 to no new stories. I manually fetched the feed, and stories came pouring in. The feed has been stuck at fetching every “12 to 15 hours” since then. This is an unacceptable refresh period. It is extremely annoying to have to manually fetch stories dozens of times per day. This feed has behaved properly for years b...",
       "title": "Feed fetching every 12 hours instead of every 15 minutes since 11/19"
+    },
+    {
+      "company_key": "yc-newsblur",
+      "company_name": "NewsBlur",
+      "doc_id": "729807462b8ba12f2793e54911f3471bed5cf5974dd87f4a53397a5241b31523",
+      "first_seen_at": "2026-09-14T04:24:17.008158+00:00",
+      "published_at": "2026-12-18T13:06:43+00:00",
+      "source_kind": "rss",
+      "summary": "It seems newsblur has at some point implemented various anti-spam checks on incoming newsletters, which are now causing false positives and rejecting legit newsletters. I run my own mailserver, so incoming newsletters go there and are then bounced to newsblur. Forcing things to ipv4 and making sure SPF is set up mostly works to get my newsletters past spamhaus and improvmx, but I’m still getting failures on some. Given the access key required in the newsletter address, I’m not sure any spam det...",
+      "title": "Spam detection on newsletters too strict"
     },
     {
       "company_key": "yc-newsblur",

@@ -143,16 +143,6 @@
     {
       "company_key": "yc-newsblur",
       "company_name": "NewsBlur",
-      "doc_id": "729807462b8ba12f2793e54911f3471bed5cf5974dd87f4a53397a5241b31523",
-      "first_seen_at": "2026-09-14T04:24:17.008158+00:00",
-      "published_at": "2026-09-13T23:15:13+00:00",
-      "source_kind": "rss",
-      "summary": "It seems newsblur has at some point implemented various anti-spam checks on incoming newsletters, which are now causing false positives and rejecting legit newsletters. I run my own mailserver, so incoming newsletters go there and are then bounced to newsblur. Forcing things to ipv4 and making sure SPF is set up mostly works to get my newsletters past spamhaus and improvmx, but I’m still getting failures on some. Given the access key required in the newsletter address, I’m not sure any spam det...",
-      "title": "Spam detection on newsletters too strict"
-    },
-    {
-      "company_key": "yc-newsblur",
-      "company_name": "NewsBlur",
       "doc_id": "745ba7b8f40bd0303157974f52021f266f69f64701330b7ee97c59919aed0047",
       "first_seen_at": "2026-09-26T10:27:50.233656+00:00",
       "published_at": "2026-09-26T06:18:21+00:00",
