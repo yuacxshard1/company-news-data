@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2ec0a2ffcef7eea7d492fb1b5284e56a844daeb53be68ebaf1128a9d88ac7be1",
+  "company_key": "yc-wideframe",
+  "company_name": "Wideframe",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://try.wideframe.com/blog/test-approved-video-generation-models/",
+  "canonical_url": "https://try.wideframe.com/blog/test-approved-video-generation-models/",
+  "title": "Can I limit an editing team to approved video generation models?",
+  "summary": "Use a test workspace to check which generation models an editor can select and whether a completed clip records the model actually used.",
+  "body_markdown": "A platform may offer several video generation models without giving a workspace admin control over which ones editors can use. If your team is allowed to use only approved models, test an editor account on the plan you’d actually buy, not just the model picker in an admin demo.\n\n\n## Check whether the restriction applies when you generate\n\n\nIn a test workspace, have an admin allow one model and leave another out. Sign in as an ordinary test editor and use a generic prompt with no client material. Confirm that generation works with the approved model. Then open a test draft that had the other model selected before the admin changed the policy. Check whether the app blocks generation or clearly requires you to select an approved model. If the app offers an automatic model setting, check what it does under the same policy.\n\n\n## Check the completed job, not just the picker\n\n\nOpen the job history or generation details and look for the model name and version the platform recorded for the completed clip. Repeat with a rerun from an older draft. If the history just says “Video generation,” or the app changes models without telling the editor, you can’t establish which approved model did the work from that record alone.\n\n\nRecord the workspace setting and the result from the editor account. If the model picker is only a preference, ask the vendor what it can enforce on your plan before moving the workflow into a client project.\n\n\nTRY IT\n\n\n### Stop scrubbing. Start creating.\n\n\nWideframe gives your team an AI agent that searches, organizes, and assembles Premiere Pro sequences from your footage. 7-day free trial.\n\n\n[Start free trial](https://try.wideframe.com/onboarding/?source=blog) REQUIRES APPLE SILICON\n\n\nWE\n\n\nWideframe Editorial\n\n\nThis article was written with AI assistance and reviewed by the author.",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "first_seen_at": "2026-12-18T06:32:11.070765+00:00",
+  "content_hash": "sha256:3ddc9b3630e612a451993ff8d6919e4133481fb18546e0dd836cda3b7307fec8"
+}
