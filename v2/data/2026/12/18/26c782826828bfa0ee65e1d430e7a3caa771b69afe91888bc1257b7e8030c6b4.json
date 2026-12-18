@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "26c782826828bfa0ee65e1d430e7a3caa771b69afe91888bc1257b7e8030c6b4",
+  "company_key": "yc-sixtyfour",
+  "company_name": "Sixtyfour",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.sixtyfour.ai/blog/how-to-add-kyb-checks-with-claude-code",
+  "canonical_url": "https://www.sixtyfour.ai/blog/how-to-add-kyb-checks-with-claude-code",
+  "title": "How to add KYB checks to your product with Claude Code and Codex",
+  "summary": "KYB API integration with Claude Code or Codex: give the assistant Sixtyfour's Agentic KYB docs, then review the request, webhook and routing it writes.",
+  "body_markdown": "A KYB API takes the facts a business gave you, such as its legal name, tax ID, website and officers, and checks them for you, so your onboarding code can act on the answers. Sixtyfour's Agentic KYB is one: you send the facts to POST /v1/verify and get back, for each field, the value research found, a verdict of true, false or null, the reasoning and the sources. A person on your team decides what to do with anything that is not confirmed.\n\n\nCall the KYB API from your backend when a business submits its application, in a background job so the applicant is never kept waiting. Receive the result at a signed webhook, poll the Job if no delivery arrives, and route each application by its answers: carry on when every checked field is verified, and send any false or open field to a reviewer with its reasoning and sources.\n\n\nYes, if you give the assistant the API docs and a precise prompt. Connect the sixtyfour-docs MCP server or install the Agent Skill, point the assistant at the Agentic KYB page, and review the code it writes before it ships. With the sixtyfour-intelligence MCP server connected, the assistant can also run a check itself through its sixtyfour_verify_business_start and sixtyfour_verify_business_status tools.\n\n\nYes. Sixtyfour's Agentic KYB is a single API call that Claude Code or Codex can write against from Sixtyfour's docs, which the assistant can search and read through the sixtyfour-docs MCP server. It checks each fact a business gave you against public sources and returns a verdict, its reasoning and its sources for each field, and a US EIN named in verify is checked with IRS TIN Matching.\n\n\nCollect a short set of facts on the application, send them to a KYB API in the background, and write rules that carry an application on when every fact that decides approval is verified and the applicant is tied to the business. Send everything else to a person with the evidence on screen. The automation decides who needs a reviewer; the decision on each open case stays with your team.\n\n\nNo. Sixtyfour's docs say a KYB request usually returns 202 with a running Job, so start the check in a background worker and let the applicant carry on. Hold the steps that carry risk, such as the first payout, until the result has been routed.\n\n\nSixtyfour's Agentic KYB returns one answer per field you asked it to check or find. Each answer has the value found, the value you claimed, a verdict of true, false or null, a reason code that says why, the reasoning, the source pages, a confidence score from 0 to 100 and the time research read the sources or the IRS answered.",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "first_seen_at": "2026-12-18T10:42:53.194214+00:00",
+  "content_hash": "sha256:28cbdf07fa9dfc369160be885cd8fe4ac041dfc1dbb40435d72c452d1c0c95d7"
+}

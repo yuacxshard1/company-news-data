@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c1ed44b9f40608c6ddd3543618762d653c89afd72cfbcbd33f1e290184280213",
+  "company_key": "unity-software-inc-common-stock",
+  "company_name": "Unity Software Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "rss",
+  "url": "https://unity.com/blog/elm-park-labs-vr-training",
+  "canonical_url": "https://unity.com/blog/elm-park-labs-vr-training",
+  "title": "How Elm Park Labs used AI to put experts in charge of VR training",
+  "summary": "Elm Park Labs built Unity editor tools with AI so experts can edit VR training directly, then used the same workflow to speed up AptiveXR on Meta Quest 3.",
+  "body_markdown": "## **We built the tools with AI, alongside the content**\n\n\nWe didn’t pause content work to write tooling. We built it in the same Unity project as the modules. An AI coding agent, connected to the editor through Unity MCP, read the codebase, wrote editor scripts, and ran checks.\n\n\nEach request became a working feature in the same session: “show me every step with no wiring,” or “let me reorder steps by dragging.” We tested every feature against real scenes before we kept it. A small team shipped tooling that would normally need a dedicated tools engineer.\n\n\nThe result is AptiveXR Tools, one Unity editor window with steps that follow the order of the work: Manage, Narrate, Create, Connect, and Build. A node graph shows what each step triggers. Connect flags steps that nothing in the scene references yet, so gaps show up before testing. Build produces the headset APK and the multiplayer server from one panel.\n\n\n### **AptiveXR steps:**\n\n\n- **Manage** lists every module's main scene, grouped and color-coded by device, one click from open.\n- **Connect** flags steps that nothing in the scene references yet, so gaps show up before testing.\n- **Create** builds base grabbables, placements, selectables and tubing from a guided form so the developers can focus on making them clean and correct.\n- **Build** produces the headset APK and the multiplayer server from one panel.",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "first_seen_at": "2026-12-18T12:14:03.994273+00:00",
+  "content_hash": "sha256:089485d186d2585b3a3bfc085c1607cc30b0c041430b1dc4de2b4802d78e48f2"
+}
