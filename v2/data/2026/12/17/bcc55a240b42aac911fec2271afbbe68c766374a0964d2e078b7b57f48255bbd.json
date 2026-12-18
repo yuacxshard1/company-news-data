@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "bcc55a240b42aac911fec2271afbbe68c766374a0964d2e078b7b57f48255bbd",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+  "title": "Amazon CloudWatch now supports AWS Config configuration items",
+  "summary": "Discover more about what's new at AWS with Amazon CloudWatch now supports AWS Config configuration items",
+  "body_markdown": "[Amazon CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html) now supports ingestion of[AWS Config](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html) configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and[Amazon CloudWatch Omni](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-omni.html) . AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured.\n\n\nAWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni, Logs Insights, or set up alarms on specific changes, such as an opened security group rule. In CloudWatch Omni, CIs sit alongside your logs, metrics, and traces, so you can ask the Omni agent what changed before an incident started. Central security teams can use CloudWatch telemetry enablement rules to consistently collect CIs and centralization rules to aggregate data across their AWS Organization into a single account and region.\n\n\nDelivery of AWS Config CIs to CloudWatch Logs is available in all AWS commercial Regions except Middle East (Bahrain). Delivery works with customer managed configuration recorders, and CIs are charged at standard CloudWatch Logs vended log rates.\n\n\nTo learn more, see[Delivering configuration items to Amazon CloudWatch Logs](https://docs.aws.amazon.com/config/latest/developerguide/monitoring-vended-logs.html) in the AWS Config Developer Guide and[Telemetry enablement rules](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/telemetry-config-rules.html) in the Amazon CloudWatch User Guide. For pricing, see the[Amazon CloudWatch pricing page](https://aws.amazon.com/cloudwatch/pricing/) .",
+  "published_at": "2026-12-17T18:00:00+00:00",
+  "first_seen_at": "2026-12-18T01:54:56.634152+00:00",
+  "content_hash": "sha256:ffb9671ef4633eeb2886f9ab5ea79a4d00b6ba5ff3bb05d641036ba37a582584"
+}

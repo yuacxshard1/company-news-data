@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c2cb666d4d8833a8eae42c98eddf1b68c83b8854ec1412828f505ac0a2384cf6",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+  "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+  "summary": "Discover more about what's new at AWS with AWS CloudFormation introduces stack alias to simplify stack renaming",
+  "body_markdown": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your stacks with new naming conventions, team structures, and business priorities as your organization evolves.\n\n\nA stack alias adds a new name to an existing stack, and you can use it in place of the stack name in any CloudFormation operation except stack creation. Previously, renaming a stack meant recreating it, which can trigger replacement of stateful resources such as databases. With stack alias, your resources, templates, and deployment history stay unchanged, because an alias only changes how you refer to a stack. Both names keep working, so you can move your scripts, pipelines, and tools over gradually and seamlessly. Common use cases include adopting new naming conventions and aligning stack names after company mergers and reorganizations.\n\n\nStack alias is available today at no additional cost in all AWS Regions where CloudFormation is available. To learn more, see[Stack alias](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stack-aliases.html) in the AWS CloudFormation User Guide and read[AWS CloudFormation now supports stack aliases to rename stacks without recreating them](https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/) on the AWS DevOps Blog for a detailed walkthrough.",
+  "published_at": "2026-12-17T22:00:00+00:00",
+  "first_seen_at": "2026-12-18T01:54:56.634152+00:00",
+  "content_hash": "sha256:ef15db1266c297ccf6feae9039f97128644e5c03144fef0ac41dedc035b6a2cd"
+}

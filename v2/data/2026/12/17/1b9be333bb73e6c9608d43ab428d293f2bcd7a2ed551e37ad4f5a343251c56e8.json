@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "1b9be333bb73e6c9608d43ab428d293f2bcd7a2ed551e37ad4f5a343251c56e8",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+  "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+  "summary": "Discover more about what's new at AWS with Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+  "body_markdown": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their own.\n\n\nMany organizations run machine learning across multiple AWS accounts, with separate accounts for each team, project, or environment. With cross-account sharing, a central team can buy training plans once and give them to the teams that need it. This raises utilization of reserved capacity while keeping each team's workloads in its own account.\n\n\nTo share a training plan, add it to an AWS RAM resource share and choose who can use it: specific AWS accounts, organizational units (OUs), or your entire organization in AWS Organizations. You can share a plan from the AWS RAM console or the AWS CLI.\n\n\nCross-account sharing is available in all AWS Regions where SageMaker Flexible Training Plans are available. Training plans are shared in the AWS Region where they were created. To get started, see[Setting up cross-account sharing for SageMaker training plans](https://docs.aws.amazon.com/sagemaker/latest/dg/training-plan-resource-sharing-ram.html) in the Amazon SageMaker AI Developer Guide.",
+  "published_at": "2026-12-17T08:00:00+00:00",
+  "first_seen_at": "2026-12-18T01:54:56.634152+00:00",
+  "content_hash": "sha256:aa5d31332df958a23057b5dcde074364600012713410eb22244383103d1fe880"
+}

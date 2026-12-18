@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "223d43a002f06d9c28d8fe6f642740b87f5105c3931a827705c0bfad2c27e1e2",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+  "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+  "summary": "Discover more about what's new at AWS with Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+  "body_markdown": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same plan's reserved capacity.\n\n\nThis means that one reservation can cover the full model development lifecycle. For example, you can train a model with training jobs, then evaluate and serve it on inference endpoints using the same capacity. You keep reserved capacity busy and avoid buying separate capacity for each stage.\n\n\nYou still choose a target resource type when you create a training plan. After the plan is created, you can add or remove eligible resource types at any time from the SageMaker AI console or the AWS CLI. To do this, pass the full list of resource types you want the plan to support.\n\n\nThis capability is available in all AWS Regions where SageMaker Flexible Training Plans are available. To learn more, see[Using a training plan with more than one resource type](https://docs.aws.amazon.com/sagemaker/latest/dg/training-plan-associate-resource-types.html) in the Amazon SageMaker AI Developer Guide.",
+  "published_at": "2026-12-17T08:00:00+00:00",
+  "first_seen_at": "2026-12-18T01:54:56.634152+00:00",
+  "content_hash": "sha256:e307f5aac5004821c50fdfb4a2b71e7b8ceba2b08bdbd349edde728a80cc4203"
+}

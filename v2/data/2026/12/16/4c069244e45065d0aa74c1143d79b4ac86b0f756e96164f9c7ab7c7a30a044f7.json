@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4c069244e45065d0aa74c1143d79b4ac86b0f756e96164f9c7ab7c7a30a044f7",
+  "company_key": "yc-flycode",
+  "company_name": "FlyCode",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.flycode.com/blog/how-payment-recovery-tools-charge",
+  "canonical_url": "https://www.flycode.com/blog/how-payment-recovery-tools-charge",
+  "title": "How Payment Recovery Tools Charge: Three Pricing Models Compared",
+  "summary": "The three pricing models payment recovery tools use, what each one pays the vendor for, and the questions to ask before you sign.",
+  "body_markdown": "## The three ways recovery tools charge\n\n\nMost failed payment recovery tools use one of three pricing models. They look alike on a pricing page, but they pay the vendor for very different things.\n\n\n### 1. A monthly subscription\n\n\nYou pay a fixed monthly fee by plan, by number of subscribers or by the revenue that churns each month. The fee is the same whether recovery goes up or not, so the vendor is paid for access to the tool, not for results.\n\n\n### 2. A share of all recovered revenue\n\n\nYou pay a percentage of every failed payment the tool recovers. It sounds like pay for performance, but it usually counts payments your billing platform would have recovered on its own. Stripe Smart Retries and the built-in retries in Recharge, Skio or Chargebee already recover a large share of failed payments, so part of the fee goes to revenue you were getting anyway.\n\n\n### 3. Pricing tied to recovery above your baseline\n\n\nYour baseline is the recovery rate your billing platform already reaches. The price is tied to what the tool recovers above that rate, so you pay for the lift and not for recoveries you already had.\n\n\n## How FlyCode prices\n\n\nFlyCode uses the third model. The free payment audit measures your baseline on your own payment data for the 12 months before FlyCode. After go-live, FlyCode charges only on the uplift above that baseline, and if it does not beat your baseline you pay nothing. There are no seats and no setup fees.\n\n\nAcross 407 subscription companies, the median lift in recovery rate over the billing platform’s own retries was 17.6%. That works out to a 5 to 9% lift in ARR.\n\n\n## Questions to ask any recovery vendor\n\n\n-\n\n\nIs the fee charged on all recoveries, or only on recoveries above my baseline?\n\n\n-\n\n\nHow is my baseline measured, and over what period?\n\n\n-\n\n\nDoes the fee change as my volume grows?\n\n\n-\n\n\nAre there seats, setup fees or a minimum fee?\n\n\n-\n\n\nDo your retries replace my billing platform’s retries or run on top of them?\n\n\nThe last question matters for cost as well as recovery. Two retry engines on the same card add up against Visa and Mastercard retry limits, and the networks charge fees above them.",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-18T01:18:19.922825+00:00",
+  "content_hash": "sha256:9f3881d6fe1210a6ccb8493d9d1b1c3afe75bc6fffa9aac4c8e3607d065a195a"
+}
