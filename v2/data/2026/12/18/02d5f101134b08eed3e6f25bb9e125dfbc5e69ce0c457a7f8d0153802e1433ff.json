@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "02d5f101134b08eed3e6f25bb9e125dfbc5e69ce0c457a7f8d0153802e1433ff",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+  "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+  "summary": "Discover more about what's new at AWS with AWS WAF introduces granular IP category labels for anonymization sources",
+  "body_markdown": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them.\n\n\nYou can use these labels in custom rules to tailor protections to your application. For example, you can rate limit residential proxy traffic on sign-in or checkout paths, challenge VPN traffic, or block anonymization network traffic from sensitive endpoints. The labels are available independently of the Anonymous IP managed rule group, and they don't change how requests are handled.\n\n\nIP category labels are available in all AWS Regions where AWS WAF is available, except the Middle East (Bahrain) Region. There is no additional charge for label generation. To get started, see[IP category labels in AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-ip-category-labels.html) .",
+  "published_at": "2026-12-18T08:00:00+00:00",
+  "first_seen_at": "2026-12-18T21:44:14.470886+00:00",
+  "content_hash": "sha256:18d1d21c061aa3adffc13f8e44d458bfa036fad43a415f1faf068727ba04651a"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "7a511daa16a0316a60de1a51e3061ff9a09022a450375d44077150f910e25adc",
+  "company_key": "yc-easypost",
+  "company_name": "EasyPost",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.easypost.com/blog/2026-12-18-updates-to-our-data-retention-policy/",
+  "canonical_url": "https://www.easypost.com/blog/2026-12-18-updates-to-our-data-retention-policy/",
+  "title": "Updates to Our Data Retention Policy",
+  "summary": "Starting February 9, 2027, EasyPost is shortening API data retention for purchased and unpurchased objects. Here's what's changing and how to prepare.",
+  "body_markdown": "At EasyPost, we’re committed to protecting your data and maintaining reliable, high-performing shipping infrastructure. As part of this commitment, we’re updating our Data Retention Policy to better manage the data accessible through our APIs and ensure the long-term scalability of our platform.\n\n\n##\n\n\nWhat’s changing?\n\n\nStarting **February 9, 2027** , we’re shortening the retention periods for the following objects:\n\n\n- **Purchased objects:** We’re reducing the retention period from 3 years to **1 year** .\n- **Unpurchased objects:** We’re reducing the retention period from 6 months to **7 days** .\n\n\nThese changes apply only to API endpoints used to retrieve, list, or interact with objects.\n\n\n**Historical data access through our reporting APIs and infrastructure is unaffected.** Customers who rely on historical data for reporting, reconciliation, or analytics can continue to use our[Reports API](https://docs.easypost.com/docs/reports) .\n\n\n##\n\n\nWhat does this mean for you?\n\n\nOnce these changes take effect, objects that exceed their respective retention periods will no longer be available for direct retrieval or interaction through the EasyPost API.\n\n\nFor example, if you create a shipment but don’t purchase a shipping label within 7 days, you’ll need to create a new shipment before purchasing a label.\n\n\n##\n\n\nHow can you prepare?\n\n\nWe encourage you to review your integrations ahead of these changes.\n\n\n- **Review your shipping workflows** to ensure they don’t rely on retrieving or purchasing unpurchased shipments more than 7 days after creation.\n- **Use the Reports API** for historical data access beyond the new retention periods.\n- **Store any object-level data** your business needs beyond the new retention periods in your own systems.\n\n\n##\n\n\nWhen will these changes take effect?\n\n\nThese changes will take effect on **February 9, 2027** . Please take the necessary steps to adjust your integrations and data strategy before this date.\n\n\n##\n\n\nHow can I learn more?\n\n\nFor more information, please refer to our[Data Retention support article](https://support.easypost.com/hc/en-us/articles/360042847591-Data-Retention) .\n\n\nIf you have additional questions or feedback, please reach out to your Customer Success Manager or email us atprivacy@easypost.com .",
+  "published_at": "2026-12-18T18:40:45+00:00",
+  "first_seen_at": "2026-12-18T20:56:33.478858+00:00",
+  "content_hash": "sha256:22186b94d4979af8c12eec291c8470c575be08b685966b2b5d1b806d7cde0893"
+}
