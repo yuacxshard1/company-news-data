@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8bbada26d6cd5e59ea8facfd00307c29e54ca5a1586986da0cf2a941ac99f897",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+  "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+  "summary": "Discover more about what's new at AWS with Amazon Aurora DSQL now supports PostgreSQL triggers",
+  "body_markdown": "[Amazon Aurora DSQL](https://aws.amazon.com/rds/aurora/dsql/) now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view.\n\n\nYou can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Triggers support WHEN conditions, UPDATE OF column lists, and transition tables, and constraint triggers can be deferred to the end of the transaction. You write trigger functions in PL/pgSQL, for example to record every status change on an orders table in an audit table.\n\n\nTriggers are available in all[AWS Regions](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) where Aurora DSQL is available, at no additional cost. To learn more, see[Triggers in Aurora DSQL](https://docs.aws.amazon.com/aurora-dsql/latest/userguide/working-with-triggers.html) in the Aurora DSQL User Guide.",
+  "published_at": "2026-12-18T19:23:00+00:00",
+  "first_seen_at": "2026-12-19T00:59:45.297516+00:00",
+  "content_hash": "sha256:55a9694381912d62b417a76000769da9caf9dd0861fd4ba1335180945201cd07"
+}

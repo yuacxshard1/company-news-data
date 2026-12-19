@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "90643172d2317eff7a3a3f8b9bc76f5a2a61d44769c34e27ac5d186172e3aa7f",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+  "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+  "summary": "Discover more about what's new at AWS with AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+  "body_markdown": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform.\n\n\nVersion 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. New accounts come with networking already set up. Second, AFT can vend accounts into controls-only OUs, meaning OUs that have controls enabled but no baseline. To improve supply-chain security, AFT adds two opt-in options that are off by default. AFT can verify the Terraform CLI against a SHA256 or SHA512 checksum, and it can enforce Terraform dependency lock files to keep provider versions consistent across AFT's account request and customization builds.\n\n\nAFT 1.25.0 is available in all AWS Regions where AFT is supported, including the AWS European Sovereign Cloud. To learn more about what's included in this release, visit the[AFT 1.25.0 release notes on GitHub](https://github.com/aws-ia/terraform-aws-control_tower_account_factory/releases/tag/1.25.0) .",
+  "published_at": "2026-12-18T22:43:00+00:00",
+  "first_seen_at": "2026-12-19T00:59:45.297516+00:00",
+  "content_hash": "sha256:24941d5658ee1616510efeb4d32e28968d2c767c09b4a48310f66a324e173d2d"
+}
