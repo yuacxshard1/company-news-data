@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8725839d81f0c3614829dd0bc6caedc1717b51cfec192f5cc0659d3ccad0330f",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/google-ai-studio-rate-limits-free-vs-paid-tiers-2026",
+  "canonical_url": "https://www.activepieces.com/blog/google-ai-studio-rate-limits-free-vs-paid-tiers-2026",
+  "title": "Google AI Studio Rate Limits: Free vs Paid Tiers, 2026",
+  "summary": "Google AI Studio rate limits are set per tier and model in requests per minute, tokens per minute, and daily quotas. Know these for automation.",
+  "body_markdown": "## What 429 rate limit errors mean\n\n\n### Gemini API 429 RESOURCE_EXHAUSTED error explained\n\n\nWhen the Gemini API returns a 429, it is an HTTP error with status` RESOURCE_EXHAUSTED` . Its message and details name the quota that tripped, which tells you whether you hit a per-minute or a daily limit.\n\n\nInside the error body you'll find the quota metric and a quota ID. Those names carry the window (per minute or per day), the dimension (requests or input tokens) and the tier.\n\n\nSome responses also include a retry hint, a suggested delay before the next attempt.\n\n\nIf it asks for a short pause, you hit a per-minute limit, and waiting or spacing requests clears it.\n\n\nIf the quota ID names a daily limit, the pause is irrelevant, because retrying will keep failing until the daily window resets. Because limits apply per project, another script or teammate sharing the project can exhaust the quota you thought was yours.\n\n\nIf your automation tool has an audit log, it records each flow change, who made it, and when. If a burst of 429s lines up with someone changing a job in the same project, you have found the real consumer.\n\n\nFixing a 429 inside a workflow means adding steps: a delay between calls, a retry, a check on the error.\n\n\n[Activepieces](https://www.activepieces.com/) counts a flow run as 1 credit however many steps sit inside it, so the paced, retrying ten-step version costs the same as the two-step loop that tripped the limit, and the free plan's 1,000 credits a month count runs, not steps.\n\n\nUnder per-task or per-module billing, the careful build would cost more than the careless one.\n\n\n### 503 and 400 errors that are not rate limits\n\n\nWhen you get a 503` UNAVAILABLE` , the model is overloaded on Google's side. It's not tied to your quota, so a higher tier or a trimmed prompt won't fix it. Retry with exponential backoff, or switch to another model if the delays persist.\n\n\nWhen you get a 400, the request itself is wrong.` INVALID_ARGUMENT` points to a malformed body or an unsupported parameter.\n\n\n` FAILED_PRECONDITION` usually points to account or region conditions, such as free-tier access not being available where you are calling from. Retrying either one only wastes calls.",
+  "published_at": "2026-12-19T14:04:58+00:00",
+  "first_seen_at": "2026-12-19T17:33:19.912087+00:00",
+  "content_hash": "sha256:2712161f9ab9fc247882cc6697c72ef2b6280c8e3c8d09cfcb5e25945017666b"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "55fda051d6403410812fb69cc827a5f351dce034057e801beba61f88445b36b6",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/openai-mcp-what-the-default-settings-allow-2026",
+  "canonical_url": "https://www.activepieces.com/blog/openai-mcp-what-the-default-settings-allow-2026",
+  "title": "OpenAI MCP: What the Default Settings Allow (2026)",
+  "summary": "OpenAI MCP is OpenAI's protocol for products to call remote tools. See what went wrong with the 02:10 approval failure.",
+  "body_markdown": "## Activepieces as an MCP server for OpenAI models\n\n\nTo give an OpenAI model a short, reviewed list of actions instead of a vendor's whole API, Activepieces lets you expose a chosen set of workflows as one MCP server, built from a catalogue of 753 integrations in an MIT-licensed core, which means the model can't perform any action you haven't reviewed.\n\n\n### When a workflow server beats a raw API\n\n\nYou have three generic routes. You can hand-build an MCP server, which gives you full control but makes you responsible for every tool definition and its upkeep.\n\n\nYou can point the model at a vendor-hosted server, which is quick, but you inherit whatever tool list the vendor decided to publish. Or you can put a workflow tool in between.\n\n\n[Activepieces](https://www.activepieces.com/blog/activepieces-vs-node-red-which-tool-wins-in-2026) wraps services such as Gmail for email and Google Sheets for spreadsheets in connectors it calls pieces, so the model gets the narrow action you built instead of the vendor's whole API, and those pieces sit in an MIT-licensed core you can read.\n\n\n450 integrations are listed on the library page below, under a \"Connect all your tools\" heading and sorted by popularity, with plain building blocks like Webhook and HTTP alongside the named services, so your tool is probably already integrated.\n\n\nThat breadth is exactly why curation matters: the useful move is to expose a handful of flows, not the catalogue.\n\n\nExpose a flow and it becomes one tool the model can call. A flow that \"appends a row to the intake sheet\" is a far narrower grant than a raw spreadsheet API that can also delete tabs.\n\n\nBecause you design the flow, you decide its inputs, and a reviewer can read the whole action set in a few minutes. That's the unscoped-tool-list problem addressed at the source.\n\n\n### What a curated MCP server doesn't replace\n\n\nNarrowing what the model can reach is all a curated server does. It doesn't decide whether a given call should run.\n\n\nApproval of tool calls still belongs to the OpenAI side of the connection, so keep manual approval on for any flow that writes, sends or deletes.\n\n\nNor does it cap spend by itself. A flow that calls a paid service can still be triggered repeatedly by a looping model, so set usage limits where the model is billed and at each service your flows call.\n\n\nFinally, a reviewed list only stays reviewed if someone owns it. Adding a flow to the server is a permissions change, and it deserves the same sign-off as any other.",
+  "published_at": "2026-12-19T13:43:35+00:00",
+  "first_seen_at": "2026-12-19T17:33:19.912087+00:00",
+  "content_hash": "sha256:824487fa3b51041231d6c08e2b3764d90ef848771b1be501f405af68733cc577"
+}
