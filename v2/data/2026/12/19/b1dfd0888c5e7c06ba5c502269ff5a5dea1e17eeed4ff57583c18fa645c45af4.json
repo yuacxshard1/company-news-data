@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "b1dfd0888c5e7c06ba5c502269ff5a5dea1e17eeed4ff57583c18fa645c45af4",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/davinci-resolve-automation-how-to-start-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/davinci-resolve-automation-how-to-start-2026-guide",
+  "title": "DaVinci Resolve Automation: How to Start (2026 Guide)",
+  "summary": "DaVinci Resolve automation saves time on repetitive clip and effects tasks.",
+  "body_markdown": "## Automate the work around Resolve with Activepieces\n\n\nEditing inside Resolve is beyond[Activepieces](https://www.activepieces.com/pricing) , a workflow automation tool that MoneyGram, Moneypenny, Alan and FundingSocieties run, but it can take over the hand-offs that follow a finished render: the message, the log entry and the file forward.\n\n\nResolve stays responsible for the edit, and Activepieces handles everything after it.\n\n\n### When to use a file management tool\n\n\nOne working hour goes to file management, according to[Clipto's breakdown of creative working time](https://www.clipto.com/blog/digital-asset-management-for-video-editors) . That hour never touches the timeline.\n\n\nIt's made of small, repeatable steps: telling a producer a render is done, noting it in a tracker, moving the file to where the client can see it. Those steps are what a trigger-based tool can absorb.\n\n\nIt isn't always worth adding. If a finished render needs only one follow-up, such as a Slack message (the team chat app), a short script that posts straight to Slack's incoming webhook is enough. There's nothing extra to host or maintain.\n\n\nWhen one render should fan out to several destinations, or when someone who doesn't write code needs to change what happens next without editing a script, Activepieces earns its place, and flows are unlimited on every plan, including free, so adding a flow per destination or client costs nothing extra.\n\n\n### A render-complete notification workflow\n\n\nThe setup has two halves. In Resolve, a short Python script uses the scripting API to watch the render queue and, when the job finishes, sends a webhook (an HTTP request carrying the job details) to a URL.\n\n\nIn Activepieces, a flow with a webhook trigger listens at that URL and starts whenever the request arrives, and the free plan's 1,000 credits a month cover the runs it triggers.\n\n\nThe flow then branches into three outputs, a Slack message, a spreadsheet row and a file forward, and the run still counts as 1 credit however many steps it has.\n\n\nReading the diagram left to right, only the first box lives inside Resolve, so any change to the outputs is made in the flow and never touches the script.\n\n\nKeep the script's job small: report the project name, the output path and the status. The flow does the rest.\n\n\nIt posts the message to the right channel, appends a row so there's a record of what was delivered and when, and forwards the file to the next person or folder.\n\n\nYou can swap or remove any branch without re-testing the Resolve side. That separation is the reason to use the tool at all.",
+  "published_at": "2026-12-19T17:26:04+00:00",
+  "first_seen_at": "2026-12-19T20:44:08.707174+00:00",
+  "content_hash": "sha256:aefb58445ece260e28b53d961f3f777ffd652de9f46fc8407c0d6ab857863b11"
+}

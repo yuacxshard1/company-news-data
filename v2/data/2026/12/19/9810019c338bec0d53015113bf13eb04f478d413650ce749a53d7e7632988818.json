@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9810019c338bec0d53015113bf13eb04f478d413650ce749a53d7e7632988818",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/kiro-automation-what-it-is-and-how-to-use-it-2026",
+  "canonical_url": "https://www.activepieces.com/blog/kiro-automation-what-it-is-and-how-to-use-it-2026",
+  "title": "Kiro Automation: What It Is and How to Use It (2026)",
+  "summary": "Kiro automation uses steering files, agent hooks, and the CLI to manage workflows. Configure each of these three components for your environment.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Is Kiro automation free to use?\n\n\nYou pay for your Kiro plan, not for the mechanisms, because steering files, hooks and the CLI are features of Kiro itself and aren't priced individually. Kiro does offer a free plan.\n\n\nThis article states prices and usage limits as of its date, but the pricing page is the authority on those and they change. Check it before you commit a team to a workflow. *Source: Kiro documentation, checked 19 Dec 2026.*\n\n\n**With the IDE closed, hooks can't run** .\n\n\nThey are an IDE feature that fires on events inside the editor, such as saving a file, so a closed IDE means nothing triggers.\n\n\nFor unattended or scheduled work, use the CLI, which runs from a terminal or a CI job. *Source: Kiro documentation, checked 19 Dec 2026.*\n\n\n### Does Kiro work with Zapier or n8n?\n\n\nYes, indirectly. Neither tool is part of Kiro, so they act as the connector: an outside event, such as a new ticket, starts a workflow step that runs the Kiro CLI on a machine you control.\n\n\nKeep the project rules in steering files, so the outside tool only decides when to start the work and never what the work should be. *Source: Kiro documentation, checked 19 Dec 2026.*\n\n\n### Why is my Kiro hook not triggering?\n\n\nMost often, the event and what you actually did don't match. The first thing to check is whether the hook is enabled.\n\n\nNext, check that its trigger event is the one you're producing, and that any file pattern really matches the file you edited. A hook scoped to one folder will never fire on a file outside it.\n\n\nIf a hook starts and then seems to vanish, test it with a short task first, because the documentation sets a default timeout of 60 seconds for command hooks, which you can change or disable with 0. That separates a trigger problem from a long-running one.\n\n\nIf the symptom is a steering file being ignored rather than a hook, look at its inclusion mode instead. Steering files can be included always, only when a matching file is in play, or only when you pull them in manually.\n\n\nIt looks like a bug when a file set to match certain files stays silent in every other conversation, but that is the setting doing its job.\n\n\nCheck your hardware too, because it is a separate cause of sluggish behavior.\n\n\nThe documentation gives minimum and recommended memory for the IDE, and a machine below the minimum can make hooks look unresponsive, so check your system against those figures before debugging the hook itself. *Source: Kiro documentation, checked 19 Dec 2026.*",
+  "published_at": "2026-12-19T18:41:58+00:00",
+  "first_seen_at": "2026-12-19T20:44:08.707174+00:00",
+  "content_hash": "sha256:db025c59036f7ee010b4eaee4db578c12545c92e50c1ce23276fc517f58655cf"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f4439d130dee2bef020b2da2d8536e308dd7f0b72ae6d403672fb387ae7a926e",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/automate-gemini-omni-12-flash-api-tutorial-2026",
+  "canonical_url": "https://www.activepieces.com/blog/automate-gemini-omni-12-flash-api-tutorial-2026",
+  "title": "Automate Gemini Omni 1.2 Flash: API Tutorial (2026)",
+  "summary": "Automate Gemini Omni 1.2 Flash by creating API credentials, testing a single request, then connecting to automation tools for scheduling.",
+  "body_markdown": "## Frequently asked questions\n\n\nOnce the Monday flow runs unattended, five questions tend to surface, and each answer below was checked against Google's own pages on 2026-12-19.\n\n\n### Is Gemini Omni 1.2 Flash free to use through the API?\n\n\nRead this model's own row on the pricing page instead of assuming free access carries over from other Gemini models, since it's set per model. If the row lists no free tier, your first scheduled run is already billed. Source:[Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) , checked 2026-12-19.\n\n\n### Why does the API say the model was not found?\n\n\nAlmost always the model ID in your request doesn't exactly match the ID Google publishes. The display name in articles and menus isn't the string the API wants, and a stray space or a guessed version suffix returns the same error.\n\n\nCopy the ID from the models page, paste it into the request, and re-run the single call before touching the schedule. Source:[Gemini models](https://ai.google.dev/gemini-api/docs/models) , checked 2026-12-19.\n\n\n### Can I use Gemini Omni 1.2 Flash without writing code?\n\n\nYes, for testing. Google AI Studio lets you send a prompt and see the response with no code, which is a quick way to confirm your prompt works before building the flow.\n\n\nFor the scheduled version, a no-code automation tool can make the same authenticated HTTP request, so the call you proved by hand is the call the tool repeats. Source:[Google AI Studio](https://aistudio.google.com/) , checked 2026-12-19.\n\n\n### How do I avoid surprise bills when automating it?\n\n\nCap what a single run can send, and watch usage after the first few runs. A trigger that fires more often than you intended, or a sheet that grows past what you meant to send, multiplies cost silently because nobody is watching the individual calls.\n\n\nKeep the weekly prompt to the rows you need, and check billing and rate-limit pages for the controls available on your account. Source:[Gemini API billing](https://ai.google.dev/gemini-api/docs/billing) , checked 2026-12-19.\n\n\n### Will the model ID change when Google retires or updates it?\n\n\nIt can, so treat the ID as configuration rather than something buried in the flow. Google publishes model updates and retirements in its changelog, and a retired ID fails the same way a mistyped one does.\n\n\nStore the ID in one place, and when a run starts returning \"not found\" after weeks of working, check the changelog first. Source:[Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog) , checked 2026-12-19.",
+  "published_at": "2026-12-19T17:52:00+00:00",
+  "first_seen_at": "2026-12-19T20:44:08.707174+00:00",
+  "content_hash": "sha256:2f1720a6fd15bbc9c55af0f4d0ca67f7eb71e22f5887060ae3e797993d7ebd44"
+}

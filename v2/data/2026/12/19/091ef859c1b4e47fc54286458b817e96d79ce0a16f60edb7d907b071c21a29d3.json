@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "091ef859c1b4e47fc54286458b817e96d79ce0a16f60edb7d907b071c21a29d3",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/invideo-ai-workflow-how-to-make-videos-fast-2026",
+  "canonical_url": "https://www.activepieces.com/blog/invideo-ai-workflow-how-to-make-videos-fast-2026",
+  "title": "Invideo AI Workflow: How to Make Videos Fast (2026)",
+  "summary": "Invideo AI workflow uses one prompt to generate your video, then targeted editing fixes issues without regeneration. You'll know when editing saves time.",
+  "body_markdown": "## A prompt structure that cuts regeneration\n\n\nName the audience, goal, length, tone, structure, voice, source material and exclusions in the first prompt, and the first draft lands close enough that you edit it instead of regenerating.\n\n\nCompare \"Make a video about our new app\" with \"A 60-second launch video for freelance designers, aimed at getting them to start a trial, in a confident, plain tone. Open with the invoicing problem, show three features, close on the trial offer.\n\n\nUse a calm female voiceover, draw facts only from the pasted feature list, and leave out competitor names and pricing.\"\n\n\nWhen the first prompt forces the tool to guess every decision, each guess you disagree with becomes another full regeneration. The second leaves little to guess, so what remains are small fixes.\n\n\nMake those fixes edits: swap one scene, reword one line, change the voice. Regenerate only when the premise or structure is wrong, because that's the one problem an edit can't repair.\n\n\n### Invideo AI cost per finished video minute\n\n\nThe stakes show up in cost per finished minute.[Invideo's cost FAQ](https://invideo.io/faq/how-much-does-it-cost-to-produce-one-minute-of-ai/) puts an animated episode at $315, a horror short at $580, a stylized short at $643 and a brand promo at $750.\n\n\nPer minute, a brand promo therefore **costs more than twice an animated episode** , so style and scope choices set your budget before you write a word.\n\n\nOutside video generation, the same discipline applies.\n\n\nA four-step agent flow in a workflow builder shows it clearly: the final \"SEO blog writer\" step carries a long prompt covering a 2,000-word length, keyword placement, tone and structure, and it pulls the topic and keyword data from earlier steps through variable references.\n\n\nBecause the specification lives in one place and the inputs arrive automatically, the output needs a light edit rather than a rewrite.\n\n\nActivepieces builds exactly that shape: place an Agent step beside a deterministic step in the flow builder, and the run trace logs one execution from the brief to the finished draft, not two systems bridged by a callback.\n\n\nMoneyGram and Moneypenny run Activepieces in production, and the core is MIT-licensed, so the flow builder and its trace are there to open and read.",
+  "published_at": "2026-12-19T17:18:39+00:00",
+  "first_seen_at": "2026-12-19T20:44:08.707174+00:00",
+  "content_hash": "sha256:a57e5fe90f83ea0661b8672637b4f43a309a96c9566c6872b58c79c9289d98ce"
+}

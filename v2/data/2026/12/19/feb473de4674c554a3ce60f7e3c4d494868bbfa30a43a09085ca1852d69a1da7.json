@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "feb473de4674c554a3ce60f7e3c4d494868bbfa30a43a09085ca1852d69a1da7",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/logic-pro-workflow-tips-and-tutorials-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/logic-pro-workflow-tips-and-tutorials-2026-guide",
+  "title": "Logic Pro Workflow: Tips and Tutorials (2026 Guide)",
+  "summary": "Logic Pro workflow gets faster with templates, Key Commands, and Smart Controls configured once. Skip repetitive setup and start working immediately.",
+  "body_markdown": "## Building a Logic Pro template\n\n\nBuild the template once in an empty project. Lay out tracks, buses, sends and output routing, save it with File > Save as Template, then set recording and backup defaults and test it. Every later session then starts from your routing instead of rebuilding it.\n\n\n### Stage 1: Save a track and bus layout as a template\n\n\nStart from a new empty project and add only what you reach for in nearly every session. That means the audio and software instrument tracks you use most, plus the buses and auxiliary channels that carry shared effects.\n\n\nCreate the sends on your tracks and point them at those buses, so a reverb or delay return is already wired when you need it. Then set the output routing: which tracks feed which buses, and where the buses land on the stereo output.\n\n\nName and colour everything now. A track called \"Vox Lead\" costs nothing to find, while \"Audio 14\" costs a search every time.\n\n\nWhen the layout is right, choose File > Save as Template and give it a name that says what it's for. Logic Pro stores it with the other templates, so it appears in the template chooser whenever you make a new project.\n\n\n> A track called \"Vox Lead\" costs nothing to find, while \"Audio 14\" costs a search every time.\n\n\n### Stage 2: Set recording and backup defaults\n\n\nNext, set the defaults that protect your takes. Open File > Project Settings > Recording and choose how overlapping recordings and take handling should behave. Project Settings belong to the project, so they travel inside the template once you save again.\n\n\nNot everything travels with the template. Autosave and backup options sit in the Project Handling pane of Logic Pro > Settings > General, and they belong to the application, not to the template.\n\n\nSet them once on each Mac you work on, because a template opened elsewhere won't carry them.\n\n\nIf you changed Project Settings after Stage 1, repeat File > Save as Template and replace the earlier version so the template matches what you configured.\n\n\n### Check: open a new project from the template\n\n\nClose the working project and choose File > New from Template. Pick the template you saved and confirm four things: the track names and order, the sends reaching their buses, the output routing, and the recording settings under Project Settings.\n\n\nFix anything wrong in the template itself, not in the new project, and save the template again.",
+  "published_at": "2026-12-19T17:54:45+00:00",
+  "first_seen_at": "2026-12-19T20:44:08.707174+00:00",
+  "content_hash": "sha256:040e43930b184548c781f3608c0f100c9eaf2408c2a58bbb0a26cdf7e67e8324"
+}
