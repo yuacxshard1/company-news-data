@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4c5d2f2c8c12d599cc723b93b7b342cea7f0ff6c4613c330b653071cc5f903a5",
+  "company_key": "yc-supabase",
+  "company_name": "Supabase",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://supabase.com/changelog/log-volume-control",
+  "canonical_url": "https://supabase.com/changelog/log-volume-control",
+  "title": "Log Volume Control for Studio logs",
+  "summary": "Log Volume Control for Studio logs",
+  "body_markdown": "## What's new\n\n\nLog Volume Control is a new project-level setting that switches what Studio shows in your logs between **All** and **Errors Only** . It's a single, project-wide switch, not a per-source or per-level control.\n\n\nIt's also a direct response to[your feedback on the logs usage-based pricing announcement](https://github.com/orgs/supabase/discussions/50925) . Errors Only keeps ingest costs down on projects where you don't need full logging all the time — ahead of[pricing enforcement in 2027](https://supabase.com/changelog/50925-logs-usage-based-pricing) .\n\n\nSwitch to **Errors Only** and Studio hides non-error rows across every log source, Edge, Edge Functions, PostgREST, Auth, Storage, Postgres, Edge Function runtime, Pipelines, Realtime, Supavisor, PgBouncer, Multigres, and Compute, so only HTTP 4xx/5xx responses and error-level rows remain visible. Filtered logs are also excluded from your project's ingest billing.\n\n\nThe default is **All** , so nothing changes until you opt in.\n\n\n## How to use it\n\n\nSince Log Volume Control is in Beta, first enable it from Feature Previews in your organization's Studio settings. Then open your project's log settings and switch from All to Errors Only.\n\n\n## Why we built this\n\n\nLogs are noisy, and that makes real problems hard to find. Log Volume Control is a simple way to cut that noise, and a first step before broader Debug Mode controls.",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-19T08:49:26.065817+00:00",
+  "content_hash": "sha256:ef87db6c0a13559df2cff00a31116598670a3afd00f1331d7546a6db58a3cc6b"
+}
