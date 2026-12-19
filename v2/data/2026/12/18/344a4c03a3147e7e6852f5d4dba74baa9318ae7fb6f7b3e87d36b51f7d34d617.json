@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "344a4c03a3147e7e6852f5d4dba74baa9318ae7fb6f7b3e87d36b51f7d34d617",
+  "company_key": "yc-tetrascience",
+  "company_name": "TetraScience",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.tetrascience.com/blog/governed-labels-help-your-data-show-up-where-it-should",
+  "canonical_url": "https://www.tetrascience.com/blog/governed-labels-help-your-data-show-up-where-it-should",
+  "title": "New In Tetra 4.7: Governed Labels Help Your Data Show Up Where It Should",
+  "summary": "In Tetra 4.7, an admin can govern a label: its values come from an approved list, like your study IDs, or follow a format, like a date. Fix things once, at the connection.",
+  "body_markdown": "Lab data reaches the right ELN or LIMS entry through labels like study ID and sample ID. One typo breaks that: a single missing hyphen splits one study into two, and a search for ABC-101 never finds the files labeled ABC 101.\n\n\nIn Tetra 4.7, an admin can govern a label: its values come from an approved list, like your study IDs, or follow a format, like a date.\n\n\nEdit a file, and a value that’s off the list is marked Invalid. The picker offers the approved study IDs, and a near miss is caught before it’s saved: pick the approved value, or keep yours on purpose.\n\n\nOlder values don’t fix themselves. The label’s page lists every value that’s off the list and where it comes from. If a connection was set up with ABC 101, every file it brings in has it too.\n\n\nFix it once, at the connection, and new files from that instrument arrive with the approved ID.\n\n\nGoverned labels are in Limited Availability. Ask your account leader to turn them on. See the[Tetra v4.7.0 release notes](https://developers.tetrascience.com/docs/tdp-v470-release-notes) , and learn more in the[Governed Labels user docs](https://developers.tetrascience.com/docs/governed-labels) .\n\n\n‍",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "first_seen_at": "2026-12-18T23:19:01.217720+00:00",
+  "content_hash": "sha256:ba54773766994b29cc3a8817dee9cf5959b2385e05417257a086e12e74ad2e5f"
+}

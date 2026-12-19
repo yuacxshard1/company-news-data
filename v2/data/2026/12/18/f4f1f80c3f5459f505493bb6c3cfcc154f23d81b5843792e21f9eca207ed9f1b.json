@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f4f1f80c3f5459f505493bb6c3cfcc154f23d81b5843792e21f9eca207ed9f1b",
+  "company_key": "yc-raycast",
+  "company_name": "Raycast",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.raycast.com/changelog/macos/2-18",
+  "canonical_url": "https://www.raycast.com/changelog/macos/2-18",
+  "title": "✨ Introducing Raycast Agents",
+  "summary": "View what's new in Raycast v2.18",
+  "body_markdown": "[v2.18](https://www.raycast.com/changelog/macos/2-18) December 17, 2026\n\n\nIntroducing[Raycast Agents](https://raycast.com/agents) , our new app for coding and longer tasks with AI. It's a separate download for your Mac, and it's free with the Claude or ChatGPT subscription you already have. Run` Get Raycast Agents` to install it.\n\n\nPoint it at a repo and describe a feature or a bug. Your agent works in its own worktree, shows you every change to review and takes it all the way to a merged pull request. We've been building Raycast with it for the last several months. It can use your browser, your apps and the extensions you've set up in Raycast.\n\n\nWe made sure it works great with your team too. Share anything your agents make with a link, or work in the same threads with shared projects.[Request early access](https://www.raycast.com/agents) for your team.\n\n\nAI Chat, Quick AI and AI Commands stay in Raycast and work like they do today. When you first open Raycast Agents, you can bring over your recent chats and memory.\n\n\nRead more in our[blog post](https://www.raycast.com/blog/introducing-raycast-agents) .\n\n\n## ✨ New\n\n\n- **Dictation** : Report a problem with a dictation with AI, like “report my last dictation, it came out in the wrong language”\n- **Extensions** : HUDs shown by extensions can now offer up to two actions\n\n\n## 💎 Improvements\n\n\n- **Browser** : Files larger than 50 MB can now be uploaded to web pages in Chromium browsers and Safari with AI\n- **Extensions** : Launching a command from a disabled extension now says which extension is disabled\n- **Screen Awareness** : Permission prompts now use the name macOS 27 gives the Accessibility permission, Device Control and Data Access\n\n\n## 🐞 Fixes\n\n\n- **AI Chat** : Fixed AI refusing to use your browser for a shared link even when you asked it to\n- **AI Chat** : Fixed ChatGPT subscription models not being able to run Terminal commands when you mention the Terminal extension\n- **AI Chat** : Fixed subscription setup rows in the model picker being cut off. They now read Enable Claude Subscription or Enable ChatGPT Subscription\n- **Extensions** : Fixed Copy Error and Copy Logs doing nothing on an extension's failure HUD after the command finished\n- **Extensions** : Fixed lists and grids briefly showing the default No Results state before their items appeared\n- **General** : Fixed the input source Raycast switches to staying on the app you return to when macOS switches to each document's input source\n- **System** : Fixed reading the selected text failing in apps that only report where the selection is, for example Safari.",
+  "published_at": "2026-12-18T21:19:55+00:00",
+  "first_seen_at": "2026-12-17T16:43:52.826291+00:00",
+  "content_hash": "sha256:65cea01bb0ef4b03bdc1877db1d0e2601d8cfb6b2ce55511e22f541e8fd45b6c"
+}

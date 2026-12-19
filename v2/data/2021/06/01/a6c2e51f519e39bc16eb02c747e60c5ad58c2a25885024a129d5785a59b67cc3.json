@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a6c2e51f519e39bc16eb02c747e60c5ad58c2a25885024a129d5785a59b67cc3",
+  "company_key": "apple",
+  "company_name": "Apple",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+  "canonical_url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+  "title": "Scaling Laws for Speech-Only Language Models",
+  "summary": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only…",
+  "body_markdown": "[Error-driven Pruning of Language Models for Virtual Assistants](https://machinelearning.apple.com/research/error-driven-pruning)\n\n\nJune 1, 2021\n\n\n[research area Speech and Natural Language Processing](https://machinelearning.apple.com/research/?domain=Speech%20and%20Natural%20Language%20Processing)\n\n\n[conference ICASSP](https://machinelearning.apple.com/research/?event=ICASSP)\n\n\nLanguage models (LMs) for virtual assistants (VAs) are typically trained on large amounts of data, resulting in prohibitively large models which require excessive memory and/or cannot be used to serve user requests in real-time. Entropy pruning results in smaller models but with significant degradation of effectiveness in the tail of the user request distribution. We customize entropy pruning by allowing for a keep list of infrequent n-grams that…\n\n\n[Read more](https://machinelearning.apple.com/research/error-driven-pruning)\n\n\n[Finding Local Destinations with Siri’s Regionally Specific Language Models for Speech Recognition](https://machinelearning.apple.com/research/regionally-specific-language-models)\n\n\nAugust 9, 2018\n\n\n[research area Speech and Natural Language Processing](https://machinelearning.apple.com/highlights?domain=Speech%20and%20Natural%20Language%20Processing)\n\n\nThe accuracy of automatic speech recognition (ASR) systems has improved phenomenally over recent years, due to the widespread adoption of deep learning techniques. Performance improvements have, however, mainly been made in the recognition of general speech; whereas accurately recognizing named entities, like small local businesses, has remained a performance bottleneck. This article describes how we met that challenge, improving Siri’s ability to recognize names of local POIs by incorporating knowledge of the user’s location into our speech recognition system. Customized language models that take the user’s location into account are known as *geolocation-based language models* (Geo-LMs).\n\n\nThese models enable Siri to better estimate the user’s intended sequence of words by using not only the information provided by the acoustic model and a general LM (like in standard ASR) but also information about the POIs in the user’s surroundings.\n\n\n[Read more](https://machinelearning.apple.com/research/regionally-specific-language-models)",
+  "published_at": "2021-06-01T00:00:00+00:00",
+  "first_seen_at": "2026-12-18T23:43:38.713339+00:00",
+  "content_hash": "sha256:43933f1f74dd832e0ed97f2eca6bf07cf2133380449ac8aebd17a67aff6b2fdc"
+}
