@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "48cbc149ffee1a441ceebf1fe3f9e14a7c6df1fda837715b331f737aaab8cfae",
+  "company_key": "yc-virtualmin",
+  "company_name": "Virtualmin",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://forum.virtualmin.com/t/virtualmin-podman-module-2-4-0-released/138543",
+  "canonical_url": "https://forum.virtualmin.com/t/virtualmin-podman-module-2-4-0-released/138543",
+  "title": "Virtualmin Podman module 2.4.0 released",
+  "summary": "Howdy all, We’ve rolled out Virtualmin Podman 2.4.0 to all Virtualmin repos. Changes since Virtualmin Podman 2.3.0: Add bulk image upgrades for releases the recipe allows, with minor and patch updates first Add an explicit image tag requirement for known major upgrades of standalone containers and recipe databases Add PostgreSQL data migration when you select a new major version in a supported recipe Add a Habitat recipe for local community social networks Add Rave webmail recipe Add a warni...",
+  "body_markdown": "# [Virtualmin Podman module 2.4.0 released](https://forum.virtualmin.com/t/virtualmin-podman-module-2-4-0-released/138543)\n\n\n[News](https://forum.virtualmin.com/c/news/5)\n\n\n[pro-only](https://forum.virtualmin.com/tag/pro-only)\n\n\n[Ilia](https://forum.virtualmin.com/u/Ilia)\n\n\nDecember 20, 2026, 1:24am 1\n\n\nHowdy all,\n\n\nWe’ve rolled out Virtualmin Podman 2.4.0 to all Virtualmin repos.\n\n\nChanges since Virtualmin Podman 2.3.0:\n\n\n- Add bulk image upgrades for releases the recipe allows, with minor and patch updates first\n- Add an explicit image tag requirement for known major upgrades of standalone containers and recipe databases\n- Add PostgreSQL data migration when you select a new major version in a supported recipe\n- Add a Habitat recipe for local community social networks\n- Add Rave webmail recipe\n- Add a warning before moving servers with Podman apps\n- Fix to hide the pod logs option when Podman does not support it\n- Fix to show the correct installed app version after a recipe update\n- Fix to show when a newer app version is available in the recipe catalog\n- Fix Karakeep installation by using the project’s own Chrome image\n- Update the container images used by recipes\n\n\n2 Likes",
+  "published_at": "2026-12-20T01:24:50+00:00",
+  "first_seen_at": "2026-12-20T03:49:50.438008+00:00",
+  "content_hash": "sha256:f391856d3a7669d552cf2faa387aa74ddac28bc0e077340641042f8834880488"
+}

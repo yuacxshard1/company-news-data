@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e4e67bf19b0f2164fa7a9305da0998a166ef2384fe96b495f075352b1843ef3e",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/davinci-resolve-mcp-server-setup-guide-2026",
+  "canonical_url": "https://www.activepieces.com/blog/davinci-resolve-mcp-server-setup-guide-2026",
+  "title": "DaVinci Resolve MCP Server: Setup Guide (2026)",
+  "summary": "DaVinci Resolve MCP is a local program that exposes Resolve's scripting API as tools an AI client can call. Find out what tasks it can automate.",
+  "body_markdown": "## What people do with Resolve MCP in practice\n\n\nThe best-covered uses are housekeeping on markers, metadata, bins and render jobs. Those are the areas where Resolve's scripting API is well covered, while grading and Fusion work stay shallow.\n\n\n### Managing markers, metadata and bins with Resolve MCP\n\n\nFor housekeeping, the READMEs describe adding, listing and removing markers on timelines and clips, reading and writing clip metadata, and creating bins and moving media between them.\n\n\nThese jobs are repetitive by hand and easy to verify afterwards. Tagging dailies, filling in scene and take fields or sorting a messy media pool is where an assistant saves the most time with the least risk.\n\n\nExpect less from grading. The scripting API offers little beyond applying stills, LUTs and existing grades, so a request like \"make this shot warmer\" has nothing to act on.\n\n\nFusion is similar: an assistant can reach compositions in limited ways, but it won't design a node graph for you reliably.\n\n\n### Running Resolve render queue jobs through MCP\n\n\nIn the render queue, servers let you add a job for a timeline, point it at an output folder, start rendering and check progress.\n\n\nThe catch is that the server can only use what Resolve already knows. Build your render presets in the Resolve interface first and have the assistant call them by name, rather than asking it to invent settings the API may not accept.\n\n\n### Where a workflow tool fits after the render\n\n\nOnce a render finishes, the work moves outside Resolve: copying the file to storage, notifying a client, renaming it or logging it in a tracker. A separate workflow automation tool can watch for the finished file and handle those steps without ever driving Resolve.\n\n\nThat split keeps each tool to what it does well. The MCP server works inside the project through the scripting API, while[Activepieces](https://www.activepieces.com/) , which has no official Resolve integration and never controls Resolve, picks up the exported file.\n\n\nConnecting a integration is the only registration step **across its 753 integrations** : the same integration runs as a step in a flow and as a tool on the project's MCP server, so the Claude or Cursor client that queued the render can also call the upload, notify and review-link steps.\n\n\nThere is no second catalog to publish to and no export step, and you can see the one action serving both roles in packages/integrations in the open source repo.",
+  "published_at": "2026-12-19T22:27:08+00:00",
+  "first_seen_at": "2026-12-20T03:16:46.024589+00:00",
+  "content_hash": "sha256:5e6912f4c21a5714b6d28b1c7725dc716f3068ad3b200b15b6408b0f35678300"
+}

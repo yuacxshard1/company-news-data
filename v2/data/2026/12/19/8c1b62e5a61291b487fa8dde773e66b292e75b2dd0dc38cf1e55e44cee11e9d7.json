@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8c1b62e5a61291b487fa8dde773e66b292e75b2dd0dc38cf1e55e44cee11e9d7",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/nemotron-35-bolt-mcp-common-mistakes-to-avoid",
+  "canonical_url": "https://www.activepieces.com/blog/nemotron-35-bolt-mcp-common-mistakes-to-avoid",
+  "title": "Nemotron 3.5 Bolt MCP: Common Mistakes to Avoid",
+  "summary": "Nemotron 3.5 Bolt MCP links an NVIDIA Nemotron model to tools via the Model Context Protocol, letting you integrate it into workflow builders or code.",
+  "body_markdown": "## Mistakes That Break Nemotron MCP Projects\n\n\nMost Nemotron MCP projects fail on a handful of avoidable errors, and nearly all of them trace back to something assumed instead of checked.\n\n\n### Building on an unverified model name\n\n\nOnce a name has been copied from a forum post, blog summary or older tutorial, it may have moved on. A name that was correct once may since have been renamed, retired or replaced by a variant with different capabilities.\n\n\nIf you wire a name into your configuration without opening NVIDIA's own model page, you can end up debugging tool-calling behavior on a model that never supported it.\n\n\nThe same applies to benchmark claims: a score quoted secondhand rarely says which variant, prompt or tool setup produced it.\n\n\nConfirm the exact name, the stated tool-calling support and the license on the vendor page, then record the date you checked.\n\n\n### Too many tools and too much context\n\n\nWhen you connect several servers, every tool they expose arrives in the model's context as a name, a description and a parameter schema. Those definitions can crowd out the task itself, leaving less room for the conversation and for tool results.\n\n\nA crowded tool list also gives the model more near-duplicates to confuse, so it picks the wrong one or fills in arguments badly. Expose only what the task needs, and trim verbose tool output before it goes back into the conversation.\n\n\n### Over-Permissioned MCP Servers and Prompt Injection\n\n\nWhen a server has broad write access, every model mistake turns into a real change to files, records or messages.\n\n\nWorse, tool results are text the model reads, so a web page, ticket or document can contain instructions that the model treats as commands.\n\n\n**Give servers read-only access by default, scope write tools to narrow targets, and require human approval for anything destructive.** **Treat returned content as data, never as authority** .\n\n\n### Nemotron GPU Memory and Rate Limit Surprises\n\n\nWhether a model fits your GPU memory comes down to its parameter count, and precision and context length add to that footprint. Check the memory guidance on the model page before you provision, not after.\n\n\nHosted endpoints also enforce their own limits, and an agent loop that calls tools repeatedly can reach them quickly, so read the current limits on NVIDIA's pages and add backoff before launch.",
+  "published_at": "2026-12-19T23:50:11+00:00",
+  "first_seen_at": "2026-12-20T03:16:46.024589+00:00",
+  "content_hash": "sha256:9f783fb969b8a6aa266e02f2ac78ac5ff6865355649d0a244151fdf997c6b0ed"
+}

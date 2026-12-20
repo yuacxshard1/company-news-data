@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "2759e2d25bb9b8aecf99c228594d671f0923e9041bfaf4f352ad8cb585cc88b1",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/scribe-v3-mcp-server-setup-limits-and-errors",
+  "canonical_url": "https://www.activepieces.com/blog/scribe-v3-mcp-server-setup-limits-and-errors",
+  "title": "Scribe v3 MCP Server: Setup, Limits, and Errors",
+  "summary": "Scribe v3 MCP lets AI assistants access speech-to-text capabilities as a tool.",
+  "body_markdown": "## Scribe v3 MCP defined and how it works\n\n\n### What the Scribe name refers to\n\n\nNot every Scribe is a speech-to-text model. Several unrelated products use the name, including note-taking tools, process-documentation tools and clinical dictation services. Here it means the speech-to-text model, and \"v3\" is the model version, not the server version or a plan tier.\n\n\n> Not every Scribe is a speech-to-text model.\n\n\n**If a page says \"Scribe\" without a version** , you can't tell which model it describes. Search results and forum answers about the wrong Scribe will send you down the wrong path.\n\n\n### What MCP adds to a transcription model\n\n\nThink of MCP as an open protocol that lets an AI assistant discover and call outside tools.\n\n\nThe assistant is the client. The server is a small program that exposes the transcription model as a named tool with defined inputs and outputs. The model itself is just the engine behind it.\n\n\nAn audio file enters at the left, passes from the assistant through the server to the model, and the transcript comes back along the same arrows.\n\n\nThe point to take from it is that each box can fail on its own, and each has its own owner and its own documentation.\n\n\nBecause the server sits between the assistant and the model, a failed request doesn't tell you which box failed.\n\n\nThe assistant may not support the tool, the server may not expose the model version you expect, or the model may reject the request under your plan.\n\n\n### Where Scribe v3 MCP is used\n\n\nPeople use it when transcription needs to happen inside a conversation or an automated job instead of in a separate app. Typical cases are summarising a recorded meeting, pulling action items from a customer call, or turning interview audio into quotable text.\n\n\nWhen transcription is one step among several, Activepieces treats a connected Scribe integration as an agent tool the moment it is connected: that one registration is a step in a flow and also a tool schema on the project's MCP server, which Claude, ChatGPT, Cursor or an agent you built can call.\n\n\nThis applies across all 753 integrations in the open source monorepo, and MoneyGram, Moneypenny, Alan and FundingSocieties run Activepieces in production.\n\n\nNothing is published to a separate catalog and nothing is exported, so Scribe is never integrated twice, and the same integration action serves both uses, as` packages/pieces` in the open source repo shows.\n\n\nIn every case the same three-part route applies, so a failure should be traced to the client, the server or the model.",
+  "published_at": "2026-12-20T00:20:58+00:00",
+  "first_seen_at": "2026-12-20T03:16:46.024589+00:00",
+  "content_hash": "sha256:9f2a696d8050a66b4385a87b5f7b42f3aab84be69d3ed88ff3a48992eaf82c64"
+}
