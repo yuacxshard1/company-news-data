@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a42560ab3330c0367ade31fe9de2f70489eff8ee858b90eb8125e7c9d0ecfd64",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/google-tasks-api-setup-oauth-and-quotas-in-2026",
+  "canonical_url": "https://www.activepieces.com/blog/google-tasks-api-setup-oauth-and-quotas-in-2026",
+  "title": "Google Tasks API Setup, OAuth and Quotas in 2026",
+  "summary": "Google Tasks API can be enabled per Cloud project with OAuth 2.0 authorization to access user data, and the API costs nothing.",
+  "body_markdown": "## Call Google Tasks endpoints without code using Activepieces\n\n\nWhen a 404 comes back, the ID you typed or mapped wrong is the culprit. Activepieces removes that class of error by passing IDs between steps instead of asking you to paste them.\n\n\nIts Google Tasks integration holds the OAuth connection and covers creating and updating tasks. For any endpoint the integration doesn't expose, Custom API Call sends a raw request using the same connection.\n\n\nThe constraint comes first: the consent screen, token storage and refresh are the parts that cost time in a hand-built integration.\n\n\nActivepieces ships Google Tasks as one of 751 integrations counted from its open source monorepo, and you complete the consent screen once in a connection dialog rather than writing the exchange yourself.\n\n\n### Connect Google Tasks and create a task from a trigger\n\n\nIn a different flow, an \"AI Blog Writer\" with a trigger, two OpenAI steps and a WordPress step selected on the canvas, the screenshot below shows the same pattern, meaning authorization is automatic across all three platforms.\n\n\nIts configuration panel shows what to expect from any action step. It has an Action field set to \"Create Post\", a Connection field, and input fields such as Title and Content filled with the outputs of earlier steps (\"2. Open AI\" and \"3. Open AI\").\n\n\nIn that panel nothing's typed by hand; each value is a reference to a prior step. The Google Tasks integration's configured the same way.\n\n\n1. Create a flow and choose a trigger, such as a new row in a sheet or an incoming webhook.\n2. Add the Google Tasks integration and select the create-task action.\n3. Create the connection and complete Google's consent screen once.\n4. Pick the task list, then map the title and notes from the trigger's output.\n5. Test the step and confirm the task appears in your list.\n\n\nStep 3's the one that takes a day by hand. Here it's one dialog.\n\n\n### When to stay with the raw API instead\n\n\nStay with the raw API when you need behavior you must control and reproduce exactly. Examples are custom retry and backoff on quota errors, bulk operations where per-step overhead matters, and environments with no outbound access to a hosted platform.\n\n\nA hosted flow also can't be verified with the network cable pulled, and a curl command can.\n\n\nFor endpoints the integration lacks, Custom API Call's the middle path. You still write the request, but not the auth.\n\n\nMonday action: run the first curl against the tasks list endpoint with a valid token, confirm you get a 200, and only then decide whether the flow replaces your script.",
+  "published_at": "2026-12-20T13:20:00+00:00",
+  "first_seen_at": "2026-12-20T16:10:09.524670+00:00",
+  "content_hash": "sha256:8bad31bde759b55d30eb8a491fb27bc3200806c63aae48016acc19daeab15312"
+}
