@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a1874847afaafef62ca07e7409db195f101492d94fbbebd4240681fd7f48fff8",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/microsoft-entra-id-alternatives-top-options-for-2026",
+  "canonical_url": "https://www.activepieces.com/blog/microsoft-entra-id-alternatives-top-options-for-2026",
+  "title": "Microsoft Entra ID Alternatives: Top Options for 2026",
+  "summary": "Microsoft Entra ID alternatives vary by type—sign-in, device management, or email. Find the fit for your renewal pressure and typical 2026 pricing.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Is there a free alternative to Microsoft Entra ID?\n\n\nYes: self-hosted open-source identity providers such as Keycloak, Authentik and Zitadel cost nothing to license. You then pay in hosting, patching, backups and the staff time to keep a login system available.\n\n\nEntra ID itself also has a free tier that comes with a Microsoft 365 or Azure subscription. It covers basic single sign-on and sign-in protection, but policy-based controls like Conditional Access sit in paid tiers.\n\n\nIf your quote came from those paid features, a free self-hosted provider means rebuilding them yourself, so price the operational work before calling it free.\n\n\n### Can I use Okta with Microsoft 365?\n\n\nYes. Okta can act as the identity provider for Microsoft 365, with users signing in at Okta and Microsoft 365 trusting that sign-in through federation.\n\n\nBehind your Microsoft 365 tenant there's still a directory, and that directory is Entra ID. Okta sits in front of it rather than removing it, so you keep a Microsoft footprint and need to keep user records aligned between the two.\n\n\nTeams that choose this are usually trying to move the login and policy layer elsewhere, not to leave Microsoft's productivity suite.\n\n\n### Is Entra ID the same as Azure Active Directory?\n\n\nYes, for the directory and sign-in service. Microsoft renamed Azure Active Directory to Microsoft Entra ID, and existing tenants, users and settings carried over under the new name.\n\n\nBeyond the directory, \"Entra\" is also a wider product family that includes other identity and access offerings. Older documentation, scripts and vendor integration guides still say Azure AD, so search for both names when you check whether an alternative supports what you run.\n\n\n### Does Keycloak replace Active Directory?\n\n\nNot for most Windows environments. Keycloak handles web and API sign-in: single sign-on, token issuance, and brokering to other identity sources. It's not a Windows domain directory.\n\n\nIf you rely on domain-joined PCs, Group Policy and Kerberos-based file shares, you depend on Active Directory or a compatible service.\n\n\nKeycloak can connect to Active Directory or LDAP and let applications use it, which lets you move application logins without touching the domain. If your dependency is on-premises Windows management, Keycloak won't remove it.",
+  "published_at": "2026-12-19T21:07:27+00:00",
+  "first_seen_at": "2026-12-19T23:59:32.011197+00:00",
+  "content_hash": "sha256:806c1175b524e653e2630c4e2a5b6040a6d1bdb1af3a5a08371e106c001c1c78"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e8311e5ef1d7bc7ef3aecd864713cebb90ab90b7230cd327a2ad70168b7fced9",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/icloud-automation-not-working-check-shortcuts",
+  "canonical_url": "https://www.activepieces.com/blog/icloud-automation-not-working-check-shortcuts",
+  "title": "iCloud Automation Not Working? Check Shortcuts",
+  "summary": "iCloud automation with Shortcuts relies on a device to trigger it—it won't execute on a schedule. Find out why your automations may not run as expected.",
+  "body_markdown": "## Frequently asked questions\n\n\nConfirm each answer below the same way as your checks: break the condition on purpose and watch what happens. Apple's Shortcuts User Guide for iPhone, iPad and Mac is the reference for the details.\n\n\n### Can iCloud run automations by itself without a device?\n\n\nNo. iCloud syncs your shortcuts between devices. A personal automation is triggered and run by a device you own.\n\n\niCloud has no scheduler for Shortcuts, so if no signed-in device is awake and able to act on the trigger, nothing runs, and nothing in your account will report the missed run. That's why your failure check has to live somewhere other than the automation.\n\n\n### Does a Shortcuts automation run when my iPhone is locked or off?\n\n\nLocked, usually yes. Off, never. Many triggers fire on a locked phone, but some actions need the device unlocked and will wait or ask for you.\n\n\nLow Power Mode can also hold back background work, so test with it switched on rather than assuming it makes no difference.\n\n\nIf the phone is off, out of power or in a state where it can't see the trigger, the run is simply missed, and only your own check will tell you.\n\n\n### Is there an iCloud storage limit that stops Shortcuts saving?\n\n\nNothing in Apple's documentation points me to a storage cap of Shortcuts' own. What can bite is a full iCloud account: if your plan is out of space, syncing of shortcuts and the files they write can fail.\n\n\nTreat a full account as a silent failure and have your automation confirm that its output arrived, not just that it started.\n\n\n### Why does my Shortcuts automation ask for confirmation every time?\n\n\nBecause \"Ask Before Running\" is on, or because the trigger is one Apple won't let run unattended. Open the automation and look for the option to run immediately. If it isn't offered, the prompt is deliberate.\n\n\nAn automation waiting on a tap is a quiet failure when you're not looking at the phone, so don't count on an unconfirmed run happening.\n\n\n### Can Shortcuts automate iCloud on Windows or Android?\n\n\nNot through Shortcuts itself. The app belongs to Apple's platforms, and iCloud for Windows syncs things like files and photos but doesn't run your automations.\n\n\nA Mac does run Shortcuts, but it has its own set of triggers, so don't assume an iPhone automation behaves identically there. Rebuild it on the Mac and test it separately, because a passing run on one device says nothing about the other.",
+  "published_at": "2026-12-19T20:14:51+00:00",
+  "first_seen_at": "2026-12-19T23:59:32.011197+00:00",
+  "content_hash": "sha256:e1a9015f858c8f20351d5ced1e42a780cb690ae94997b5b02c06d5be6979c322"
+}

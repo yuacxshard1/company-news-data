@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ef1043a7be62564d6302c7287584b4e03acdbd7f2b3ac5ada42fac3a775517e7",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/udio-automation-is-there-an-api-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/udio-automation-is-there-an-api-2026-guide",
+  "title": "Udio Automation: Is There an API? (2026 Guide)",
+  "summary": "Udio automation involves preparing prompts, queuing outputs, and managing files without using an API.",
+  "body_markdown": "## Six reliable steps for Udio automation\n\n\nOnly one of the six steps that hold up today touches the generate button: everything before and after it can run from a spreadsheet and a few scripts, so this is your automation bottleneck.\n\n\nEach step below rests on a setting or limit Udio documents itself.\n\n\nFirst, confirm your plan, credits and what your tier allows. Read the pricing page for your plan's monthly credit allowance and the account settings page for your balance.\n\n\nDivide the allowance by what a typical session spends, so the queue never holds more work than the credits can cover. Check the same page for which features your tier includes.\n\n\nNext, for step 2, build a reusable prompt and settings template. Write one template with fixed fields for the prompt text, any lyrics or custom lyric field, and the generation options Udio shows on its create page.\n\n\nLocking those fields means every row differs only in what you meant to change, which keeps results comparable.\n\n\nThen queue prompts in a spreadsheet or database (step 3). Give each row a status column (waiting, generated, approved, rejected), the filled template, and a credit estimate.\n\n\nA queue like this holds **nothing Udio has to approve** , so it stays inside the terms of service. It also tells you what to run next and what you have already spent.\n\n\n### Generating Udio tracks by hand and logging results\n\n\nNow generate and review by hand in Udio (step 4). Paste each row into the create page and press generate yourself. Udio's terms of service are the page to check on automated access before you consider scripting this click.\n\n\nUntil an official interface exists, the manual click is what keeps your account safe, and listening as you go catches bad takes before they use up more credits.\n\n\nAfter generating, log results and handle files as the terms permit (step 5). Back in the sheet, record the track link, the outcome, and the credits it used.\n\n\nDownload audio only through the options Udio's own download menu offers, and check the terms for what your plan allows you to do with the files. A complete log makes the next batch cheaper to plan.\n\n\nLast, notify and hand off to the next tool. When a row reaches approved, let a notification or a shared-folder move carry it to whoever edits, masters or publishes.\n\n\nThe handoff row should name the file, the licence status you recorded, and the next owner, so nobody downstream has to ask where a track came from.",
+  "published_at": "2026-12-19T21:44:35+00:00",
+  "first_seen_at": "2026-12-19T23:59:32.011197+00:00",
+  "content_hash": "sha256:4d000b1f88b8ffe1b44c7c6cba249e9198bdd04e27129bd92d798353d034098d"
+}
