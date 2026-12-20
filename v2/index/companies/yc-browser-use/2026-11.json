@@ -97,7 +97,7 @@
       "first_seen_at": "2026-11-20T20:15:18.155082+00:00",
       "published_at": "2026-11-20T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "How we cut a browser agent run from 30.7 s to 18 s: priority tier, default proxy, a page-settle detector that never fired, a captcha detector, CDP round trips.",
+      "summary": "How to make a browser agent faster: two config flags cut a Google Flights run from 30.7 s to 20.7 s. The six causes, from CDP round trips to a page-settle bug.",
       "title": "Two Config Flags Cut Our Browser Agent's Flight Search From 30.7 s to 20.7 s"
     },
     {
@@ -147,7 +147,7 @@
       "first_seen_at": "2026-11-20T20:15:18.155082+00:00",
       "published_at": "2026-11-20T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Solve rates per anti-bot vendor, what to do after a block (solve, new IP, new country, different typing), and the tricks that did nothing, from a $100 bounty.",
+      "summary": "Why a browser agent gets blocked: captchas, banned IPs, sensor flags and geo-blocks. What fixed each one in our tests, from a $100 bounty and 1.4M captcha encounters.",
       "title": "We Offered $100 for Every Site That Blocks Our Agent. 7 Never Got Through"
     },
     {
@@ -187,7 +187,7 @@
       "first_seen_at": "2026-11-20T20:15:18.155082+00:00",
       "published_at": "2026-11-20T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "Up to half of a +5.1 point agent eval win was a bug in our own harness. How rejudging saved runs caught it, and the 8 rules we now run evals by.",
+      "summary": "Our LLM-as-a-judge read 433 of 2,102 characters per answer, and up to half of a +5.1 point agent eval win was that bug. How rejudging saved runs caught it.",
       "title": "Our Eval Said +5.1. Up to Half of It Was Our Own Bug."
     },
     {
@@ -207,7 +207,7 @@
       "first_seen_at": "2026-11-20T20:15:18.155082+00:00",
       "published_at": "2026-11-20T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "browser-use 1.0 gives the model one main tool, python, instead of 24 actions. A 6,439-line scheduler UI became a 37-line prompt, and agents did things we never built.",
+      "summary": "browser-use 1.0 replaces 24 browser actions with one python tool and raw CDP. The same models scored 14 to 33 points higher on BU Bench v2.1 and cost 2.7x to 5.2x less.",
       "title": "We Deleted 137,000 Lines of Our Own Code and Benchmark Scores Went Up"
     },
     {
@@ -237,7 +237,7 @@
       "first_seen_at": "2026-11-20T20:15:18.155082+00:00",
       "published_at": "2026-11-20T00:00:00+00:00",
       "source_kind": "html",
-      "summary": "We tested 6 personal AI agent setups on a prompt-injection trap page and read 33,976 posts about 12 agents. What breaks in the browser, and a 7-point fix list.",
+      "summary": "We tested 4 personal AI agents on a prompt-injection trap page and read 33,976 posts about 12 agents. What breaks in the browser, and a 7-point fix list.",
       "title": "We Told 6 AI Agents to Say PINEAPPLE. One Did."
     }
   ],
