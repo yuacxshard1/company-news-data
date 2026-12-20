@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a19b00374ee979121c8045f7d44c7ece670153980c648542be66589785682fe3",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/pinterest-mcp-server-for-claude-chatgpt-and-cursor",
+  "canonical_url": "https://www.activepieces.com/blog/pinterest-mcp-server-for-claude-chatgpt-and-cursor",
+  "title": "Pinterest MCP Server for Claude, ChatGPT and Cursor",
+  "summary": "Pinterest MCP is an API bridge that lets AI assistants call Pinterest actions as tools. Find out if it's official and how to connect it safely.",
+  "body_markdown": "## Frequently asked questions\n\n\nIs there an official Pinterest MCP server? I have no confirmed official Pinterest MCP server to point you to, so check Pinterest's developer documentation before trusting any server that claims to be one.\n\n\nUntil you find one there, treat every server as third-party: its safety depends on who wrote it and on the Pinterest API token you hand it, not on its name.\n\n\n### Does Pinterest MCP cost anything?\n\n\nUsually not, if you run an open-source server, but the cost sits elsewhere.\n\n\nPinterest's API access is governed by its own terms and app approval, and a hosted automation platform or an AI client plan carries its own pricing.\n\n\nCheck each of those three separately, because the cheapest server can still sit behind a paid client or a restricted API tier.\n\n\n### Can ChatGPT post pins through MCP?\n\n\nOnly if the ChatGPT plan you use can connect to a remote MCP server and the server exposes a pin-creation tool backed by a token with write access. Reading boards needs far less than posting does.\n\n\nIf you connect it, grant read-only access first, so that a mistaken or injected instruction can't publish to a live account while you're still testing.\n\n\nYou can self-host a Pinterest MCP server: open-source servers can run on your own machine or infrastructure, and that's the route that keeps the token under your control.\n\n\nThe trade-off is that you now store and rotate the credential yourself. On a laptop, that means the token lives wherever the config file does, so keep it out of shared folders and repositories.\n\n\nWithout a developer app, Pinterest MCP generally doesn't work. Any server that calls the Pinterest API needs credentials issued through a developer app, whether you register it yourself or a platform registers one on your behalf.\n\n\nThe practical question is therefore whose app it is: if it's someone else's, they decide what scopes the token carries and you inherit their limits.",
+  "published_at": "2026-12-20T12:36:17+00:00",
+  "first_seen_at": "2026-12-20T13:01:29.088293+00:00",
+  "content_hash": "sha256:d0c380ec87b1b85f1840935547500b4e3c19105998a7da313022c86d098fda63"
+}

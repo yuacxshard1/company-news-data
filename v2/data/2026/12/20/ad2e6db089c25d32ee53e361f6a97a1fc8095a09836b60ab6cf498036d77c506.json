@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ad2e6db089c25d32ee53e361f6a97a1fc8095a09836b60ab6cf498036d77c506",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/wrike-and-quickbooks-integration-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/wrike-and-quickbooks-integration-without-code",
+  "title": "Wrike and QuickBooks Integration Without Code",
+  "summary": "Wrike QuickBooks integration automates task creation by routing invoice events into your Wrike workspace—buildable in one afternoon with no developer.",
+  "body_markdown": "## Frequently asked questions\n\n\nDoes QuickBooks have a native Wrike integration? This guide doesn't rely on one. The connection here runs through a no-code automation builder, using a QuickBooks Online trigger and Wrike actions. Check both vendors' app directories for a native option before building, since listings change.\n\n\n### Can I sync Wrike and QuickBooks in both directions?\n\n\nYes, by building one flow per direction, for example a paid invoice that updates a Wrike task, and a new Wrike project that creates a QuickBooks customer.\n\n\nKeep each flow narrow. Two flows that write to the same record can overwrite each other, which is why a few targeted flows are safer than a full two-way sync.\n\n\nIs QuickBooks Desktop supported or only QuickBooks Online? The flows in this guide target QuickBooks Online.\n\n\nDesktop is a different product with a different way of exposing data, so the triggers and field names used here don't carry over. If you run Desktop, check whether your builder offers a Desktop connector, or whether moving to Online is the simpler fix.\n\n\n### Can I self-host the workflow so financial data stays on my servers?\n\n\nOnly the automation layer can be self-hosted, and only if your builder offers that option. QuickBooks Online and Wrike are both cloud services, so invoice and project data still lives with them and passes between them through your flow.\n\n\nSelf-hosting changes where the flow runs and where its logs sit, not where the source records are stored. If your concern is what the flow retains, map only the fields you need and review the run history settings.\n\n\n### What do I do when a step I need isn't available?\n\n\nLook for a generic request step in your builder, which lets you call the vendor's own API directly with the same connection. If the missing integration is a trigger, a scheduled flow that checks for recent changes can stand in for it.\n\n\nIf neither works, narrow the flow to what the builder supports and handle the remainder by hand. Confirm what your builder offers before you design around a step, because available triggers and actions differ between builders and change over time.",
+  "published_at": "2026-12-20T12:10:32+00:00",
+  "first_seen_at": "2026-12-20T13:01:29.088293+00:00",
+  "content_hash": "sha256:67c2142150c5fb99ec55ea3e79aeeb12de7285339a6177166b534ecd9fdcaa16"
+}

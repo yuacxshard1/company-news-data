@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "72e7fbc49462142aa2feb636cd69ca53deb5ee9168f3ebf17ba2c4b2b9b11838",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/onedrive-automation-tools-and-workflows-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/onedrive-automation-tools-and-workflows-2026-guide",
+  "title": "OneDrive Automation: Tools and Workflows (2026 Guide)",
+  "summary": "OneDrive automation uses Power Automate and built-in rules to automatically move, copy, label, and share files.",
+  "body_markdown": "## Trigger workflow for new OneDrive files\n\n\nWithin a few minutes you can have a first working flow. Create an automated cloud flow at make.powerautomate.com, use the OneDrive for Business \"When a file is created\" trigger, point it at a folder, and test until the run history shows Succeeded.\n\n\nThat's also the point where the boundary above stops being abstract, because everything you add later hangs off this trigger.\n\n\nSign in at make.powerautomate.com with your work or school account, then:\n\n\n1. Select Create in the left navigation.\n2. Choose Automated cloud flow.\n3. Name the flow something you'll recognise in a list later, such as \"New file in Inbox folder\".\n4. Search for \"OneDrive for Business\" in the trigger list and pick When a file is created.\n5. Select Create.\n\n\nPick the OneDrive for Business connector, not the personal OneDrive one. The two have similar names, and a flow built on the wrong one won't see files in your organisation's account.\n\n\n### Set the OneDrive trigger folder and fields\n\n\nWhen the trigger first appears, Power Automate asks you to sign in to OneDrive. That sign-in creates a connection, so the flow runs with your permissions. If your account loses access to the folder, the flow loses it too.\n\n\nThe trigger has two fields that matter. In Folder, browse to the folder to watch, and choose a dedicated one rather than the root, so unrelated files never start runs you didn't intend.\n\n\nSwitch on Include subfolders only if you want files in nested folders to count: left off, a file saved one level down is ignored without any error, which is the most common reason a first flow looks broken.\n\n\nAdd a simple action beneath the trigger, such as Compose, so the run has something visible to do. Then save the flow.\n\n\n### Test the OneDrive workflow and check run history\n\n\nSelect **Test** , choose **Manually** , and then drop a new file into the watched folder. The flow waits for the file, so a short delay before it fires is normal; the trigger polls rather than reacting instantly.\n\n\nMoving or copying in an existing file may not behave the way a freshly created one does, so upload something new.\n\n\nWhen the run finishes, open it from the flow's page under run history. A green **Succeeded** status means the trigger fired and every action completed.\n\n\nExpand the trigger step to see what it handed on, including the file name and its identifier. Those are the values every later step, and any tool outside Microsoft 365, will need to pick up.",
+  "published_at": "2026-12-20T12:36:36+00:00",
+  "first_seen_at": "2026-12-20T13:01:29.088293+00:00",
+  "content_hash": "sha256:e2574660a08f4fd14df4cdd1d54bae5f7acf0f9b15a00096e766aeb79b300b7e"
+}

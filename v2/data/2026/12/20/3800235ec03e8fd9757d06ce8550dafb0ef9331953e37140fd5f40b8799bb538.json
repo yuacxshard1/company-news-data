@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "3800235ec03e8fd9757d06ce8550dafb0ef9331953e37140fd5f40b8799bb538",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/quickbooks-google-drive-integration-2026-setup-guide",
+  "canonical_url": "https://www.activepieces.com/blog/quickbooks-google-drive-integration-2026-setup-guide",
+  "title": "QuickBooks Google Drive Integration: 2026 Setup Guide",
+  "summary": "QuickBooks Google Drive integration links your accounting software to cloud storage for automatic file transfers.",
+  "body_markdown": "## Building one workflow in Activepieces, step by step\n\n\nTest before you publish. That test step in Activepieces is where a loop on your own uploads gets caught. Build one narrow flow first, then repeat the pattern for the others.\n\n\n### Connect QuickBooks Online and Google Drive\n\n\nIn each step, open the Connection field and create the connection from there. Choose QuickBooks Online, sign in, and approve access to the company file. Do the same for Google Drive with the Google account that owns the destination folder.\n\n\nUse accounts that will stay with the business, because a connection tied to a departed employee is the usual cause of the reconnection failures described earlier.\n\n\n### Add the QuickBooks trigger and Drive actions\n\n\nStart the flow with the one QuickBooks event you chose, then add one Drive action after it.\n\n\nThe canvas below uses a Google Sheets step rather than QuickBooks, but the layout is the one you will work in: a trigger at the top, the selected step outlined in red, and its settings in the right-hand panel.\n\n\nEverything the step needs is set in that panel, so you rarely leave the canvas.\n\n\nIf the Drive integration lacks the action you need, add an HTTP request step in the same place.\n\n\nA missing QuickBooks or Drive step also doesn't have to wait on a vendor's release schedule: Activepieces can generate the integration with AI and add it privately to your own instance, and roughly 60% of its 753 integrations were contributed by the community, a count you can take straight from the open source monorepo, so you're not dependent on the vendor's roadmap.\n\n\n### Map the fields: file name, folder and content\n\n\nClick into a field in the action's panel and pick values from the trigger's output. Build the file name from the QuickBooks document number and customer so that a repeat run produces the same name, which makes duplicates easy to spot.\n\n\nSet the folder explicitly rather than leaving it at the Drive root, and pass the document content from the step that fetched it.\n\n\nRun the trigger's test so Activepieces loads a real record from your QuickBooks company, then test the Drive step and open the file it created. Check the name, the folder and whether the content opens.\n\n\nPublish only after that, and watch the first live runs for the same file being created twice.",
+  "published_at": "2026-12-20T11:50:57+00:00",
+  "first_seen_at": "2026-12-20T13:01:29.088293+00:00",
+  "content_hash": "sha256:8a50a578213fe1acd538b6b302fdf02c5ffe9361d2e1bcbfc6f8d59b25d741e3"
+}
