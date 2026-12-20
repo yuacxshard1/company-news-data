@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "048ff3931c862ab07ab93bc024ff9735f1285a9b3d17843bb33d6a7bd06ca909",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/calendly-trello-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/calendly-trello-integration-how-to-set-it-up-2026",
+  "title": "Calendly Trello Integration: How to Set It Up (2026)",
+  "summary": "Calendly Trello integration automates card creation when bookings happen. Use Activepieces to sync your scheduling and task management instantly.",
+  "body_markdown": "## Frequently asked questions\n\n\nDoes Calendly have a native Trello integration? Not one that turns each booking into a card you control.\n\n\nThe connection goes through a third-party automation tool or direct API calls, so you choose which booking events create or change cards. Check Calendly's integration listing before you build, since listings change.\n\n\n### Can I connect Calendly and Trello on a free plan?\n\n\nTrello's free plan is enough, and Calendly's free plan works too: the booking triggers this workflow depends on rely on webhooks, which Calendly offers on all plans, including Free.\n\n\nIf your Calendly account can't create webhook subscriptions, the trigger will fail at setup. You would be left polling or copying bookings by hand, and neither gives you a card the moment someone books. Confirm what your plan allows before you design around it.\n\n\n### Can a cancelled Calendly booking archive the Trello card?\n\n\nYes, with one condition: the workflow must be able to find the right card. Calendly sends a separate cancellation event, and Trello can archive a card through its API.\n\n\nTo archive, the workflow needs a way to match the cancelled booking to its card, so store the card ID when you create it, or search the board by invitee email or event name.\n\n\nThe standard card actions may not include archiving, in which case that step uses a Custom API Call to set the card as closed.\n\n\n### Can I connect Calendly and Trello without writing code?\n\n\nYes, for the main path. Creating a card when someone books, and filling its name, description, and due date from the booking, needs only a trigger and a card action configured through forms.\n\n\nCode-free stops at the edges. Anything the prebuilt steps don't expose, such as archiving, moving a card by label, or handling a reschedule, means writing an API request by hand, though **you still don't need a script** .\n\n\n### Can I self-host this workflow?\n\n\nIt depends on the automation tool, not on Calendly or Trello. If your tool has a self-hosted edition, you can run the workflow on your own server and keep its run history and stored credentials there.\n\n\nEvery trigger and card action still travels through their cloud APIs, because both Calendly and Trello remain hosted services. Your server also needs a publicly reachable address, because Calendly has to deliver webhooks to it.",
+  "published_at": "2026-12-20T06:07:04+00:00",
+  "first_seen_at": "2026-12-20T09:55:09.183419+00:00",
+  "content_hash": "sha256:ef0dd22696fbb447409d7e9a1aa59b8284f6769232d39e9c5323717ec3932e23"
+}
