@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e01667c96a6dd4643f782c03b1aad7406b70a2c0412ece75368ec0d872a4a11f",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/coupa-to-salesforce-integration-without-writing-code",
+  "canonical_url": "https://www.activepieces.com/blog/coupa-to-salesforce-integration-without-writing-code",
+  "title": "Coupa to Salesforce Integration Without Writing Code",
+  "summary": "Coupa Salesforce integration passes records between sales and procurement teams automatically. Set up workflow connections so your systems stay in sync.",
+  "body_markdown": "## Four to six Salesforce and Coupa workflows to build in Activepieces\n\n\nTo cover this integration in Activepieces, a hosted workflow tool, build four narrow flows, each keyed on one shared record ID, so a modest step allowance is enough.\n\n\nThe list below shows the trigger and action pairs for the four flows that move data or decisions; the fifth only adds an AI step, so you can see where the connections are before deciding what to filter.\n\n\n- Salesforce \"New or Updated Record\" to Coupa \"Create Object\"\n- Coupa \"New or Updated Object\" to Salesforce \"Update Record\"\n- Coupa \"Grant Approval\", after a branch on status\n- HTTP, for any Coupa call the piece doesn't list\n\n\n### How each workflow runs\n\n\nBecause the failures sit in authentication and field mapping, not in the connection, each flow is small enough to test alone.\n\n\nFrom the[Salesforce piece](https://www.activepieces.com/pieces/salesforce) trigger \"New or Updated Record\", Activepieces runs through to the[Coupa piece](https://www.activepieces.com/pieces/coupa) action \"Create Object\". Salesforce is the CRM; Coupa is the procurement system.\n\n\n> Because the failures sit in authentication and field mapping, not in the connection, each flow is small enough to test alone.\n\n\nWrite the Salesforce record ID into a Coupa field on creation, so every later flow can find the pair.\n\n\nWhen the Coupa trigger \"New or Updated Object\" fires, it feeds the Salesforce action \"Update Record\". Activepieces looks the Salesforce record up by the stored ID, so a missing ID fails visibly instead of updating the wrong account.\n\n\nWithout a condition step between trigger and action, every edit becomes a run and spends your step allowance on records nobody needs in Coupa. Activepieces can put that step there, so only records above a value you choose cross over.\n\n\nAfter \"New or Updated Object\", Activepieces branches on the status field. When the status is approved, the Coupa action \"Grant Approval\" runs. Anything else ends the flow.\n\n\nWhere the Coupa integration lacks a step you need, an HTTP request or webhook step calls the Coupa API directly.\n\n\nTo summarise a long Salesforce note or classify a request before it reaches Coupa, add an AI step. Keep it after the filter, so the model only reads records that already qualified.",
+  "published_at": "2026-12-20T16:53:35+00:00",
+  "first_seen_at": "2026-12-20T19:11:55.335922+00:00",
+  "content_hash": "sha256:3d43866f4939f83f30ca29f951626d0468e6299fea947de70bb5dd70bff2be9a"
+}

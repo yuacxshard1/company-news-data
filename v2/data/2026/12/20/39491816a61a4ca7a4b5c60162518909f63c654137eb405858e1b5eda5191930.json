@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "39491816a61a4ca7a4b5c60162518909f63c654137eb405858e1b5eda5191930",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/stripe-square-integration-compare-and-connect-2026",
+  "canonical_url": "https://www.activepieces.com/blog/stripe-square-integration-compare-and-connect-2026",
+  "title": "Stripe Square Integration: Compare and Connect (2026)",
+  "summary": "Stripe Square integration has no built-in connector, so you'll need to assemble workflows using automation platforms to sync transactions between both…",
+  "body_markdown": "## Frequently asked questions\n\n\n### Do Stripe and Square have an official integration with each other?\n\n\nNo. Neither company publishes a native connector to the other. Any link between them is one you build, usually by letting an automation tool listen for an event in one and act in the other.\n\n\nChecking the Stripe and Square integrations in the open-source monorepo shows which triggers and actions you can use, so you can plan the workflow before you build it.\n\n\n### Can I connect Stripe and Square for free?\n\n\nOften, yes, for light use. The open-source edition can be self-hosted at no licence cost, and the hosted cloud has had a free allowance. Plan limits change, so check the current pricing page.\n\n\nWhatever tool you use, Stripe and Square charge their own processing fees, and the automation tool has no effect on those. What you pay for is hosting, task volume, or paid features, not the connection itself.\n\n\n### Is it safe to give an automation tool my payment API keys?\n\n\nIt can be, if you limit what the key can do. In Stripe, create a restricted key with only the permissions the workflow needs, such as read access to charges, rather than your full secret key.\n\n\nIn Square, use an access token scoped to the minimum permissions.\n\n\nTest with sandbox credentials first, and rotate a key if you suspect it has leaked. Store credentials in the tool's connection settings and never paste them into a step's text fields or into logs.\n\n\n### Can I self-host the workflow instead of using the cloud?\n\n\nYes. The platform is open source, so you can run it on your own infrastructure and keep the payment credentials and event data inside your environment. The trade-off is that you take on the upkeep: updates, backups, uptime, and securing the server.\n\n\nTo deliver events, Stripe and Square webhooks need a publicly reachable address, so a self-hosted setup must expose an endpoint safely, with HTTPS and signature verification on incoming requests.\n\n\n### What do I do if the step I need isn't available?\n\n\nCheck the integration's source in the monorepo first, since the current list of triggers and actions is the authoritative one. If the step is missing, call the vendor's API directly with an HTTP request step, using the endpoint in Stripe's or Square's API reference.\n\n\nFor something you'll reuse often, a custom integration packages that call as a proper trigger or action. Either way, the catalogue is a starting point and not a limit on what the workflow can do.",
+  "published_at": "2026-12-20T18:08:52+00:00",
+  "first_seen_at": "2026-12-20T19:11:55.335922+00:00",
+  "content_hash": "sha256:8fa041acfd09dd4aef4e02505ddc74d989f26d8c2d10b49deba5ce5b9b384051"
+}

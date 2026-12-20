@@ -147,7 +147,7 @@
       "first_seen_at": "2026-11-20T19:45:25.440413+00:00",
       "published_at": "2026-11-20T17:29:31+00:00",
       "source_kind": "rss",
-      "summary": "Java4Shell (CVE-2026-114938) is a heap out-of-bounds write in HotSpot’s AVX-512 Base64 decoder on x86-64. Calif reported it and showed pre-auth RCE in Keycloak, Jira, Confluence, Artifactory, Jenkins…",
+      "summary": "Java4Shell is a heap out-of-bounds write in HotSpot’s AVX-512 Base64 decoder. See the fixed builds, the -XX:-UseBASE64Intrinsics flag, and how TruRisk Eliminate applies it.",
       "title": "A Technical Guide to Mitigate Java4Shell with TruRisk Eliminate"
     },
     {
