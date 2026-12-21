@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "645bd936b65d5e9b9274ba1c0f2ca55e170c8caa85fab29d849008f71b9d61ce",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/hubspot-datadog-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/hubspot-datadog-integration-how-to-set-it-up-2026",
+  "title": "HubSpot Datadog Integration: How to Set It Up (2026)",
+  "summary": "HubSpot Datadog integration connects via no-code platforms like Activepieces.",
+  "body_markdown": "## Frequently asked questions\n\n\nFour questions come up once the first connection is open, and each has a short answer.\n\n\n### Is there a native HubSpot Datadog integration?\n\n\nThis guide doesn't rely on one. The connection here is a workflow you build yourself from the triggers and actions each app exposes today, with HubSpot as one end and Datadog as the other.\n\n\nThat means you decide what crosses between them, such as a new deal, a ticket, or a monitor alert.\n\n\nSince you build it yourself, you don't depend on a vendor shipping a connector that matches your use case. If you later find a native listing in either app's marketplace, compare what it sends with what you built before you swap.\n\n\n### Can I connect HubSpot and Datadog without coding?\n\n\nYes, for the flow described in this guide. Every step is a form-based trigger, action, or field mapping in a visual builder, so nothing requires writing or deploying a script.\n\n\nOnly in the HTTP request step do you come close to code, and even there you fill in a URL, a method, headers, and a JSON body.\n\n\nIf you can read an API example in either vendor's docs and copy its fields into a form, you have enough skill for the whole build.\n\n\n### Can I self-host the workflow that connects them?\n\n\nThat depends on the builder you chose, not on HubSpot or Datadog. Open-source automation builders can run on a server you control, so the workflow and the credentials it holds stay inside your own infrastructure. Cloud-only builders can't.\n\n\nEither way, HubSpot and Datadog are reached over their public APIs, so a self-hosted install needs outbound internet access to both. If it must also receive webhooks, it needs a public address that HubSpot or Datadog can call.\n\n\n### What if the trigger or action I need isn't listed?\n\n\nUse a custom API call step or a webhook step, which cover what the connectors lack. Choose by direction.\n\n\nAdd a custom API call step to call an endpoint in Datadog or HubSpot. Set the method and URL from the vendor's API reference and reuse the authentication you already configured.\n\n\nTo start the workflow from something outside it, add a webhook trigger, copy the address the builder gives you, and paste it into the sending app as a destination for its events.\n\n\nIn both cases the builder's test feature shows you the real response or payload. Run it once before you map any fields, so you're working from what the API actually returns and not from what the documentation suggests.",
+  "published_at": "2026-12-20T20:26:07+00:00",
+  "first_seen_at": "2026-12-20T22:30:08.484924+00:00",
+  "content_hash": "sha256:accc1a82b2ef3f0b86f36a7b54986205e642f0826a1089d46b1538ff628eb9fc"
+}

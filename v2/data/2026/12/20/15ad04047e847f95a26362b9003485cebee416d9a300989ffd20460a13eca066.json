@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "15ad04047e847f95a26362b9003485cebee416d9a300989ffd20460a13eca066",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/gitlab-hubspot-integration-without-code-using-workflows",
+  "canonical_url": "https://www.activepieces.com/blog/gitlab-hubspot-integration-without-code-using-workflows",
+  "title": "GitLab HubSpot Integration Without Code Using Workflows",
+  "summary": "GitLab HubSpot integration uses event-driven workflows to sync data between apps. You can determine which tools work best and set up specific syncs.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can I trigger a workflow from a GitLab event that isn't listed?\n\n\nYes, by starting the workflow from a webhook step instead of a listed GitLab trigger. GitLab can send events such as merge requests, pipelines or comments to a URL you give it in the project's webhook settings.\n\n\nThe workflow receives that payload and carries on as normal.\n\n\nFor the reverse gap, where GitLab has no listed action for what you need, use the Custom API Call action or a generic HTTP request step and call the GitLab API directly. Keep the workflow single-purpose even then: one webhook, one job.\n\n\n### Does the integration work with self-managed GitLab?\n\n\nIt depends on whether the GitLab connection lets you enter your own instance address. If it does, connect as you would to the hosted service.\n\n\nIf it only targets the hosted service, send events from your instance with a webhook and make any calls back with an HTTP request step.\n\n\nEither way, the platform running your workflows must be able to reach your instance over the network.\n\n\nIf the instance sits behind a firewall or VPN, that's the first thing to settle, because a trigger that can never reach your server fails silently rather than loudly.\n\n\n### Do I need a paid HubSpot plan to connect it?\n\n\nWhether you do depends on the HubSpot features your workflows touch, not on the connection itself. Reading and updating deals and contacts through the API is a different matter from using HubSpot's own built-in workflow tooling, and plan limits can differ between the two.\n\n\nCheck your plan against the specific objects, properties and triggers each small workflow uses before you build. Because each workflow does one thing, a plan limit usually blocks one workflow rather than the whole integration, and you can see exactly which one.\n\n\n### How do I stop one deal from creating several issues?\n\n\n**Record the link between the deal and the issue, then check for it before creating anything.**\n\n\nAdd a custom deal property for the GitLab issue ID or URL. When the workflow fires, look at that property first: if it has a value, stop; if it's empty, create the issue and write the new ID back to the deal.\n\n\nThis matters because deal updates often fire repeatedly, and without the check every edit to a deal can spawn another issue.\n\n\nPut the check as the first step after the trigger, so a repeat run ends immediately and leaves nothing half-finished.",
+  "published_at": "2026-12-20T19:40:58+00:00",
+  "first_seen_at": "2026-12-20T22:30:08.484924+00:00",
+  "content_hash": "sha256:fa6032de178d67985640b2e5de9016b712b2539149ac377aa3ff9c4bfea526ef"
+}
