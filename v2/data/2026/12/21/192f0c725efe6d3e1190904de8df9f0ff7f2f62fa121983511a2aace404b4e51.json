@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "192f0c725efe6d3e1190904de8df9f0ff7f2f62fa121983511a2aace404b4e51",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/spotify-twitch-integration-how-to-add-music-to-stream",
+  "canonical_url": "https://www.activepieces.com/blog/spotify-twitch-integration-how-to-add-music-to-stream",
+  "title": "Spotify Twitch Integration: How to Add Music to Stream",
+  "summary": "Spotify Twitch integration lets you automate actions between both apps without code, using triggers from one platform to execute actions in the other.",
+  "body_markdown": "## One Twitch to Spotify workflow built step by step in Activepieces\n\n\nWhen a streamer goes live on Twitch, the workflow below starts, and it ends with a Spotify action.\n\n\nThe trigger is the one Twitch trigger the[Activepieces Twitch piece](https://www.activepieces.com/pieces/twitch) , one of 753 integrations counted from the open source monorepo (giving you hundreds of platform options for your workflows) letting you build workflows across multiple platforms, lists: \"Streamer(s) Go Live\".\n\n\n### Connect the Twitch and Spotify accounts\n\n\nCreate the flow, add the Twitch trigger, and open its Connection field to authorize your Twitch account in the dialog that appears.\n\n\nThe stage's done when each connection appears by name in its dropdown.\n\n\n### Set the trigger and load sample data\n\n\nChoose \"Streamer(s) Go Live\" and enter the streamer or streamers you want to watch. Then use the sample-data section at the bottom of the trigger's settings panel and click Load Sample Data.\n\n\nYou are done with this stage when the sample data shows a real record. If nobody is live, Twitch returns nothing to map, so wait for a live stream.\n\n\n### Add the Spotify action and map its fields\n\n\nAdd a step after the trigger and pick the Spotify action that matches your one narrow job. Click into each field it asks for and choose the value from the trigger's sample data instead of typing it.\n\n\nIf the Spotify action you need isn't in the integration's list, you don't wait on a vendor release: Activepieces lets you generate the missing integration with AI and add it privately to your own instance.\n\n\nThere are 753 integrations counted straight from the open source monorepo, and **roughly 60% of them are community-contributed** , which means the integration ecosystem depends significantly on community contributions continuing.\n\n\nThe stage's done when no required field on the Spotify step is empty.\n\n\n### Testing and publishing your Twitch Spotify workflow\n\n\nRun the test from the builder. A passing run shows a green result on every step, and you can open each step to compare its input with what you expected.\n\n\nFix any step that failed, then rerun until the whole chain passes. Publish only after that, because a published flow runs on live streams without you watching.",
+  "published_at": "2026-12-21T00:18:59+00:00",
+  "first_seen_at": "2026-12-21T01:42:44.061112+00:00",
+  "content_hash": "sha256:ac5ca7044ce7b0f73a95101ccfda0e4acdd24f80066be065edcb48a1e5f37cca"
+}

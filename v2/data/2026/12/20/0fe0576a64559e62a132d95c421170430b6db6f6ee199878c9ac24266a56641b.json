@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "0fe0576a64559e62a132d95c421170430b6db6f6ee199878c9ac24266a56641b",
+  "company_key": "yc-virtualmin",
+  "company_name": "Virtualmin",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://forum.virtualmin.com/t/virtualmin-podman-module-2-5-0-released/138552",
+  "canonical_url": "https://forum.virtualmin.com/t/virtualmin-podman-module-2-5-0-released/138552",
+  "title": "Virtualmin Podman module 2.5.0 released",
+  "summary": "Howdy all, We’ve rolled out Virtualmin Podman 2.5.0 to all Virtualmin repos. Changes since Virtualmin Podman 2.4.0: Add disk usage for containers and installed recipes, with a breakdown of persistent data and files written inside containers Add a version column with installed versions, available updates and links to image update details Add an optional description column for containers and pods, enabled by default Add links to pod details in container lists Add a recipe option to skip major ...",
+  "body_markdown": "# [Virtualmin Podman module 2.5.0 released](https://forum.virtualmin.com/t/virtualmin-podman-module-2-5-0-released/138552)\n\n\n[News](https://forum.virtualmin.com/c/news/5)\n\n\n[pro-only](https://forum.virtualmin.com/tag/pro-only)\n\n\n[Ilia](https://forum.virtualmin.com/u/Ilia)\n\n\nDecember 20, 2026, 11:55pm 1\n\n\nHowdy all,\n\n\nWe’ve rolled out Virtualmin Podman 2.5.0 to all Virtualmin repos.\n\n\nChanges since Virtualmin Podman 2.4.0:\n\n\n- Add disk usage for containers and installed recipes, with a breakdown of persistent data and files written inside containers\n- Add a version column with installed versions, available updates and links to image update details\n- Add an optional description column for containers and pods, enabled by default\n- Add links to pod details in container lists\n- Add a recipe option to skip major upgrades that require manual migration\n- Add initial administrator setup and persistent storage for content and repositories to the Wiki.js 3 recipe\n- Add persistent cache directories for Immich and Pocket ID\n- Fix suggestions for major database upgrades outside the recipe’s version series\n- Fix false reports of unexpected servers on ports published by pods\n- Fix empty pods and saved records left behind after Podman cleanup errors\n- Fix newly deployed Python, Ruby and Node.js apps failing to start after a language version upgrade\n- Update image versions for 29 recipes\n\n\n1 Like",
+  "published_at": "2026-12-20T23:55:19+00:00",
+  "first_seen_at": "2026-12-21T02:12:55.355258+00:00",
+  "content_hash": "sha256:5246e21c8085c6d2264102f2f9ea21c5aaefcac7f3e3db018d589cdd535c667e"
+}
