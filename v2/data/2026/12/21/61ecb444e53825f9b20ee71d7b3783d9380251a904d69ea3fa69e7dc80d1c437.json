@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "61ecb444e53825f9b20ee71d7b3783d9380251a904d69ea3fa69e7dc80d1c437",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/zendesk-okta-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/zendesk-okta-integration-how-to-set-it-up-2026",
+  "title": "Zendesk Okta Integration: How to Set It Up (2026)",
+  "summary": "Zendesk Okta integration automatically deactivates agents when Okta removes them, eliminating manual sync steps and access mismatches.",
+  "body_markdown": "## Frequently asked questions\n\n\n*Can Okta single sign-on to Zendesk replace this workflow?* No. Single sign-on controls how people log in, not whether their Zendesk account exists.\n\n\nAfter an Okta deactivation the Zendesk user can still be active, still hold a paid seat, and still own API tokens that work without any login. The workflow closes those gaps; single sign-on only narrows the front door.\n\n\n### What changes when you self-host?\n\n\nYes, the flow is built and tested the same way on a self-hosted instance. What changes is your responsibility: the instance must be reachable from Okta if you use an event hook as the trigger, and you own uptime and updates.\n\n\nIf the host is down during an offboarding, the event can be missed, so keep the failure alert pointed somewhere that doesn't depend on that host.\n\n\n*How fast does an Okta trigger reach Zendesk?* It depends on the trigger type. An event hook pushes the change as it happens, so suspension follows almost immediately.\n\n\nA polling trigger checks on a schedule, so the delay is whatever the polling interval leaves between a departure and the next check. Either way, time your test account from deactivation to suspension, and write down what you see.\n\n\n### Can I use a webhook if a step is missing?\n\n\nYes. When the Zendesk integration lacks an action you need, an HTTP request step can call Zendesk's REST API with an API token. In the other direction, an Okta event hook can post into a webhook trigger.\n\n\nTreat these steps like any other: run the test account through them, and give them the same failure alert, because custom calls fail without much warning.\n\n\n### What happens to a departed agent's open tickets?\n\n\nThey stay assigned to the suspended user. Suspending keeps the ticket history intact, but nobody's watching those tickets, so customers wait without anyone knowing.\n\n\nAdd a step that reassigns open tickets to a group or a queue before or right after the suspension.\n\n\nIf you delete the user instead, you lose the link between the person and their past work, which is why suspension is the safer default for this flow.",
+  "published_at": "2026-12-21T05:51:21+00:00",
+  "first_seen_at": "2026-12-21T08:37:33.635581+00:00",
+  "content_hash": "sha256:3dcbf228c166dcdf5cfe98f31b346a60ef740fcdc5b7d0858a054f82a8728af5"
+}

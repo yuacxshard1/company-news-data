@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ac8c6478ad1afc37dea403db90b9077915e8745f202e6a01014fbec9ee8840f2",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/zendesk-youtube-integration-connect-them-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/zendesk-youtube-integration-connect-them-without-code",
+  "title": "Zendesk YouTube Integration: Connect Them Without Code",
+  "summary": "Zendesk YouTube integration lets you respond to YouTube comments from your support ticketing system. Connect both platforms in minutes.",
+  "body_markdown": "## How Zendesk and YouTube exchange data\n\n\nNothing links the two apps except their public web APIs. Every integration, whatever it looks like on screen, is a program that notices an event in one app and calls the other.\n\n\nZendesk can push events outward, because a trigger can fire a webhook the moment a ticket changes. **YouTube is mostly the opposite** : a tool has to ask the channel on a schedule whether anything is new, which is called polling.\n\n\n> Every integration, whatever it looks like on screen, is a program that notices an event in one app and calls the other.\n\n\nEach side also wants its own proof of identity. Zendesk accepts an API token or an OAuth grant tied to an agent, while YouTube requires a Google OAuth approval from the account that manages the channel.\n\n\n### Push versus polling in Zendesk and YouTube\n\n\nPush and polling change how a workflow feels. **A pushed event arrives within seconds** and is delivered once.\n\n\nA polled event arrives at the next check, and **an item can be missed or seen twice** if the tool's bookmark of \"what I have already seen\" slips.\n\n\nThat is why most designs start from the Zendesk side when they can. A ticket event is a clean, immediate signal, while a YouTube event is a question you keep re-asking.\n\n\nWhen you must start from YouTube, accept a delay of some minutes and plan for duplicates.\n\n\n### Other ways to connect them\n\n\nA hosted automation platform is the Zapier and Make work this way too. A small script, for example in Google Apps Script, that receives a Zendesk webhook and calls the YouTube API gives full control, but you own the code, secrets and upkeep.\n\n\nA marketplace app suits one fixed use case. For one afternoon and no code, a platform with an HTTP step covers the most ground.\n\n\nWhichever route you pick, the shape is the same: one event, one or two calls, and a check that the result landed. The tools differ in who runs the polling, who stores the credentials and how much you pay per run.",
+  "published_at": "2026-12-21T06:53:00+00:00",
+  "first_seen_at": "2026-12-21T08:37:33.635581+00:00",
+  "content_hash": "sha256:8ed46d394f825c00e43fe3fc641cf915f09b85837d19cb29f29be6e5fc4d9055"
+}

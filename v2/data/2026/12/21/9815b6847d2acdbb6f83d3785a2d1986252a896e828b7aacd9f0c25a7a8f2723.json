@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9815b6847d2acdbb6f83d3785a2d1986252a896e828b7aacd9f0c25a7a8f2723",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/zendesk-pagerduty-integration-setup-guide-2026",
+  "canonical_url": "https://www.activepieces.com/blog/zendesk-pagerduty-integration-setup-guide-2026",
+  "title": "Zendesk PagerDuty Integration: Setup Guide (2026)",
+  "summary": "Zendesk PagerDuty integration automatically opens incidents when specific ticket events occur. Five no-code workflows show different triggering conditions.",
+  "body_markdown": "## Building the Urgent-Ticket Workflow Step by Step in Activepieces\n\n\nTo build it, make four moves: connect Zendesk and PagerDuty, trigger on a new ticket and filter to urgent ones, open a PagerDuty incident with mapped fields, then test and publish.\n\n\nYou don't hire for this, you describe it: tell the built-in chat in Activepieces that urgent tickets should open a PagerDuty incident, and it builds and publishes the same flow you would have assembled by hand.\n\n\nThat flow runs under the same RBAC and audit logs as every other flow on the platform, and each run leaves a trace anyone on the team can read, with no certification needed to follow it. MoneyGram, Moneypenny, Alan and FundingSocieties run Activepieces.\n\n\nCreate a connection for each app the first time you add its step. Activepieces stores them, so every later workflow reuses the same two, and since every plan including free allows unlimited flows, all five workflows here can share them at no extra cost.\n\n\nUse a PagerDuty connection tied to the service the on-call team already watches.\n\n\nIn the[Zendesk piece](https://www.activepieces.com/pieces/zendesk) , the triggers include \"New Ticket\", \"Updated Ticket\" and \"Tag Added to Ticket\". Choose \"New Ticket\" for this job.\n\n\nAdd a condition step directly after it that continues only when the ticket's priority is urgent. Every other ticket stops there, so the on-call team never sees it.\n\n\nNext, add the PagerDuty step that creates an incident, then fill each field from the trigger's output:\n\n\n1. Title: the ticket subject.\n2. Description: the ticket link, so the responder lands on the ticket in one click.\n3. Requester: the requester's name or email, so they know who is waiting.\n4. Priority: the ticket priority, carried across rather than retyped.\n\n\nAlthough the builder canvas below shows a different flow, with a WordPress step selected, the mechanics are identical. The selected step's fields hold references to earlier steps instead of typed text, and that's how your Zendesk values reach PagerDuty.\n\n\n### Testing and publishing your Zendesk PagerDuty workflow\n\n\nRun the test against a sample ticket pulled from your own Zendesk account, then confirm the incident's title and link aren't blank. If a field comes through empty, remap it from the trigger's output. Publish once the sample looks right.\n\n\nAfterward, open the run history for the first real urgent ticket and check that the filter let it through and every other ticket stopped at the condition.",
+  "published_at": "2026-12-21T03:59:45+00:00",
+  "first_seen_at": "2026-12-21T08:37:33.635581+00:00",
+  "content_hash": "sha256:f7060b2e93e892313fe9b188529f5d4054d3c689f556dc4e66fe33a3ca4c08d4"
+}

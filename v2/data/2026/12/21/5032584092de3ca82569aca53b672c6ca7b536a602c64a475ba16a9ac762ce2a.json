@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "5032584092de3ca82569aca53b672c6ca7b536a602c64a475ba16a9ac762ce2a",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/zendesk-woocommerce-integration-a-2026-setup-guide",
+  "canonical_url": "https://www.activepieces.com/blog/zendesk-woocommerce-integration-a-2026-setup-guide",
+  "title": "Zendesk WooCommerce Integration: A 2026 Setup Guide",
+  "summary": "Zendesk WooCommerce integration embeds order details into support tickets, letting agents view customer purchases without leaving their workflow.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Does Zendesk have a native WooCommerce integration?\n\n\nNot one this article relies on. Third-party WooCommerce apps may be listed in Zendesk's marketplace, but their coverage varies by publisher, so you can't assume they match the trigger you need.\n\n\nBuilding from the WooCommerce REST API and Zendesk's ticket API means you control exactly which events create or update tickets, and you can read the behavior in your own workflow rather than guess at an app's.\n\n\n### Can I connect Zendesk and WooCommerce on a free plan?\n\n\nOn the store side, nothing costs extra: **WooCommerce itself is free software** , and its REST API is part of it.\n\n\nThe Zendesk side is the constraint: API access and request limits depend on your plan, and a plan without API access can't receive tickets from a workflow. Check Zendesk's current plan documentation before you build.\n\n\n### Can I sync WooCommerce refunds to Zendesk?\n\n\nYes, with an HTTP request rather than a ready-made trigger. Have WooCommerce send a webhook when an order changes, then call the order's refunds endpoint to confirm what was refunded and add the result as a note on the matching ticket.\n\n\n**To avoid duplicate tickets, store the order number** on the ticket and search for it before creating anything. Without that check, a webhook that fires twice produces two tickets for one refund.\n\n\nCan you self-host the workflow to keep customer data on your servers? Partly. If the automation tool you choose can run on your own server, order data moving between WooCommerce and the workflow never touches a third party's infrastructure.\n\n\nZendesk still stores the tickets in its own cloud, so anything you write into a ticket leaves your servers. Decide which order fields a support agent actually needs, and send only those.\n\n\n### How long does a Zendesk WooCommerce integration take to set up?\n\n\nBecause it needs one trigger, one action, and a test order, the first workflow is a short job. Most of the time goes into credentials and finding the right field names, not into the logic.\n\n\nExpect each later workflow to cost about the same again, since you build and test it alone. That's the reason to keep them small: the total grows in even steps, and a failure never forces you to take apart something that already works.",
+  "published_at": "2026-12-21T06:40:23+00:00",
+  "first_seen_at": "2026-12-21T08:37:33.635581+00:00",
+  "content_hash": "sha256:cf0e0ccc2e4b7e23cb55c18dfe08c74f73eb489282fe6ecfa906f06b15cfb224"
+}
