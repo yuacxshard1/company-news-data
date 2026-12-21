@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d7de8be12454f7cf7f8b75428309930bd8aa38b15c9b4832071f7d41bf8e04ec",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/sync-outlook-calendar-with-google-3-ways-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/sync-outlook-calendar-with-google-3-ways-2026-guide",
+  "title": "Sync Outlook Calendar with Google: 3 Ways (2026 Guide)",
+  "summary": "Sync your Outlook calendar to Google by publishing it as an ICS link and adding via \"From URL\". The read-only copy refreshes on Google's schedule.",
+  "body_markdown": "## What Activepieces does about this\n\n\nThe gap this article keeps returning to is two-way sync. The built-in ICS feed is free but read-only and slow, so the usual fix is an automation tool, and that is the job Activepieces does.\n\n\nYou build the paired flows described above: a trigger on new Outlook events that creates the Google event, and a mirror flow going the other way. Then you add flows for updates and deletes.\n\n\nThe delay you accept is set by the trigger, not by Google's feed schedule, which is why the hours-long lag of a subscription isn't the ceiling here.\n\n\nThe echo-loop and duplicate problems are handled inside the flow, not by a setting.\n\n\nYou stamp each copy with a marker, have both flows skip anything carrying it, and store the original event's ID so an edit updates the copy instead of making a second one.\n\n\nThat takes effort to set up, and it is the highest-effort row in the table, but it is also the only route that writes edits across.\n\n\nActivepieces is open source under the MIT licence for its community edition, so you can self-host it and keep calendar data on infrastructure your organization already approves. That matters on work accounts, where the real obstacle is often policy rather than tooling.\n\n\nIt also covers the case where a connector you need doesn't exist.\n\n\nRoughly 60% of its 753 integrations were contributed by the community, and you can generate a missing one with AI and add it privately to your own instance, so there's a strong chance any integration you need already exists.\n\n\nNone of this gets around an admin who has blocked calendar access. If your Microsoft 365 tenant forbids third-party connections, ask for consent first.\n\n\nFor personal accounts, or for a work account where the admin agrees, start with one Outlook-to-Google flow and add the return direction once the first behaves.",
+  "published_at": "2026-12-21T02:26:44+00:00",
+  "first_seen_at": "2026-12-21T05:07:37.656328+00:00",
+  "content_hash": "sha256:1fc7052efd35e36db0a6675d19cdf802382bb0c1bfdf20f3a124a4d10cf83756"
+}

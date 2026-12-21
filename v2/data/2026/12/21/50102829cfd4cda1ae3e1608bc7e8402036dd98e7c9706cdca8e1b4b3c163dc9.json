@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "50102829cfd4cda1ae3e1608bc7e8402036dd98e7c9706cdca8e1b4b3c163dc9",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/supabase-self-hosted-setup-with-docker-step-by-step",
+  "canonical_url": "https://www.activepieces.com/blog/supabase-self-hosted-setup-with-docker-step-by-step",
+  "title": "Supabase Self Hosted Setup With Docker, Step by Step",
+  "summary": "Supabase self hosted runs the open-source stack on your own server. Set up the platform using Docker Compose, the officially recommended method.",
+  "body_markdown": "## Frequently asked questions\n\n\nThese answers were checked against the Supabase documentation on 21 December 2026.\n\n\nIs self hosted Supabase free? The software is free to download and run, but the server, storage, backups and your time are not.\n\n\nSupabase's core services are open source, so there's no license fee. You pay instead in hosting bills and in the hours spent on patching and recovery, which the managed platform would otherwise handle.\n\n\nCan I run self hosted Supabase without Docker? Yes, but it's not the documented path.\n\n\nSupabase is a set of separate services around Postgres, and you can install and wire each one by hand. The official guide is Docker Compose, so going without it means maintaining your own service configuration and finding your own answers when something breaks.\n\n\n### How do I migrate from Supabase Cloud to self hosted?\n\n\nDump the Postgres database from your Cloud project and restore it into your own instance, then move everything that lives outside the database separately.\n\n\nStorage files, edge functions and auth settings don't come across in the dump. Your self hosted instance also has its own secrets, so test sign-in and API keys before you point real users at it.\n\n\nHow do I update a self hosted Supabase install? Take a backup, read the release notes, pull the newer images and restart the stack. Nothing updates itself, so the schedule is yours to keep.\n\n\nPin image versions rather than tracking the latest tag, and rehearse the upgrade on a copy first so a breaking change shows up there and not in production.\n\n\n### Does self hosted Supabase have every hosted feature?\n\n\nNo. The core services (database, auth, storage, realtime and the API layer) are all there, but the managed platform adds operational features around them. Automated backups, point-in-time recovery and platform-level monitoring are things you build yourself.\n\n\nThe Studio dashboard also isn't locked down by default, so put it behind your own access controls before exposing it.\n\n\nOfficial Kubernetes support isn't part of the offer either, since community charts exist but the supported route is Docker Compose.",
+  "published_at": "2026-12-21T01:54:26+00:00",
+  "first_seen_at": "2026-12-21T05:07:37.656328+00:00",
+  "content_hash": "sha256:9e922ff02e98751ec46f09074e708f6cf9c94f016dd343634279dc51b755ac8e"
+}

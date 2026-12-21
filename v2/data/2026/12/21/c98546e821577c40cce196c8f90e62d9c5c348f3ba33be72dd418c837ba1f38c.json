@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c98546e821577c40cce196c8f90e62d9c5c348f3ba33be72dd418c837ba1f38c",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/zendesk-bigcommerce-integration-without-code-2026",
+  "canonical_url": "https://www.activepieces.com/blog/zendesk-bigcommerce-integration-without-code-2026",
+  "title": "Zendesk BigCommerce Integration Without Code (2026)",
+  "summary": "Zendesk BigCommerce integration automatically syncs order and customer data to your support desk, reducing tab-switching.",
+  "body_markdown": "## Build the ticket-to-order lookup workflow step by step\n\n\n1. Connect Zendesk.\n2. Connect BigCommerce.\n3. Add the trigger, New Ticket.\n4. Add an optional filter on the order number.\n5. Add Get Order, mapping the order ID.\n6. Add Add Comment to Ticket.\n7. Test.\n8. Publish.\n\n\nNobody has to be hired to build this, because you describe it: type the ticket-to-order lookup into the built-in chat in[Activepieces](https://www.activepieces.com/) and it publishes a live flow in your account, wired from the[Zendesk](https://www.activepieces.com/pieces/zendesk) and[BigCommerce](https://www.activepieces.com/pieces/bigcommerce) connectors.\n\n\n> Nobody has to be hired to build this, because you describe it:\n\n\nThat flow is the same artifact a builder would have assembled step by step, so it runs under the same RBAC and audit logs as every hand-built flow, and each run leaves a trace showing the ticket that fired it and the order it fetched, readable by anyone on support with no certification.\n\n\nMoneyGram and Moneypenny run Activepieces in production, and the steps here follow what their connector pages list.\n\n\n### Steps to connect Zendesk and BigCommerce\n\n\nConnect both accounts: authorise Zendesk and BigCommerce from the connections screen before building anything. Use accounts with only the permissions the flow needs, so a leaked connection can read orders and write comments but not much else.\n\n\nSet the Zendesk trigger: choose New Ticket. If customers put an order number in the subject or a custom field, add a filter that continues only when that value exists.\n\n\nAdd the BigCommerce action and map fields: add Get Order and map its order ID from the ticket field that holding the number, using the trigger's output picker rather than typing a value.\n\n\nIf the number is buried in free text, clean it in a step before this one so the lookup receives only the ID.\n\n\nWrite the result back to Zendesk: add Add Comment to Ticket and map the ticket ID from the trigger. Build the comment body from the order fields you care about, such as status and totals.\n\n\n**If the step offers a public or private setting, choose private first, so agents see the result before customers do.**\n\n\nTest with sample data, then publish: run the trigger test to pull a real ticket as sample data, then check that each later step shows the order and comment you expect.\n\n\nNext, create a live ticket with a genuine order number and confirm the comment appears. Publish only after both pass, since publishing turns the flow on for every new ticket.",
+  "published_at": "2026-12-21T03:07:50+00:00",
+  "first_seen_at": "2026-12-21T05:07:37.656328+00:00",
+  "content_hash": "sha256:6082f1460adc9f7c82e2ff739fb6372b1a727abc2760856c2a5f8627479732cd"
+}

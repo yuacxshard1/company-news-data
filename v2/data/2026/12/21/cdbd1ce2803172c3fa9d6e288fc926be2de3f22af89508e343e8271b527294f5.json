@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "cdbd1ce2803172c3fa9d6e288fc926be2de3f22af89508e343e8271b527294f5",
+  "company_key": "yc-supabase",
+  "company_name": "Supabase",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://supabase.com/changelog/dotnet-capability-matrix-parity",
+  "canonical_url": "https://supabase.com/changelog/dotnet-capability-matrix-parity",
+  "title": "The Supabase .NET SDK reaches feature parity with the SDK capability matrix",
+  "summary": "The Supabase .NET SDK reaches feature parity with the SDK capability matrix",
+  "body_markdown": "## What's new\n\n\nThe[Supabase .NET SDK](https://github.com/supabase/supabase-csharp) now implements every feature in the[Supabase SDK capability matrix](https://supabase.github.io/sdk/) , the public record of which features exist across Supabase client SDKs. If the matrix lists a capability, you can use it in .NET.\n\n\nOn October 9, we announced[official support](https://supabase.com/changelog/supabase-dotnet-official-support) for the .NET SDK. At the time, it covered[45% of the matrix](https://supabase.github.io/sdk/history.html?sdks=csharp&range=all) . Ten weeks later, it covers all of it.\n\n\n## What's still partial\n\n\nOne feature is partial: deferred socket disconnect. The Realtime client can close its socket after the last channel closes, but the option,` DisconnectOnEmptyChannelsAfter` , is off by default. The socket stays open, as it did in 8.x.\n\n\nTurning it on by default changes behavior for existing apps, so it waits for the next major version. The[pull request](https://github.com/supabase/supabase-csharp/pull/795) is open and ships with v9. Until then, you can opt in today:\n\n\n`\n_10\n\n\n// close the realtime socket 40 seconds after the last channel closes\n\n\n_10\n\n\nsupabase.Realtime.Options.DisconnectOnEmptyChannelsAfter = TimeSpan.FromSeconds(40);\n\n\n`\n\n\n## How to use it\n\n\nInstall or update the metapackage from[NuGet](https://www.nuget.org/packages/Supabase) :\n\n\n`\n_10\n\n\ndotnet add package Supabase\n\n\n`\n\n\nThe[C# reference](https://supabase.com/docs/reference/csharp/introduction) covers each module. We'd love to hear your[feedback](https://github.com/supabase/supabase-csharp/discussions) , or see your[contributions](https://github.com/supabase/supabase-csharp/blob/master/CONTRIBUTING.md) .\n\n\n## Why it matters\n\n\n.NET is now a first-class platform for Supabase. Every Supabase feature is available from .NET, on any .NET platform: ASP.NET Core, Blazor, MAUI, Unity, and Azure Functions.",
+  "published_at": "2026-12-21T00:00:00+00:00",
+  "first_seen_at": "2026-12-21T03:24:21.757081+00:00",
+  "content_hash": "sha256:f1c4efba6cf5e4bbe31c21813dd51914f62c82445037e5e4a5d1be161d648ca1"
+}
