@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "fcfb2ef5b38f0c0d5309abb0ad750eceb5d05dd511030f0f26002d6a305ca538",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/monday-com-mailchimp-integration-without-code-2026",
+  "canonical_url": "https://www.activepieces.com/blog/monday-com-mailchimp-integration-without-code-2026",
+  "title": "Monday.com Mailchimp Integration Without Code (2026)",
+  "summary": "Monday mailchimp integration automates sending contacts to email audiences when board events occur. You'll learn the first setup steps.",
+  "body_markdown": "## Build the item-to-subscriber workflow step by step\n\n\nBuild the workflow in four stages, each ending with something you can check, so a quiet failure shows up at the stage that caused it.\n\n\nAdd a monday.com connection first, approving access in the dialog that opens, then choose the trigger for the one board event you settled on and select the board it watches.\n\n\nA trigger's panel includes a test option that pulls in sample data. That sample data is the list of fields you'll map in Stage 3, so load a real item from your board rather than an empty one.\n\n\nAdd the Mailchimp connection now too, so both accounts are live before you build further.\n\n\n### Stage 2: filter out items without an email\n\n\nAdd a filter step directly after the trigger that continues only when the email column isn't empty. Without it, an item created before anyone has filled in the contact details reaches Mailchimp with a blank address, and the request is rejected.\n\n\nPoint the condition at the email field from your sample item, not at the item name. If your board has people or text columns that sometimes hold something other than an address, consider a second condition checking that the value contains an \"@\" sign.\n\n\n### Stage 3: add the Mailchimp action and map fields\n\n\nAdd the Mailchimp action that adds or updates a subscriber, pick the audience from the dropdown, and map every field it offers rather than only the required ones.\n\n\nEmail is the obvious one. First name and last name come next, because a campaign that opens with a blank greeting is the visible result of leaving them unmapped.\n\n\nDrag each value from the trigger's sample data into its field instead of typing it. A typed column name is plain text, and Mailchimp will receive that literal string for every subscriber.\n\n\nIf the action lacks something you need, such as a tag or a custom merge field, send that part with an HTTP request using the endpoint from the API reference.\n\n\n### Test the monday.com Mailchimp workflow and publish\n\n\nRun the test against a single item whose email address is one you control. Then open the audience in Mailchimp and confirm the subscriber arrived with the right name and status.\n\n\nIf the record is missing, open the run's step output and read the error on the Mailchimp step before changing anything.\n\n\nOnce one item lands correctly, publish. Then create a fresh item on the board and watch it arrive without any manual run. That second check proves the live trigger works, which the test run alone can't.",
+  "published_at": "2026-12-21T18:08:08+00:00",
+  "first_seen_at": "2026-12-21T21:49:34.646589+00:00",
+  "content_hash": "sha256:9045e4eefc9d9320994127ddf0a426f1333b22f2dc49973598ce5718184facfd"
+}

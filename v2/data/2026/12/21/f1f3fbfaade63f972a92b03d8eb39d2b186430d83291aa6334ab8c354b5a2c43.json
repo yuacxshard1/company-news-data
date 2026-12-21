@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f1f3fbfaade63f972a92b03d8eb39d2b186430d83291aa6334ab8c354b5a2c43",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/monday-linkedin-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/monday-linkedin-integration-how-to-set-it-up-2026",
+  "title": "Monday LinkedIn Integration: How to Set It Up (2026)",
+  "summary": "Monday LinkedIn integration automates posting to LinkedIn when board items reach approved status. No more manual copying between apps.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can monday.com post to a LinkedIn company page automatically?\n\n\nYes, in the direction that matters: a change in monday.com, such as an item moving to a new status, can start a flow that publishes to LinkedIn.\n\n\nThe reverse doesn't work, because the LinkedIn integration lists no triggers, so nothing on LinkedIn can start a flow.\n\n\nIf the integration's post action doesn't cover company pages, an HTTP request step can call LinkedIn's own API for that one call.\n\n\n### Do I need to write code to connect monday.com and LinkedIn?\n\n\nNo. You choose the monday.com trigger, choose the LinkedIn action, and map fields from one to the other in the flow builder.\n\n\nIf you hit a gap and decide to fill it with an HTTP request step, code does enter, because you have to read the other service's API documentation and shape the request yourself. Run the flow once on a test item before turning it on.\n\n\n### Is the monday.com LinkedIn integration free in Activepieces?\n\n\nThe code costs nothing to use, since the integrations themselves are open source. What a hosted plan includes is a separate question.\n\n\nCheck the current pricing page against the number of steps your flow needs, because plans differ in which integration actions they allow and how many actions a flow may run. Self-hosting sidesteps the hosted plan entirely, though you then run and maintain the server yourself.\n\n\n**Can I self-host the workflow so data stays on my servers?**\n\n\nYes. Because the platform and its catalogue are open source, you can run your own instance and keep flow definitions and run data on infrastructure you control.\n\n\nBe precise about the limit, though. Self-hosting covers where the platform runs. Whatever you send to monday.com or LinkedIn still travels to those services, because that's what the flow is for.\n\n\n### What do I do if the step I need isn't listed?\n\n\nUse an HTTP request step to cover it inside your own flow. That's a one-off patch. It works, but it lives only in that flow, and every other flow that needs the same call has to rebuild it.\n\n\nIf you expect to use the step again, write it as an integration instead.\n\n\nThe catalogue is open source, so a missing trigger or action can become a reusable integration that anyone building flows can pick from the list. You can browse the existing integrations in the monorepo to see how they're structured before you start.",
+  "published_at": "2026-12-21T17:30:39+00:00",
+  "first_seen_at": "2026-12-21T21:49:34.646589+00:00",
+  "content_hash": "sha256:6076a3f0d95f7e4b41aaee58ce787c89961dd2fe5e67ede71e9d562edb0180a3"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "bdf0f95ce53bdc325b3b1311d1b16df929ed876d601284f2e916563d6b13dc12",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+  "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+  "summary": "Discover more about what's new at AWS with AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+  "body_markdown": "AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers.\n\n\nMany organizations require LDAPS for all Active Directory connections as part of their security standards. S3 File Gateway trusts only domain controllers whose certificates are signed by a certificate authority (CA) you provide, and you can enforce LDAPS for all future domain joins. The gateway also sends a health notification 30 days before a CA certificate expires, so you can rotate certificates before connections are affected.\n\n\nTo get started, provide your CA certificate bundle using the[UpdateSMBLdapsSettings API](https://docs.aws.amazon.com/storagegateway/latest/APIReference/API_UpdateSMBLdapsSettings.html) . LDAPS requires domain controllers that serve LDAPS certificates and gateway software version 2.1.16 or later. LDAPS is available in all AWS Regions where S3 File Gateway is available. To learn more, see[Using LDAPS](https://docs.aws.amazon.com/filegateway/latest/files3/smb-ldaps.html) in the Amazon S3 File Gateway User Guide, or visit the[AWS Storage Gateway product page](https://aws.amazon.com/storagegateway/) .",
+  "published_at": "2026-12-21T13:00:00+00:00",
+  "first_seen_at": "2026-12-21T21:47:35.433052+00:00",
+  "content_hash": "sha256:bbea2abedab8900b6c44443659cced59c17058af272f6e80f1d5f71aa1a462d5"
+}

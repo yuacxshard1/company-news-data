@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "27bbe03d46763c6f8b380e9bcbdbcc520ebfce356425ccef221f45e06b25e277",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/monday-harvest-integration-setup-without-code-in-2026",
+  "canonical_url": "https://www.activepieces.com/blog/monday-harvest-integration-setup-without-code-in-2026",
+  "title": "Monday Harvest Integration Setup Without Code in 2026",
+  "summary": "Monday Harvest integration can connect without code via Activepieces. Build workflows triggered by monday.com events that sync data to Harvest.",
+  "body_markdown": "## Frequently asked questions\n\n\nDoes monday.com have a native Harvest integration? I can't confirm that monday.com ships a dedicated Harvest integration, so this guide doesn't rely on one.\n\n\nIt builds the connection from the triggers and actions each app exposes through a no-code automation tool, which means you control exactly which events move between them and you aren't waiting on a vendor to add a field you need.\n\n\n### Can I sync time entries into monday.com without code?\n\n\nYes, as long as the direction and the event are ones the apps support. Harvest has no triggers, so use a scheduled flow that fetches recent time entries.\n\n\nThen map their fields (project, task, hours, notes, person) to an action that creates or updates an item on a monday.com board.\n\n\nTest with a single entry first, check that the columns receive the right values, and only then let older entries flow through.\n\n\nIf you need entries to match existing items rather than create new ones, store the Harvest entry ID in a column so the update step can find the right row.\n\n\n### Can I self-host this integration?\n\n\nIt depends on the automation tool you pick, not on monday.com or Harvest, which are both hosted services. Some automation platforms offer a self-hosted edition and others are cloud-only, so check that before you commit.\n\n\nWhichever you choose, the two apps still talk to each other over their cloud APIs, so self-hosting moves where the workflow runs, not where your boards and time data live.\n\n\n### What if I need a step the connector doesn't list?\n\n\nUse an HTTP request step. Both apps expose an API, so when a trigger or action is missing from the connector you can call the relevant endpoint directly. Pass your authentication details in the request headers and the data in the body.\n\n\nTreat the HTTP step as the exception: build the listed triggers and actions first, then add a single HTTP step for the gap.\n\n\nRead the API documentation for the exact endpoint and fields before you send anything, and run the step against one item to confirm the response looks right.\n\n\n### Does running this integration cost anything?\n\n\nPossibly, though the cost sits with the plans rather than the connection itself. You need active accounts on both apps, and the automation tool you choose may limit how many workflows or runs your plan includes.\n\n\nCheck each plan's current limits before a large import, since a bulk run of historical entries is the likeliest way to use up an allowance quickly.",
+  "published_at": "2026-12-21T16:10:35+00:00",
+  "first_seen_at": "2026-12-21T21:49:34.646589+00:00",
+  "content_hash": "sha256:3ac0ba1693c3d43866b7282b1f8059935f2720ab566cd652e484d3a611c46271"
+}
