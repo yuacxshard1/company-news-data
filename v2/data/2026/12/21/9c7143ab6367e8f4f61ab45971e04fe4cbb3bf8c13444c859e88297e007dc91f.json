@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9c7143ab6367e8f4f61ab45971e04fe4cbb3bf8c13444c859e88297e007dc91f",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/datadog-google-workspace-integration-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/datadog-google-workspace-integration-without-code",
+  "title": "Datadog Google Workspace Integration Without Code",
+  "summary": "Datadog Google Workspace integration connects both platforms without code using pre-built triggers and actions.",
+  "body_markdown": "## Frequently asked questions\n\n\nEach of these comes up once a flow is running against real accounts, so short answers follow for the points the earlier steps leave open. The questions are:\n\n\n- Is a Datadog API key enough, or is a second key needed?\n- Which Google scopes apply to the steps in the flow?\n- Does self-hosting change the setup?\n- Can an alert reach a Google Chat space?\n- What does a 403 usually mean?\n\n\n### Do you need to write code?\n\n\nNo. Published triggers and actions cover most of the work, and the HTTP request step handles the gaps. That step needs a URL, headers and a JSON body, which is configuration rather than programming.\n\n\n### Does self-hosting change the setup?\n\n\nYou can self-host, and the Datadog side doesn't change. What changes is Google: a self-hosted instance generally needs its own OAuth client, and the redirect address registered there must match the address your instance serves over HTTPS.\n\n\nA mismatch fails at sign-in, before any step runs.\n\n\n### Can an alert reach a Google Chat space?\n\n\nYes, alerts can post to Google Chat. A Datadog monitor notification can trigger the flow, and a Google Chat step or an HTTP request to a space's incoming webhook URL posts the message.\n\n\nMap the alert title and link into the message text, because Chat expects its own payload shape, not Datadog's.\n\n\n### What does a 403 usually mean?\n\n\nWhen Datadog returns a 403, the credentials are usually valid but not permitted. Datadog calls need both an API key and an application key, and the application key's owner must hold the permission the endpoint requires.\n\n\nA wrong Datadog site, such as the EU address when the account lives on the US one, also produces rejections. On the Google side, a 403 points to a missing scope or an API not enabled in the project.\n\n\n### Are Datadog's own Google integrations the same thing?\n\n\nCheck what each one does, even though Datadog's catalog lists integrations for Google services.\n\n\nThose aimed at Workspace tend to ingest audit activity for monitoring, which differs from a workflow that reacts to alerts and writes into Sheets, Gmail or Chat. For that, the flow described here is the route.",
+  "published_at": "2026-12-21T15:01:05+00:00",
+  "first_seen_at": "2026-12-21T18:21:52.999703+00:00",
+  "content_hash": "sha256:4c1ce6c35fbd3a9e51338c3805808b18b8cd5cc41ef988afe145092e47fa3c8b"
+}

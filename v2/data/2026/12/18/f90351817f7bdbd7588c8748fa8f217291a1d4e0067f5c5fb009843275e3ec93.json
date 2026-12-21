@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f90351817f7bdbd7588c8748fa8f217291a1d4e0067f5c5fb009843275e3ec93",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+  "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+  "summary": "Discover more about what's new at AWS with AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+  "body_markdown": "AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory through the Identity Store UpdateUser API. Previously, you could disable or enable a user only in the IAM Identity Center console. With this launch, you can also manage user status programmatically through the AWS SDKs and AWS CLI.\n\n\nDisabling a user prevents them from accessing the AWS access portal, so you can temporarily remove their access and restore it when needed. For example, you can automate offboarding workflows or suspend access during extended leave. To disable or enable a user, set the userStatus attribute to DISABLED or ENABLED in an UpdateUser request.\n\n\nThis capability is available in all AWS Regions where IAM Identity Center is available, at no additional cost. For further details on IAM Identity Center, check out the[product detail page](https://aws.amazon.com/iam/identity-center/) . To get started, see[UpdateUser](https://docs.aws.amazon.com/singlesignon/latest/IdentityStoreAPIReference/API_UpdateUser.html) in the[Identity Store API Reference](https://docs.aws.amazon.com/singlesignon/latest/APIReference/Welcome.html) and[Disable user access](https://docs.aws.amazon.com/singlesignon/latest/userguide/disableuser.html) in the[AWS IAM Identity Center User Guide](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html) .",
+  "published_at": "2026-12-18T08:00:00+00:00",
+  "first_seen_at": "2026-12-21T18:19:48.154102+00:00",
+  "content_hash": "sha256:b913bbdcd0c2f571f1559cdca13360ef0c23efd8f60bdc1541e1f1db215b51eb"
+}

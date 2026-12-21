@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4104d6a22c27065ceb00b86e47e7066aa69a06fff44bd925b5b728fcbb9bf4a3",
+  "company_key": "yc-decentro",
+  "company_name": "Decentro",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://docs.decentro.tech/changelog/flow-release-notes-version-399",
+  "canonical_url": "https://docs.decentro.tech/changelog/flow-release-notes-version-399",
+  "title": "Flow Release Notes | Version 3.9.9",
+  "summary": "Release Note: eNACH | Plan Reference Number now available for mandate registrations Deployment Date: 17th Dec'2026 You can now tag an eNACH mandate with your own plan or product reference at registration, and see it on the Decentro Merchant Dashboard and in your MIS. What is new : Registration API:…",
+  "body_markdown": "[Back to All](https://docs.decentro.tech/changelog)\n\n\n###\n\n\nRelease Note: eNACH | Plan Reference Number now available for mandate registrations\n\n\n####\n\n\nDeployment Date: 17th Dec'2026\n\n\nYou can now tag an eNACH mandate with your own plan or product reference at registration, and see it on the Decentro Merchant Dashboard and in your MIS.\n\n\n###\n\n\nWhat is new :\n\n\n- **Registration API:** You can pass your reference in the optional` plan_reference_number` field of the eNACH mandate registration request.\n- **Dashboard registration form:** An optional Plan Reference Number field is available when you create a mandate from the dashboard.\n- **Dashboard registration view:** A new Plan Reference Number column shows the value provided at registration.\n- **Registration MIS:** The Plan Reference Number is now included in the eNACH Registration MIS.\n\n\n###\n\n\nSample (add to your existing registration payload):\n\n\n```text\n\"plan_reference_number\": \"GOLD-PLAN-01\"\n```\n\n\n###\n\n\nPlease note:\n\n\n- The field is optional. Mandates registered without it will show no value in the column.\n- Search and filter by Plan Reference Number are not available on the dashboard. To look up mandates by this value, please use the Registration MIS.\n\n\n###\n\n\nWhat you need to do:\n\n\nNothing, if you don’t want to use this field. Your existing integration will continue to work as is. To use it, add` plan_reference_number` to your registration request or fill it in on the dashboard form.",
+  "published_at": null,
+  "first_seen_at": "2026-12-21T18:24:12.441775+00:00",
+  "content_hash": "sha256:b8de3294b68a3737dc5b27772463cad62f8835d6676bf7deb1c97fcbe04b88ea"
+}

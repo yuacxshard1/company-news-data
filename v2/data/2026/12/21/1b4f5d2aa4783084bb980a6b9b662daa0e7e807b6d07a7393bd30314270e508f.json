@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "1b4f5d2aa4783084bb980a6b9b662daa0e7e807b6d07a7393bd30314270e508f",
+  "company_key": "yc-opentools",
+  "company_name": "OpenTools",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://opentools.ai/news/grok-build-cloud-mac-vms-xcode-ios-android-emulator-nested-virtualization-beta",
+  "canonical_url": "https://opentools.ai/news/grok-build-cloud-mac-vms-xcode-ios-android-emulator-nested-virtualization-beta",
+  "title": "Grok Build gives its Cloud Agents virtual Macs with Xcode and Android emulators on Linux: how mobile development in the cloud works, what the beta includes, and the limits",
+  "summary": "Grok Build added macOS virtual machines with Xcode and Android emulators for Cloud Agents, in beta. How it works, beta pricing and current limits.",
+  "body_markdown": "##\n\n\nHow does iOS development work on a cloud Mac?\n\n\nSource: Graphic: OpenTools\n\n\nGrok says each VM comes with Xcode and the iOS Simulator preinstalled, and Simulator runs need no Apple account or signing. The agent builds the app, tests its changes in the Simulator, and comes back with screenshots and recordings that make the pull request quick to review.\n\n\n[Grok Build's mobile development guide](https://docs.grok.com/build/agents-window/cloud-agent/mobile-development) lists Xcode 27.2 as the default on macOS Cloud Agents, with Xcode 26.6 also installed, plus the iOS Simulator, CocoaPods and Homebrew. It says you can pin Xcode 16.4, 26.6, 27.1 or 27.2 in the environment configuration.\n\n\n[Grok Build's macOS Cloud Agents documentation](https://docs.grok.com/build/agents-window/cloud-agent/macos) explains the setup: in a new agent, choose Cloud under Run on, then select macOS from the OS button, which shows Ubuntu by default. You need a plan that includes Cloud Agents and, to work in a repository, a connected repository provider.\n\n\n9to5Mac says you can also take control of the virtual Mac and try the app yourself, and hand it back to the agent for another pass if something is still wrong.\n\n\nGrok says the same environment handles the rest of Apple's platforms, so iPadOS and watchOS apps can ship alongside iOS work.[Digital Trends' report on Grok Build's virtual Macs](https://www.digitaltrends.com/computing/grok-build-virtual-mac-xcode-iphone-app-development/) notes that the macOS functionality does not bypass Apple's signing and distribution requirements.",
+  "published_at": "2026-12-21T14:01:17.094+00:00",
+  "first_seen_at": "2026-12-21T17:51:26.472674+00:00",
+  "content_hash": "sha256:f054bfc8bac5dc3fe8111cbfb6f3865bb78c5454f564024fad1fe0a354ccdc5f"
+}

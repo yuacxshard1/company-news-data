@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "012b5542f366eb0c14216bb192cf127f4b056a4d4d1fb08f15ebd8161d20bc17",
+  "company_key": "yc-opentools",
+  "company_name": "OpenTools",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://opentools.ai/news/prime-intellect-intellect-4-284b-moe-recursive-language-model-open-weights-benchmarks",
+  "canonical_url": "https://opentools.ai/news/prime-intellect-intellect-4-284b-moe-recursive-language-model-open-weights-benchmarks",
+  "title": "Prime Intellect releases INTELLECT-4, a 284B open-weight agent model trained as a recursive language model: how it works, benchmarks, license, hardware and where it trails rivals",
+  "summary": "Prime Intellect released INTELLECT-4, a 284B open-weight model trained as a recursive language model. How it works, benchmarks, license and hardware.",
+  "body_markdown": "##\n\n\nWhat is INTELLECT-4?\n\n\nPrime Intellect says it took the DeepSeek-V4-Flash base model and did the full post-training itself: data generation, supervised fine-tuning, asynchronous reinforcement learning and evaluation, all on its Model Factory stack. It says the model was co-designed and trained for Prime Agent, its harness for multi-agent and long-horizon work.\n\n\nPrime Intellect says the model writes Python in a persistent kernel, calls tools from code, hands subtasks to sub-agents, and compacts its own context to keep working past the end of the context window. The weights are on[the INTELLECT-4 model page on Hugging Face](https://huggingface.co/PrimeIntellect/INTELLECT-4) , together with the open-source stack that produced them: prime-rl, verifiers and Prime Agent.\n\n\n[MarkTechPost's report on the INTELLECT-4 release](https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/) says the model is text only, and that the weights use an MIT license. It says the model needs 4 GPUs with at least 141 GB each, or 8 H100 GPUs, and that OpenRouter lists $0.10 per million input tokens and $0.40 per million output tokens.",
+  "published_at": "2026-12-21T14:12:05.115+00:00",
+  "first_seen_at": "2026-12-21T17:51:26.472674+00:00",
+  "content_hash": "sha256:b0631c4108919fbeb33155a29b651c18ca6af5a9173d6fbb993442ebd91c15a1"
+}

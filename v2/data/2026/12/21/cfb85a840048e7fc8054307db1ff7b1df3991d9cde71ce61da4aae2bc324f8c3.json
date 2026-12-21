@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "cfb85a840048e7fc8054307db1ff7b1df3991d9cde71ce61da4aae2bc324f8c3",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/set-up-a-vercel-gitlab-integration-without-code-in-2026",
+  "canonical_url": "https://www.activepieces.com/blog/set-up-a-vercel-gitlab-integration-without-code-in-2026",
+  "title": "Set Up a Vercel GitLab Integration Without Code in 2026",
+  "summary": "A Vercel GitLab integration automatically builds and deploys each commit. Configure it in Vercel and use no-code tools to manage approvals and alerts.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can I deploy a GitLab repository to Vercel for free?\n\n\nYes, on[Vercel](https://vercel.com/pricing) 's **Hobby plan, which costs nothing** and accepts GitLab repositories through the built-in Git connection. Hobby is meant for personal, non-commercial projects, so a team shipping a company product should check the plan terms before relying on it.\n\n\nYou can start free and move to a paid plan later without redoing the setup, because the Git connection works the same way on every plan.\n\n\n### Does Vercel support self-hosted GitLab?\n\n\nVercel's GitLab connection is built around GitLab.com, and self-managed instances are a more limited case. Check Vercel's current documentation for your GitLab edition before committing to it.\n\n\nThe practical constraint is reachability: Vercel has to be able to contact your instance, and webhooks have to be able to travel in both directions.\n\n\nIf your GitLab sits behind a firewall that blocks this, don't fight it. Let a pipeline job or a workflow send the deploy request instead, as described in the next answer.\n\n\n### Can I trigger a Vercel deployment from a GitLab pipeline?\n\n\nYes. The simplest route is a deploy hook, a URL generated in the Vercel project settings that starts a build when it receives a POST request. A pipeline job can call it with a single` curl` line after your tests pass.\n\n\nThe alternative is installing the Vercel command-line tool in a job and deploying with an access token stored as a masked CI variable. Choose the hook when you only need \"build now\". Choose the command-line route when the pipeline must control what gets deployed.\n\n\nThis matters because the built-in connection deploys on every push. A hook lets you hold the deploy back until your own conditions are met, such as a passed approval.\n\n\n### Do I need code to automate GitLab and Vercel?\n\n\nNot for the deploy itself. Connecting the repository in Vercel is a few clicks and doesn't need code. The work around the deploy, such as alerts, tickets and approvals, can be built from a workflow's ready-made steps.\n\n\nIf no listed step covers what you want, such as a Vercel action that doesn't exist, add an HTTP or webhook step and call the Vercel API directly.\n\n\nYou fill in a URL, a method, an authorization header and a body, which is configuration rather than programming.\n\n\nYou'll need to read the API documentation for the endpoint you want. A small script becomes necessary only when you must reshape data in ways the built-in steps can't.",
+  "published_at": "2026-12-21T13:37:07+00:00",
+  "first_seen_at": "2026-12-21T18:21:52.999703+00:00",
+  "content_hash": "sha256:3bbf16298ab31de39016691cbb578468d54be2571d2975530b787dc13a09439f"
+}
