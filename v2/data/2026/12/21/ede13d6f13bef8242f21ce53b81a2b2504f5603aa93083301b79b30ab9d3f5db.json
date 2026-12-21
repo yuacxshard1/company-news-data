@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ede13d6f13bef8242f21ce53b81a2b2504f5603aa93083301b79b30ab9d3f5db",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/zendesk-harvest-integration-how-to-set-it-up-2026",
+  "canonical_url": "https://www.activepieces.com/blog/zendesk-harvest-integration-how-to-set-it-up-2026",
+  "title": "Zendesk Harvest Integration: How to Set It Up (2026)",
+  "summary": "Zendesk Harvest integration passes ticket and time data between the apps. Connect them on Activepieces without writing custom code.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Questions about the integration itself\n\n\nOnce the first workflow runs, you start asking what else it can do, and these five questions tend to come up.\n\n\nDoes Zendesk have a native Harvest integration? This article doesn't rely on one. Check Zendesk's app marketplace for a listing that fits your plan.\n\n\nThe route described here uses each app's documented triggers and actions through an automation tool, so you control which single fact moves and where it lands.\n\n\nCan Zendesk and Harvest sync without a paid plan? It depends on three separate plans: your Zendesk account, your Harvest account, and the automation tool. API access and run limits differ between them, so the cheapest test is one small workflow.\n\n\nIf it runs on what you already pay for, you have your answer without upgrading anything.\n\n\nCan a Zendesk ticket create a Harvest time entry? Yes, with one catch. A ticket carries no duration, so the entry needs hours from somewhere: a custom ticket field, a fixed default, or a person confirming them.\n\n\nEvery entry in Harvest needs a project and a task, so decide how a ticket maps to each. Skip that mapping and entries land in the wrong place or fail.\n\n\n### Hosting and data location\n\n\nCan I self-host the workflow so ticket data stays on my servers? You can self-host the automation engine if the tool you chose allows it, which keeps the workflow runner and its logs on your infrastructure.\n\n\nZendesk and Harvest are still hosted services, though, so **ticket data is stored with them regardless** . Self-hosting changes where the middle step runs, not where the source and destination live.\n\n\n### What if the trigger or action I need is not available?\n\n\nUse a plain HTTP request step. Find the endpoint in the app's own API documentation, authenticate with a token or the method that documentation specifies, and send the request the connector would have sent.\n\n\nYou lose the ready-made form fields and must handle field names and errors yourself, so keep the request to the one fact you need to move.",
+  "published_at": "2026-12-21T07:10:41+00:00",
+  "first_seen_at": "2026-12-21T11:50:51.774216+00:00",
+  "content_hash": "sha256:3fef55e4a76b1f9fc869cff6cb3dc23faa1d361b3d5b0dda8c6a124db827fe22"
+}

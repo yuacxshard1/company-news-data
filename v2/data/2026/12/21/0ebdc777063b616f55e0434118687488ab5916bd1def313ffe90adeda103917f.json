@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "0ebdc777063b616f55e0434118687488ab5916bd1def313ffe90adeda103917f",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/zendesk-linkedin-integration-you-can-build-without-code",
+  "canonical_url": "https://www.activepieces.com/blog/zendesk-linkedin-integration-you-can-build-without-code",
+  "title": "Zendesk LinkedIn Integration You Can Build Without Code",
+  "summary": "Zendesk LinkedIn integration watches for helpdesk events and triggers LinkedIn actions without code—such as drafting posts when tickets are solved.",
+  "body_markdown": "## Step-by-step build of one Zendesk and LinkedIn workflow\n\n\nBuild it in order: create the workflow, connect both accounts, set the trigger, add and map each action, test with sample data, publish, then confirm the run in both apps.\n\n\nAdd the Zendesk connection and the LinkedIn connection before any step, using the same logins your team will keep using. A connection made under a personal login breaks when that person leaves, and every run stops with it.\n\n\nFor LinkedIn, approve only the permissions the workflow needs; anything wider gives the automation access it never uses.\n\n\n### Set the trigger\n\n\nOpen the trigger list for the app where the event happens and pick only an event it actually offers. If neither app offers one, use a schedule or a webhook instead of a near match.\n\n\nSet to run hourly, the schedule trigger below shows that fallback. The open step picker beside it shows where the next action gets chosen.\n\n\nA schedule polls on a clock rather than reacting instantly, so expect a delay of up to one interval between the event and the run.\n\n\n### Add and map each action\n\n\nAdd one action at a time, taking each from the action list of the app it belongs to. Map fields by selecting values from the trigger's output instead of typing them, because a typed value is identical on every run.\n\n\nLeave optional fields empty unless the destination needs them. If an action is missing, add an HTTP request step at that point and keep the rest of the flow unchanged.\n\n\nWith only three LinkedIn actions, a missing step is the normal case, and a builder that lets you generate the missing integration with AI and add it privately to your own instance means you aren't waiting on a vendor release.\n\n\nThe catalogue that kind of builder grows from holds 753 integrations, counted directly from the open source monorepo on GitHub, and roughly **60% of them were contributed by the community** , so the majority of the platform's ecosystem has been built by outside contributors.\n\n\nMoneyGram, Moneypenny, Alan and FundingSocieties run platforms of this kind.\n\n\n### Test and publish your Zendesk LinkedIn integration\n\n\nRun the trigger test to load real sample data, then test each action in turn. Check the output of every step before moving on, since a wrong mapping shows up here and nowhere else before going live.\n\n\nPublish only after each step passes. Then trigger one real event and confirm the result in Zendesk and in LinkedIn, because a green run in the builder doesn't prove the data landed correctly in either app.",
+  "published_at": "2026-12-21T08:13:51+00:00",
+  "first_seen_at": "2026-12-21T11:50:51.774216+00:00",
+  "content_hash": "sha256:03917d9035fad1a02f95e00f374e028cbe5a02c6ce80c5be61deab1b3ddd1c4c"
+}
