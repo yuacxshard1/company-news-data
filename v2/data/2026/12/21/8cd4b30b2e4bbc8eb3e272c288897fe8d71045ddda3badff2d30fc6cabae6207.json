@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8cd4b30b2e4bbc8eb3e272c288897fe8d71045ddda3badff2d30fc6cabae6207",
+  "company_key": "yc-supabase",
+  "company_name": "Supabase",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://supabase.com/changelog/http-extension-install-extensions-schema",
+  "canonical_url": "https://supabase.com/changelog/http-extension-install-extensions-schema",
+  "title": "The http extension now installs only in the extensions schema",
+  "summary": "The http extension now installs only in the extensions schema",
+  "body_markdown": "## What changed\n\n\nThe Postgres configuration parameter` supautils.extensions_parameter_overrides` changed from` '{\"pg_cron\":{\"schema\":\"pg_catalog\"},\"amcheck\":{\"schema\":\"pg_catalog\"}}'` to` '{\"pg_cron\":{\"schema\":\"pg_catalog\"},\"amcheck\":{\"schema\":\"pg_catalog\"},\"http\":{\"schema\":\"extensions\"}}'` . With this change, supautils intercepts any` CREATE EXTENSION http;` call and installs the extension in the` extensions` schema.\n\n\n## Why we made this change\n\n\nBy default,` CREATE EXTENSION` installs into the` public` schema. This is a problem for two reasons. First, the` PUBLIC` pseudo-role has` EXECUTE` on all functions by default. Second,` PUBLIC` has` USAGE` on the` public` schema. Together, this lets any authenticated user, and the` anon` role in PostgREST, make HTTP requests. This change removes this vulnerability.\n\n\n## Who is affected\n\n\nAnyone who uses the` http` extension, restores a logical backup with` pg_dump` and` pg_restore` , and hardcodes the schema in references to` http` functions. If you access` http` functions only through the search path, your code continues to work.\n\n\n## What happens if you take no action\n\n\nIf this change affects you, calls to` http` functions fail until you change the references from` public.function_name` to` extensions.function_name` (preferred). You can also remove the hardcoded schema and rely on the search path.\n\n\n## Migration steps\n\n\n1. If you restore into a new project, change all code that references` http` functions from` public.function_name` to` extensions.function_name` .\n2. To enable the extension in the` extensions` schema, follow the[http extension guide](https://supabase.com/docs/guides/database/extensions/http#enable-the-extension) .\n\n\n## Rollout timeline\n\n\nDate Milestone User action\n\n\n2026-12-22 Deploy to production. New` http` installs no longer go in` public` . Run the migration steps above if needed.\n\n\n## Comms timeline\n\n\nDate Channel Audience\n\n\nOn merge Changelog All Supabase users",
+  "published_at": "2026-12-21T00:00:00+00:00",
+  "first_seen_at": "2026-12-22T22:13:27.205834+00:00",
+  "content_hash": "sha256:f2f481b1627890cc384edf42c148bf1aefc922fe062a7d597082a0e613a98c01"
+}

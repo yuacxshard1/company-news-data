@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "360a8c2446fb982c62b89206b45ca71257aad0caba7dfe4f3f1f73addf7fd73e",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-get-a-youtube-api-key-and-budget-quota",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-get-a-youtube-api-key-and-budget-quota",
+  "title": "How to Get a YouTube API Key and Budget Quota",
+  "summary": "A YouTube API key lets your code read public YouTube data with specific limits. You'll understand which methods you can call and their daily quota.",
+  "body_markdown": "## Frequently asked questions\n\n\nOnce a run has failed on quota, the questions that follow are mostly about cost, access and limits.\n\n\n### Is the YouTube API key free?\n\n\nYes. Creating a key and calling the API costs nothing within the default daily quota, and going past it doesn't bill you.\n\n\nGoogle simply refuses requests until the allowance resets at midnight Pacific time, whatever your own timezone. So a job that dies late in your evening may not recover until the next morning, and a scheduler should be set around Pacific midnight, not local midnight.\n\n\n### Can I use a YouTube API key without OAuth?\n\n\nFor public data, yes. Searching, listing public videos and reading public channel details work with a key alone. Anything private, such as a user's own playlists or uploads, needs OAuth consent.\n\n\nBecause the key belongs to a Google Cloud project, and Google counts quota per project, not per person, teammates sharing one key share one budget. One person's heavy testing can starve everyone else's runs.\n\n\nGive each environment its own key so you can see where the units are going, and remember that separate keys inside one project still draw on the same quota.\n\n\n### How long does a quota extension take?\n\n\nThere's no turnaround you can plan around. An extension is requested through a compliance audit form, where you describe what your application does and how it uses the data, and the review happens on Google's schedule.\n\n\nTreat it as something that may take weeks, not something you file after the quota runs out.\n\n\nFile early, with a clear description of the use case; that is the practical consequence. A request that reads as vague or at odds with the API's terms may be refused or sent back with questions, which adds more waiting.\n\n\nMeanwhile, keep the request design that fits the current allowance, so an approval is a bonus and not a dependency.\n\n\n### Why does my key work in curl but fail in the browser?\n\n\nAlmost always because of the key's application restrictions. If the key is limited to particular server IP addresses, curl from that server passes, but a browser request comes from the visitor's machine and is rejected.\n\n\nIf the key is limited to particular website referrers, the page's address has to match the allowed pattern exactly, including local development addresses, or the request fails.\n\n\nCheck the restrictions on the key in the Cloud console first, and then check that the API itself is enabled for the project.",
+  "published_at": "2026-12-22T17:02:51+00:00",
+  "first_seen_at": "2026-12-22T20:08:42.255562+00:00",
+  "content_hash": "sha256:c4ed43c7e888764ccc6b036c7af4a78f10c1998bf54fb3438b0fa932ec7db3e6"
+}

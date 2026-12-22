@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e8cac6183cb7bd6c4dfa9b92230553dd72d357ac627bd70c19d22154afcc1b09",
+  "company_key": "commvault-systems-inc-common-stock",
+  "company_name": "Commvault Systems Inc.",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://www.commvault.com/blogs/how-well-is-your-journey-to-the-cloud-protected",
+  "canonical_url": "https://www.commvault.com/blogs/how-well-is-your-journey-to-the-cloud-protected",
+  "title": "Cloud Data Protection: Best Practices for Enterprise Backup | Clumio by Commvault",
+  "summary": "Learn cloud data protection best practices, why snapshots fall short, and how to build a resilient, recovery-ready cloud backup strategy for the enterprise.",
+  "body_markdown": "## Snapshots vs. Backup\n\n\nOne of the most common mistakes in cloud data protection is treating snapshots as backups. They are not the same, and the distinction can determine whether your organization recovers from an incident or suffers extended downtime.\n\n\n**Snapshots** are point-in-time copies of a volume or resource stored within the same cloud account and region as the source data. They are fast to create and useful for quick operational rollbacks — reverting a configuration change or recovering from an accidental deletion within minutes. But snapshots share the same failure domain as your production environment. If an attacker compromises your AWS account, they can delete snapshots alongside production data. If a regional outage occurs, snapshots stored in that region are unavailable.\n\n\n**Cloud backup** stores copies in an isolated, independent environment — a separate account, a separate region, or an entirely separate control plane. Backup copies are immutable, meaning they cannot be modified or deleted even if the source account is compromised. Policy-driven retention rules govern how long backups are kept and when they expire.\n\n\nModern ransomware operators understand this distinction. According to the[Verizon Data Breach Investigations Report](https://www.verizon.com/business/resources/reports/dbir/) , 2025, ransomware was present in 44% of all breaches — and attack playbooks now routinely include snapshot deletion as an early step before encrypting production data. Organizations that rely solely on snapshots discover the gap only during recovery — the worst possible time.\n\n\nSnapshots still have a role. They are valuable for fast operational recovery — a quick rollback after a bad deployment or a brief outage. But they are not a substitute for true cloud backups with isolated, immutable storage. For a deeper comparison, see the full breakdown of[snapshots vs. backups](https://www.commvault.com/explore/snapshots-vs-backups) . Teams protecting EC2 and EBS workloads should evaluate whether their current snapshot strategy meets recovery requirements for ransomware and account-level compromise scenarios.",
+  "published_at": "2026-12-21T21:49:00+00:00",
+  "first_seen_at": "2026-12-22T22:00:09.720073+00:00",
+  "content_hash": "sha256:f4770103f21c61f5e1f0d592217771103544207b759f4fd6811dbc39148123d2"
+}

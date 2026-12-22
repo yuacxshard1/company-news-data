@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e8e102e9899ddf9de9cdbce32d5137772afb6298af3edda9be7677aa0566712e",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/mai-code-2-automation-setup-limits-and-api-2026",
+  "canonical_url": "https://www.activepieces.com/blog/mai-code-2-automation-setup-limits-and-api-2026",
+  "title": "Mai Code 2 Automation: Setup, Limits and API (2026)",
+  "summary": "Mai Code 2 automation runs your tasks from scripts or scheduled triggers.",
+  "body_markdown": "## Five stages of Mai Code 2 automation\n\n\nBecause **each stage below ends with something that works** , a failure always points to the stage you just finished and not to the whole build. That's the shortest verified path in practice: you never add a layer until the one beneath it has proved itself.\n\n\nStage 1: Install and sign in. Install Mai Code 2 using the method in the vendor's setup documentation, then sign in with the account that'll own the automation. You're done when the tool opens and shows your account.\n\n\nUse the account you intend to keep, because moving a working setup to another account later means redoing the next stage.\n\n\nStage 2: Set credentials and permissions. Open the settings screen, add the key or token the docs call for, and grant only the access your first task needs. You're done when the tool accepts the credential without an error.\n\n\nConvenient as broad permissions feel now, they make it harder to tell later which permission a failed run was missing.\n\n\nStage 3: Run one task by hand. Pick a task small enough to judge at a glance and run it yourself, with no schedule attached. You're done when the output is correct and you can repeat it with the same result.\n\n\nA manual run shows you the vendor's limits while a failure is still cheap to diagnose.\n\n\n### Stage 4: Make it run without you\n\n\nOnly now attach a schedule or trigger.\n\n\nA workflow builder canvas shows what an outside trigger looks like: a spreadsheet-row trigger feeds two date steps, a rounding step and a router, and the open trigger panel warns that the source can lag by up to three minutes, so the trigger won't respond immediately to new spreadsheet rows.\n\n\nIf you test right after editing a row, you may therefore see nothing, and that gap isn't a bug in your flow. Build that delay into how you test.\n\n\nOnce the trigger is set, the question's whether the run did what you meant, and the logs answer it.\n\n\nStage 5: Confirm the result in the logs. Open the run history after the first unattended run and read the entry from start to finish. You're done when the log shows the trigger firing, the task completing and no skipped steps.\n\n\n**Check the output as well as the status, because a run that finished without an error message can still have done nothing.**",
+  "published_at": "2026-12-22T15:42:28+00:00",
+  "first_seen_at": "2026-12-22T20:08:42.255562+00:00",
+  "content_hash": "sha256:b78d4a5088b13f011afbb597f9f4fce94d486f71721bc5718923d3b98a19ad53"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "13bc306998a06c88b4dba53cc96826a66c740d2d19a2a881cedb981d8ee7b4a1",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/loom-mcp-explained-setup-cost-and-common-mistakes",
+  "canonical_url": "https://www.activepieces.com/blog/loom-mcp-explained-setup-cost-and-common-mistakes",
+  "title": "Loom MCP Explained: Setup, Cost and Common Mistakes",
+  "summary": "Loom MCP is a connection enabling AI agents to access Loom transcripts. Understand the costs, setup requirements, and mistakes to prevent.",
+  "body_markdown": "## What Loom MCP is and does\n\n\n### What MCP means for a non-developer\n\n\nInstead of each tool needing custom wiring, MCP is a shared standard that lets an AI assistant call outside tools through one consistent connection.\n\n\nFor you, that means the assistant can ask Loom a question mid-conversation, such as \"find the onboarding walkthrough and summarise it\", rather than you copying text across by hand.\n\n\nThe point to take is that **the agent never watches anything** ; **it reads whatever text comes back** .\n\n\nBecause everything runs through that one channel, the agent can only see what the server exposes to your account.\n\n\n### What the agent can and cannot do with Loom\n\n\nExpect the agent to find recordings, read their transcripts and answer questions or draft summaries from them. Anything that lives only in the picture is out of reach: a diagram shown silently, a cursor movement, or a screen the speaker never described.\n\n\nIf a recording was narrated well, the transcript carries most of its value. If it was mostly silent clicking, the agent has little to work with.\n\n\nWhat it may do beyond reading depends on your plan, your permissions and which actions Loom documents for the server. Treat write actions as unconfirmed until you see them listed on Loom's pages.\n\n\n> If a recording was narrated well, the transcript carries most of its value. If it was mostly silent clicking, the agent has little to work with.\n\n\n### Official server versus community servers\n\n\nBefore you connect, check that Loom's own documentation points to the server, because whether a given server's official depends on who publishes it. A community-built server asks you to trust a third party with access to your recordings and transcripts.\n\n\nYou also learn from an official listing what the vendor commits to support.\n\n\nFor a fixed, repeatable job,[Activepieces](https://www.activepieces.com/) may fit better than an agent-driven server, since it runs unlimited flows on every plan, including free, where a run costs 1 credit however many steps it has and **1,000 credits a month come at $0** , so you're not charged unless you exceed 1,000 runs per month.\n\n\nReserve MCP for cases where the agent must decide what to fetch as it goes.",
+  "published_at": "2026-12-22T15:11:22+00:00",
+  "first_seen_at": "2026-12-22T20:08:42.255562+00:00",
+  "content_hash": "sha256:943ed90f9dcd874beef5eaeb43575ad62e22f61453e6e4357cb4723d5f424121"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8489389f9bda947fb5e5f8c66c0ef49e5a3b343e6b25445a8767fe47c8329a60",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/twilio-microsoft-teams-integration-how-to-connect-them",
+  "canonical_url": "https://www.activepieces.com/blog/twilio-microsoft-teams-integration-how-to-connect-them",
+  "title": "Twilio Microsoft Teams Integration: How to Connect Them",
+  "summary": "Twilio Microsoft Teams integration enables your team to route external SMS and voice alerts into internal channels for faster incident response.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can I send SMS to a Microsoft Teams phone number?\n\n\nYou can't natively send or receive SMS directly through a Microsoft Teams phone number. Microsoft’s telephony infrastructure treats these as voice-only endpoints.\n\n\nTo bridge this gap, you must use a Twilio programmable number as the messaging gateway and route the incoming traffic to a Teams channel via a webhook or a bot.\n\n\nThis configuration allows staff to respond to text messages within the Teams interface even though the underlying Microsoft number lacks cellular messaging capabilities.\n\n\n### Is there a limit to how many messages I can sync?\n\n\nThe volume of messages you can sync is restricted only by the API rate limits imposed by Twilio and the Microsoft Graph API.\n\n\nIf your automation engine hits these thresholds, the system will queue requests. Users might experience a delay between a customer sending a text and the message appearing in Teams.\n\n\nTo maintain real-time performance during high-traffic events, you should implement a message buffer or use a self-hosted engine that allows for custom retry logic.\n\n\n### Does this integration support Microsoft Teams GCC High?\n\n\nSupport for Microsoft Teams Government Community Cloud (GCC) High depends entirely on whether your chosen automation engine can be self-hosted within your specific compliance boundary. GCC High is a **physically isolated environment** designed for Department of Defense contractors.\n\n\nStandard third-party SaaS connectors often can't reach the internal endpoints. By self-hosting the integration logic on your own Azure Government servers, you maintain the data sovereignty required to process sensitive communications. This avoids routing them through public internet relays.\n\n\n### How do I handle media attachments from Twilio in Teams?\n\n\nMedia attachments such as images or PDFs sent via Twilio MMS are received as publicly accessible URLs. These must be processed before they can be displayed in a Teams chat.\n\n\nYou can use an automation step to download the file from Twilio’s servers and re-upload it to the specific SharePoint folder associated with your Teams channel.\n\n\nThis ensures that the media remains accessible to your team even after the temporary Twilio URL expires. It provides a permanent record of the customer's attachment within your internal document system.",
+  "published_at": "2026-12-22T17:16:12+00:00",
+  "first_seen_at": "2026-12-17T12:06:13.096326+00:00",
+  "content_hash": "sha256:88e6f786ca9912a9b3eb8d856c13ddbbd18bfe0a7817cd45886300040be57c30"
+}
