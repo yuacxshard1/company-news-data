@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "36e918304a901cafa0eb25bc1e6e931bd7e6b4a221c330e2a4e5d0d1b6023830",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/save-website-form-submissions-to-a-database-automatically",
+  "canonical_url": "https://www.activepieces.com/blog/save-website-form-submissions-to-a-database-automatically",
+  "title": "Save Website Form Submissions to a Database Automatically",
+  "summary": "To save website form submissions to database automatically, Activepieces uses a Catch Webhook trigger connected to your database.",
+  "body_markdown": "## Prepare the form and the database table first\n\n\nBefore a deliberate failure test can teach you anything, the table has to be ready to receive a real row. Give every form field a typed column, every submission a unique ID, and the writer a user that can do nothing else.\n\n\n### Match every form field to a column\n\n\nStart with a short field list, because every field you keep is a column you must map and a reason for a visitor to leave.\n\n\n[Leadpages](https://leadpages.com/benchmarks/form-fields-conversion-rate) measured landing-page conversion by form length. One field converted at 0.51%, so a form that asks too little may not give people enough reason to commit.\n\n\n7.43% was the best result, reached at two fields, and three fell to 4.58%, so most fields lagged behind the leading performers.\n\n\nAccording to[Leadpages](https://leadpages.com/benchmarks/form-fields-conversion-rate) , four to five fields managed 1.54%, and six or more 1.9%, so more fields meant higher conversion rates. Past three fields, **each extra question costs most of the conversions** , and your table inherits the extra columns too.\n\n\nName each column after its form field, pick a type that fits (text, integer, timestamp), and mark as NOT NULL whatever the form requires.\n\n\nWhen you define a field in the data-definition form, it asks for four things: a name, a description, a data type and a \"Fail if not present?\" toggle.\n\n\nThe screenshot below shows the first entry, a text field called \"payable to\" with the toggle on, so a missing value stops the run instead of writing a blank.\n\n\n### Add a submission ID to prevent duplicates\n\n\nAdd a column that holds a unique identifier for each submission, and put a UNIQUE constraint on it. The PostgreSQL and MySQL documentation both describe this constraint, which makes the database reject a second row with the same value.\n\n\n**Generate the ID at submission, not when the insert runs.** A retried request then carries the same ID and fails harmlessly instead of creating a second record.\n\n\n### Create a least-privilege database user\n\n\nCreate a dedicated database user with INSERT permission on this one table. Don't grant it UPDATE, DELETE or access to other tables. If its credentials leak or a mapping goes wrong, the worst it can do is add rows to a single table.\n\n\nFinish by running your test submission through this user, so a permissions error shows up now and not on launch day.",
+  "published_at": "2026-12-22T11:11:58+00:00",
+  "first_seen_at": "2026-12-22T16:43:37.277231+00:00",
+  "content_hash": "sha256:8e468894dd8131fb8b0ad9b871151ed3cc313f7e26a8beebe521d49c9e540ba4"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "bcbee11f425e3b60940d07c04d2281fd9b3f5c1c44cc5ea2f495a27e969f3cc0",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-enrich-web-form-leads-into-crm-with-slack-alert",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-enrich-web-form-leads-into-crm-with-slack-alert",
+  "title": "How to Enrich Web Form Leads Into CRM With Slack Alert",
+  "summary": "Enrich web form leads into CRM with Slack alert using automated lookups. You avoid manual data work while leads workflow automatically into your CRM…",
+  "body_markdown": "## Stage 1: Activepieces watches the form for new leads\n\n\nBecause Activepieces starts from your form app's new-submission trigger, or from Catch Webhook when the form can only post to a URL, every lead enters the flow the moment the form sends it.\n\n\nWith 753 integrations in the open source monorepo, there's a good chance your form app already has one, so you probably don't need to build your own integration.\n\n\n### Choose the trigger and connect the form\n\n\nIf your form app is among the 753 integrations in Activepieces, pick its new-submission trigger and connect your account. Activepieces then watches that form and starts a run for each response.\n\n\nIf the form has no integration among the 753, choose Catch Webhook. Activepieces gives you a URL, and you paste it into the form's webhook setting so the form posts each submission there.\n\n\nEither way, the trigger decides which fields reach the later steps. Read the email, name and company fields, plus any field your CRM (the system where lead records live) requires.\n\n\n### Send a test submission and read the output\n\n\nSubmit the form once with realistic values, then run the trigger's test in Activepieces. The output lists every field with its sample value, and later steps pick from that list.\n\n\nCheck that the email arrives as a plain address and that the name isn't merged into one field. A field that arrives empty or renamed now is much cheaper to fix than after the CRM step is built.\n\n\n### Filter invalid and duplicate form leads early\n\n\nRight after the trigger, Activepieces checks the email with a condition. A blank or malformed address goes down the rejection branch, and the lead is never enriched, written to the CRM or announced in Slack.\n\n\nA run is 1 credit however many steps it has, so the check adds nothing to the bill.\n\n\nSend that branch somewhere a person will see it, such as a message to the form's owner. Without that, rejected leads vanish and nobody knows a form's broken.\n\n\nTo catch duplicates, one more check is needed. Before creating anything, Activepieces looks the email up in the CRM, and if a match exists the flow takes a separate branch instead of creating a second record. That branch can stop, or update the existing lead.",
+  "published_at": "2026-12-22T11:42:20+00:00",
+  "first_seen_at": "2026-12-22T16:43:37.277231+00:00",
+  "content_hash": "sha256:ca8b4a24b7f32530c863165def276062f75b4342cad631326466afd579bd0399"
+}
