@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4a26b50794988c6511c4bddfad29b5e803161b05338c0c586ec298849e2bc3a0",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+  "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+  "summary": "Discover more about what's new at AWS with Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+  "body_markdown": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica Region. Profile data replicates in both directions, so representatives in either Region have a consistent view of the same customer profiles in the agent workspace. For example, when a representative in US East (N. Virginia) updates a customer's contact information, that change is available to representatives in US West (Oregon). This consistency is maintained whether both Regions carry live traffic or one Region handles the full workload supporting business continuity.\n\n\nThis feature is available in the US East (N. Virginia) and US West (Oregon) linked Regions. To get started, contact your AWS account team or an AWS representative. To learn more, see the[Amazon Connect Administrator Guide](https://docs.aws.amazon.com/connect/latest/adminguide/customer-profiles-global-resiliency.html) and the[Amazon Connect Customer Profiles API Reference](https://docs.aws.amazon.com/connect/latest/APIReference/API_connect-customer-profiles_CreateDomainReplicaDefinition.html) .",
+  "published_at": "2026-12-21T20:00:00+00:00",
+  "first_seen_at": "2026-12-22T00:59:42.257605+00:00",
+  "content_hash": "sha256:cc7e2a766942bfa470fe12a998a1ece2a486e542d8d131cb8e6d633b0b4f9e2f"
+}

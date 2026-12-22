@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "b0bb539b71ffb2b932f326cbe66d5526cc591648a45cd6fc79c836049c9e8256",
+  "company_key": "yc-opalite-health",
+  "company_name": "Opalite Health",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://opalitehealth.com/blog/right-to-left-patient-document-guide",
+  "canonical_url": "https://opalitehealth.com/blog/right-to-left-patient-document-guide",
+  "title": "Right-to-left patient documents: Arabic, Urdu, Farsi guide",
+  "summary": "Learn how to translate Arabic, Urdu, and Farsi patient documents safely, with RTL checks for doses, dates, tables, fonts, and review workflows.",
+  "body_markdown": "###\n\n\nMatch every number, dose, date, and unit against the English source line by line, then count table rows, columns, and list items to confirm they equal the source. Review the final output in four places: the PDF, a printed page, the patient portal, and a phone screen, since layouts that hold in an editor often break in one of those views.\n\n\n###\n\n\nKeep drug names in Latin script and each dose with its unit on a single line, then spell out months instead of using numeric date formats like 03/11, which can flip to 11/03 when text is displayed in both left-to-right and right-to-left scripts. Set one numeral style and one unit convention per language across every template, then test each template with real dose strings before release.\n\n\n###\n\n\nOpalite Health is built for clinical documents, preserves formatting, logos, and images on upload, and covers 400+ languages and dialects for document translation, including PDFs, Word files, and PowerPoint. General translation tools lack healthcare-specific quality controls, produce no audit trail, and do not mirror RTL table structure or flag dose-string errors, which are the failures most likely to reach patients undetected.\n\n\n###\n\n\nYes. Arabic, Urdu, and Farsi share a script family but are separate languages with different vocabulary, grammar, and spelling. An Arabic discharge sheet handed to an Urdu speaker looks plausible and fails to inform. Record spoken language and dialect, written-language preference, and who will actually read the document in separate fields at registration, and never infer language from a name or country of origin.\n\n\n###\n\n\nAssign each document a tier before translation: automated direction and number-integrity checks for reusable templates, an AI-assisted draft with targeted edits to doses and dates for standard consent or discharge documents, and qualified translator review for new, rare-language, or legally sensitive content. Revisit tier assignments yearly, and move a document up whenever a caught error points to a gap in the current review level.",
+  "published_at": "2026-12-21T16:35:35.168+00:00",
+  "first_seen_at": "2026-12-22T00:19:39.982782+00:00",
+  "content_hash": "sha256:e238b7c22cf50b9f9c4a452debf73c7a78a6f4d81dcee3fc4b548c7470a69cce"
+}

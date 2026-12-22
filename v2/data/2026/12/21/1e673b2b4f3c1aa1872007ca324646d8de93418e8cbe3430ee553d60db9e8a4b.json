@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "1e673b2b4f3c1aa1872007ca324646d8de93418e8cbe3430ee553d60db9e8a4b",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/set-up-a-notion-canva-integration-without-code-2026",
+  "canonical_url": "https://www.activepieces.com/blog/set-up-a-notion-canva-integration-without-code-2026",
+  "title": "Set Up a Notion Canva Integration Without Code (2026)",
+  "summary": "A Notion Canva integration watches for events in one app and performs actions in the other. See which workflow tools enable this automation without code.",
+  "body_markdown": "## Other tools that connect Notion and Canva, and when to pick Activepieces\n\n\nYou can also connect Notion and Canva with Zapier, Make and each app's own built-in features. Activepieces fits best when you want open source and self-hosting, and you should check the step limits for your plan.\n\n\n### Native Notion and Canva connections and built-in features\n\n\nStart with what Notion and Canva offer on their own, because a native connection needs no extra account and no extra place for the flow to break.\n\n\nIts limit is reach: it covers only the pairings each vendor chose to build, so **a trigger you need may simply not exist** .\n\n\n### Other automation platforms\n\n\nBecause Zapier and Make are hosted services, your flows run on their servers and you don't maintain anything.\n\n\nThe table shows where each option stands on the points that decide this choice. Cells marked \"not checked\" were not verified against a vendor page, so confirm them before you commit.\n\n\nOption Hosting Licence Step limits Notion and Canva actions/triggers Entry price (date)\n\n\nNative features Inside each app Not checked Not checked Not checked Not checked\n\n\nZapier Vendor-hosted cloud Not checked Not checked Not checked Not checked\n\n\nMake Vendor-hosted cloud Not checked Not checked Not checked Not checked\n\n\nActivepieces Self-hosted or vendor cloud Open source Unlimited per its docs Not checked Not checked\n\n\nRead the table as a prompt for your own checks, not a ranking. The Activepieces row is the only one where the licence and step limit are stated, and the rest depends on pages you should open yourself.\n\n\n### When self-hosting and code access matter\n\n\nActivepieces can be self-hosted on your own infrastructure or used on its managed cloud, and its core is MIT-licensed, so choose it when the automation has to live inside your own environment.\n\n\nBecause it's open source, you can read the code, host it yourself, and keep Notion page data and Canva design details inside your own environment instead of passing them through a third party.\n\n\nIf the chain is long, such as reading a Notion row, branching, creating a design and writing the link back, it doesn't run into a step ceiling, because Activepieces' docs describe unlimited steps per flow.\n\n\nIt's a weaker choice if you don't want to run a server. Self-hosting means you handle updates and uptime, and a hosted platform may already offer a Notion or Canva action you need. Compare the action lists first, then decide.",
+  "published_at": "2026-12-21T20:44:51+00:00",
+  "first_seen_at": "2026-12-22T01:01:14.176282+00:00",
+  "content_hash": "sha256:d077f169a5fe0a4b73a09e3276eed5f8b2d9b07cbe2d5fcdcfa4b2414aea331b"
+}
