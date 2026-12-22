@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "b3a0ef99aa72825bce4b1ceaa4aa4d56f958fd0084d13bf1bc4905b7ca256c1b",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/google-forms-approval-workflow-setup-guide-2026",
+  "canonical_url": "https://www.activepieces.com/blog/google-forms-approval-workflow-setup-guide-2026",
+  "title": "Google Forms Approval Workflow: Setup Guide (2026)",
+  "summary": "Google Forms approval workflow options include built-in Workspace approvals and automation tools. Find which works for your Workspace plan.",
+  "body_markdown": "## Frequently asked questions\n\n\nCan Google Forms send an approval request on its own? No. Google Forms has no approval step of its own: it collects responses and can email notifications, but it can't hold a submission until someone signs off.\n\n\nAnything that behaves like an approval comes from a feature outside Forms, such as Google's approvals in Drive, a Sheet with a script, or an automation platform.\n\n\n### Does a Google Forms approval workflow need Google Workspace?\n\n\nOnly the built-in route does. Google offers approvals in Drive on certain Workspace editions, so check your edition in Google's Help pages before building anything. For free Gmail accounts, that availability isn't documented.\n\n\nA Sheet with an Apps Script, Google's scripting tool for its own apps, works without a paid plan, so a personal account can still run an approval flow that way.\n\n\n### How do I keep an audit trail of who approved what?\n\n\nBuilt-in approvals keep their own record on the file, which is enough if your reviewers only need to see the decision there.\n\n\nIf you need a record you control, write each decision to a Sheet: the request, the approver, the outcome and a timestamp, with a script filling those columns when the approver acts.\n\n\nTreat the Sheet as the log and restrict who can edit it, because anyone with edit access can alter the history. Google's Sheet version history helps you spot changes but isn't a tamper-proof ledger.\n\n\n### Can approvers approve without a Google account?\n\n\nWith the built-in route, no: approvers are people inside your Google environment.\n\n\nFor outsiders, a script can email a link to a web page that records the decision, and Apps Script lets you publish such a page so that anyone with the link can open it.\n\n\nThe trade-off is that the link, not a sign-in, proves who clicked, so use it for low-risk requests or add a one-time code. Whether edits to a submitted response re-trigger approval isn't documented; assume they don't, and have your script check for changes.\n\n\n### What should I do first on Monday to get this live?\n\n\nFind out whether your plan includes Google's built-in approvals. If it does, test one real request from a form through it and stop there.\n\n\nIf it doesn't, or your approvers sit outside your organization, build the smallest Sheet-and-script version for one form, and move to an automation platform only when you need a stronger audit trail than the Sheet gives you.",
+  "published_at": "2026-12-22T04:58:54+00:00",
+  "first_seen_at": "2026-12-22T10:33:23.284305+00:00",
+  "content_hash": "sha256:9730bf939583abfcd7be5dda214ee651da6289997048277bd00d8c4c45a5f6f9"
+}

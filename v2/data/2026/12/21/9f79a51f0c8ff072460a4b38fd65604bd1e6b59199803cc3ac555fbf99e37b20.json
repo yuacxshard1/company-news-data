@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9f79a51f0c8ff072460a4b38fd65604bd1e6b59199803cc3ac555fbf99e37b20",
+  "company_key": "yc-wideframe",
+  "company_name": "Wideframe",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://try.wideframe.com/blog/check-where-a-mac-video-editor-saves-its-final-export/",
+  "canonical_url": "https://try.wideframe.com/blog/check-where-a-mac-video-editor-saves-its-final-export/",
+  "title": "How do I check where a Mac video editor saves its final export?",
+  "summary": "Find the actual MP4 on your Apple Silicon Mac and verify that it plays without the editor or a cloud share link.",
+  "body_markdown": "The finished video should be a playable MP4 you can find in your project folder and hand to someone without giving them access to your editor. A preview that plays in the app or a link that opens in a browser doesn’t tell you where the file is.\n\n\n## Export to a folder you can check\n\n\nOn your Apple Silicon Mac (M1 or later), make an Exports folder in a project directory stored on your Mac, outside any cloud-synced folders. Give the video a name you won’t confuse with a previous version. If the editor asks for a destination, choose that folder. If it only offers a share page, look for a separate download option and check whether the browser put the file in Downloads. Move the downloaded MP4 to Exports if that’s where you’ll keep the delivery copy.\n\n\nSuppose your vlog’s end card changed after review. Name the new export` market-vlog-v02.mp4` and find that exact file in Finder. Check its location and size with Get Info. Don’t use the editor’s recent-projects list as proof that the new MP4 exists.\n\n\n## Play the file from Finder\n\n\nClose the editor and open the MP4 in QuickTime Player. Jump to the changed end card, then play through it to the end. If you need the file away from a network, disconnect after the export or download completes and reopen it from Finder. That checks playback of this copy, not whether the editor can process footage offline. For a fuller check before delivery, see[how to review a finished export in QuickTime](https://try.wideframe.com/blog/check-an-export-in-quicktime-on-mac/) .\n\n\n[Try Wideframe](https://try.wideframe.com/onboarding/) on an Apple Silicon Mac (M1 or later) to assemble recorded footage and export a finished MP4. A linked Premiere Pro project is optional and is separate from the file you deliver.\n\n\nTRY IT\n\n\n### Stop scrubbing. Start creating.\n\n\nWideframe gives your team an AI agent that searches, organizes, and assembles Premiere Pro sequences from your footage. 7-day free trial.\n\n\n[Start free trial](https://try.wideframe.com/onboarding/?source=blog) REQUIRES APPLE SILICON\n\n\n## Frequently asked questions\n\n\nDoes a share link mean the video was saved to my Mac?\n\n\nNo. A share link can open a hosted copy. Look for the exported MP4 in Finder and play it independently before you count it as a local deliverable.\n\n\nWE\n\n\nWideframe Editorial\n\n\nThis article was written with AI assistance and reviewed by the author.",
+  "published_at": "2026-12-21T00:00:00+00:00",
+  "first_seen_at": "2026-12-22T10:42:11.229181+00:00",
+  "content_hash": "sha256:8548b2965c0e9cf2f40090d5bce9c627759b22ef4956b654588cf569742a7ae5"
+}
