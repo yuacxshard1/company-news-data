@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "84990426f6e2e818e76e0b0382305a6a2c9571d0d1c5a533b40f2f3a7392b9be",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-connect-informatica-to-salesforce-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-connect-informatica-to-salesforce-2026-guide",
+  "title": "How to Connect Informatica to Salesforce (2026 Guide)",
+  "summary": "Configure an informatica salesforce integration within Informatica's cloud platform by creating a connection and mapping to read or write Salesforce…",
+  "body_markdown": "## Frequently asked questions\n\n\n### Acquisition status\n\n\nIs Informatica now part of Salesforce?\n\n\nYes, **Salesforce has completed its acquisition of Informatica** , as Salesforce's own announcement and Informatica's corporate site both state. What changes first is who you sign with and where the roadmap points, not the Salesforce connection you already run in Informatica's cloud data integration service.\n\n\n### Other CRMs\n\n\nDoes Informatica still work with other CRMs after the acquisition?\n\n\nYes. Informatica's connector catalog still lists connectors for many non-Salesforce systems, and nothing in it ties them to a Salesforce licence. Check the catalog entry for your specific system, and ask for the commitment in writing if you depend on it.\n\n\n### API call limits\n\n\nCan Informatica write to Salesforce without an API call limit?\n\n\nNo. Informatica's connector sends requests through Salesforce's APIs, so your org's allocations still apply. Salesforce's[Developer](https://developer.salesforce.com/blogs/2024/11/api-limits-and-monitoring-your-api-usage) Limits and Allocations Quick Reference sets them by edition and licence.\n\n\nInformatica's Salesforce connector documentation describes the standard and bulk API modes, so choose the mode before a large load, not after a failure.\n\n\n### MuleSoft and Data Cloud\n\n\nDo I need MuleSoft or Data Cloud instead of Informatica?\n\n\nNot to make this connection work. Salesforce's product pages describe MuleSoft as an integration and API platform and Data Cloud as a customer data platform.\n\n\nEach solves a different problem from loading records between systems, so treat them as separate purchasing decisions rather than a replacement for the connector.\n\n\n### Checking documentation\n\n\nHow do I know my Salesforce connector documentation is current?\n\n\nOpen the documentation on Informatica's own documentation portal and match its product and release version to the one in your organisation.\n\n\nPages written before the acquisition may still use older product names, and the release notes for your service tell you whether a setting or screen changed.",
+  "published_at": "2026-12-22T00:43:08+00:00",
+  "first_seen_at": "2026-12-22T04:08:31.660640+00:00",
+  "content_hash": "sha256:bceaa816a76dbc574ff1adf2b729d41acd7ae2a4d38eca7db3e85db1fe17db01"
+}
