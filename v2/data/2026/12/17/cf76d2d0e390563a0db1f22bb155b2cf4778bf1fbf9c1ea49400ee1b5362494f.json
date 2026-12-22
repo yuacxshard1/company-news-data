@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "cf76d2d0e390563a0db1f22bb155b2cf4778bf1fbf9c1ea49400ee1b5362494f",
+  "company_key": "yc-supabase",
+  "company_name": "Supabase",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://supabase.com/changelog/pgbouncer-pooler-cve-2026-145680",
+  "canonical_url": "https://supabase.com/changelog/pgbouncer-pooler-cve-2026-145680",
+  "title": "Security fix for the dedicated pooler (PgBouncer): CVE-2026-145680",
+  "summary": "Security fix for the dedicated pooler (PgBouncer): CVE-2026-145680",
+  "body_markdown": "On December 16, 2026, we released a fix for CVE-2026-145680 in the dedicated pooler (PgBouncer). Before the fix, the pooler could accept a login for some Postgres roles without a valid password. The fix is live on the platform.\n\n\n## What changed\n\n\nPgBouncer versions before[1.26.2](https://www.pgbouncer.org/2026/12/pgbouncer-1-26-2) accepted logins that Postgres refuses on a direct connection. We changed the pooler configuration so the pooler refuses these logins too.\n\n\nWe have found no sign that anyone used this vulnerability to access projects.\n\n\n## Who is affected\n\n\nFor projects that use the dedicated pooler, the issue applied to two kinds of Postgres roles:\n\n\n- Roles with no password.\n- Roles with an expired password, where the` valid until` date is in the past.\n\n\n## Action required\n\n\nNo action is needed for most projects.\n\n\nA new password does not clear the expiry date. To restore access, set a new expiry date:\n\n\n`\n_10\n\n\nalter role example_role valid until '2027-12-31';\n\n\n`\n\n\nIf a role has no password and must connect through the pooler, set a password for it.\n\n\nSupabase Postgres (Versions 17.12.0.010, 15.20.0.010, 17.11.0.092-orioledb) now includes PgBouncer 1.26.2. To move your project to it, upgrade the pgbouncer extension by following the[upgrade extensions](https://supabase.com/docs/guides/database/extensions#upgrade-extensions) guide.\n\n\n## Self-hosted projects\n\n\nThis applies to you only if you run your own PgBouncer in front of your database. Upgrade PgBouncer to[version 1.26.2](https://www.pgbouncer.org/2026/12/pgbouncer-1-26-2) or later. This version fixes the issue.\n\n\n## Questions\n\n\nOpen a support ticket from your dashboard.",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "first_seen_at": "2026-12-22T07:55:15.300862+00:00",
+  "content_hash": "sha256:f92bf42890e4edab315da0da939bafc7b3597b62a98485158e52113d450224c1"
+}

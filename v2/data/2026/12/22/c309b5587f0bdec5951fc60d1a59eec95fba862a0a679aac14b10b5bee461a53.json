@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c309b5587f0bdec5951fc60d1a59eec95fba862a0a679aac14b10b5bee461a53",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/power-automate-for-sharepoint-a-2026-guide-to-limits",
+  "canonical_url": "https://www.activepieces.com/blog/power-automate-for-sharepoint-a-2026-guide-to-limits",
+  "title": "Power Automate for SharePoint: A 2026 Guide to Limits",
+  "summary": "Use Power Automate to automate SharePoint without writing custom code. See which workflows are possible and where the tool hits its limitations.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Is Power Automate included with my Microsoft 365 licence?\n\n\nFor most SharePoint work, yes: the standard connectors, including SharePoint, Outlook and Teams, are included with a Microsoft 365 business or enterprise license. A flow that moves list items, sends approvals or posts to Teams costs nothing extra.\n\n\nThat stops at premium connectors, such as the HTTP action or database connectors.\n\n\nIf a flow uses a premium connector, it needs a separate Power Automate license, and it's easy to add one by accident, so check the connector labels before you hand a flow to someone else to run.\n\n\n### Can a workflow run on a schedule against a SharePoint list?\n\n\nYes. Start with the Recurrence trigger, then use Get items with a filter query so the list does the narrowing, not the flow.\n\n\nScheduled flows hit the same limits as any other: a large list needs an indexed column in the filter, and results come back in pages, so turn on pagination deliberately rather than assuming you saw every row.\n\n\n### What happened to SharePoint Designer workflows?\n\n\nMicrosoft has retired the older SharePoint 2010 and 2013 workflow engines, so **workflows built on them no longer run reliably** or at all, and they need replacing. Rebuild them in Power Automate, treating the old logic as a spec rather than something to convert one-to-one.\n\n\nSharePoint Designer itself is still used for some site customization, but it isn't where new automation goes.\n\n\n### Can I automate SharePoint without Power Automate?\n\n\nYes, in several ways. List rules and alerts cover simple notifications from inside the list. For anything heavier, code can call the Microsoft Graph or SharePoint REST APIs, run from Azure Functions.\n\n\nYou can also use Azure Logic Apps, which is built on the same engine as Power Automate with more control over deployment.\n\n\nFor developers who want source control and testing, code and Logic Apps suit. For a team that wants a working flow today, they cost more time than they save.\n\n\n### Can an AI agent act inside SharePoint?\n\n\nAn agent can read and answer from the content of a site or library. An agent built in Copilot Studio can also trigger flows that change items or send messages.\n\n\nWhat it can do depends on your Copilot licensing and the permissions of the account it runs under.\n\n\nPut an approval step before any action that sends, pays or deletes, since an agent will act on a misread instruction as readily as a correct one.",
+  "published_at": "2026-12-22T02:48:40+00:00",
+  "first_seen_at": "2026-12-22T07:26:24.441236+00:00",
+  "content_hash": "sha256:e465090fba04c0017d277c6da80407e638e215dc0083efdac3dd5d6b2c26d2d6"
+}

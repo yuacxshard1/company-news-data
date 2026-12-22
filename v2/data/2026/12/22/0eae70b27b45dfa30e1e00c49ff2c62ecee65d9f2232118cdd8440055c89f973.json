@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "0eae70b27b45dfa30e1e00c49ff2c62ecee65d9f2232118cdd8440055c89f973",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-automate-shopify-workflows-and-approvals-2026",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-automate-shopify-workflows-and-approvals-2026",
+  "title": "How to Automate Shopify: Workflows and Approvals (2026)",
+  "summary": "Automate Shopify by setting rules once so your store handles tasks automatically.",
+  "body_markdown": "## Start your first Shopify Workflow\n\n\nOpen the Flow app from your Shopify admin and choose Create workflow. Start from the Order created trigger, add a Condition on order total and an Add order tags action, then turn it on.\n\n\nThat workflow tags every large order automatically, and it's the pattern every later workflow repeats.\n\n\n### Open Workflow and pick a trigger\n\n\nIn the Shopify admin, open Apps and select Flow. If it's not listed, install Flow from the Shopify App Store first. It's Shopify's own app, so it asks for no outside account. On the Flow home screen, choose Create workflow.\n\n\nThe editor opens on an empty canvas with a prompt to select a trigger. Click it, search for Order created, and pick it.\n\n\nA trigger is the event that starts the workflow, so this one fires each time a customer places an order. The workflow won't touch orders that already exist, which means you need a fresh order to see it work.\n\n\n### Add a condition and an action\n\n\nClick the plus beneath the trigger and choose Condition. A condition is a yes-or-no check, and it keeps the workflow from acting on every order.\n\n\nBuild the check from the order's total price. Set the field to the order total, the operator to \"is greater than or equal to\", and the value to whatever counts as a large order in your shop.\n\n\nPick a threshold you can easily exceed with a test order, since you'll need to trip it in a moment.\n\n\nFrom the condition, the flow splits into a path for when it is true and a path for when it is not. Add your action on the true path: click the plus there, choose Action, and search for Add order tags.\n\n\nIn its tag field, type a label such as` high-value` .\n\n\nLeave the false path empty. Doing nothing is a valid outcome, and it keeps the workflow quiet for ordinary orders.\n\n\n### Turn on your Shopify workflow and check runs\n\n\nNothing happens until you switch the workflow on, because a new one starts as a draft. Give it a name you'll recognise later, then choose Turn on workflow.\n\n\nThen place a test order that clears your threshold, using a test or draft order approach your shop already allows.\n\n\nOnce the order exists, return to the workflow and open its run log. Each row is one execution of the trigger, and opening a row shows whether the condition passed and whether the action ran.\n\n\nIf the run is there but the action didn't fire, the condition is the usual cause: the order total sat below your threshold.\n\n\nCheck the order itself in the admin as well. A` high-value` tag on it is the result you wanted, and it proves the loop works from trigger to condition to action.",
+  "published_at": "2026-12-22T01:56:50+00:00",
+  "first_seen_at": "2026-12-22T07:26:24.441236+00:00",
+  "content_hash": "sha256:87513f00943bd233c7f7b7df957e894002756bce713e8cd983b1d6b98f382f27"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4668e785e058c6231569ceb412a598473a4027b292a8e782c60c967d225931b6",
+  "company_key": "yc-opentools",
+  "company_name": "OpenTools",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://opentools.ai/news/manifest-60m-seed-harbor-hub-terminal-bench-ai-agent-evaluations-a16z-laude",
+  "canonical_url": "https://opentools.ai/news/manifest-60m-seed-harbor-hub-terminal-bench-ai-agent-evaluations-a16z-laude",
+  "title": "Manifest, the team behind Terminal-Bench and Harbor, launches with a $60 million seed led by a16z and Laude Ventures and opens Harbor Hub for AI agent evaluations",
+  "summary": "Manifest launched with a $60M seed led by a16z and Laude Ventures and made Harbor Hub generally available for managing AI agent evaluations and rollouts.",
+  "body_markdown": "##\n\n\nWhat is Harbor Hub?\n\n\nSource: Graphic: OpenTools\n\n\nHarbor Hub is Manifest's hosted layer on top of the open-source Harbor format. Manifest lists three parts:\n\n\n- A rollout server that maximizes throughput and caching to speed up experiments at the lowest cost.\n- A registry for tasks and datasets, meant to pull a company's scattered evals into one place so they are easy to share internally and externally.\n- A system of record for Harbor experiments.\n\n\n[Amplify Partners' post announcing its investment in Harbor](https://www.amplifypartners.com/blog-posts/announcing-our-investment-in-harbor) , written by Sarah Catanzaro, argues that benchmarks have become \"a core specification layer for software\" and need to be refined continuously as agents gain new capabilities. Amplify says Harbor versions individual tasks and separates changes that need trials rerun from those that only need results regraded, so teams can improve large benchmarks without rerunning all of them.\n\n\n[Sulat's hands-on test of Harbor after the Manifest launch](https://news.sulat.com/2026/12/17/manifest-harbor/) checked that feature: after tightening a grader, three saved agent runs were regraded in 13 seconds with no model calls, compared with 1 minute 16 seconds for the original run. Sulat also reports that Harbor Hub's pricing page is marked Alpha and lists a $0 Developer plan and a $200 a month Team plan, both plus usage.\n\n\nLaude Ventures says Harbor Hub gives a company one shared place to run, store and compare its tests, so the work no longer lives in one researcher's files. It adds that millions of tasks were published on Harbor Hub before the launch, and that it is the official home of the Terminal-Bench leaderboard. Because it is built on Harbor's open format, Laude says there is no lock-in.\n\n\nShaw said: \"Harbor Hub is for what comes after that. Once a company's evals define how it uses AI, those evals have to be shared, trusted, and quickly executed.\"",
+  "published_at": "2026-12-21T19:18:03.829+00:00",
+  "first_seen_at": "2026-12-22T08:01:22.452551+00:00",
+  "content_hash": "sha256:661043f30a600ec35ff630b3d252d02fd50a888f12ad58dcd2a1608df9eb08a3"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "3353089da6a743546ab59a6910a85dfddd8104d54235e988dba728b6e7039a58",
+  "company_key": "yc-supabase",
+  "company_name": "Supabase",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://supabase.com/changelog/design-system-fork-pr-vercel-preview",
+  "canonical_url": "https://supabase.com/changelog/design-system-fork-pr-vercel-preview",
+  "title": "Fork pull request triggered a design system preview build (no customer impact)",
+  "summary": "Fork pull request triggered a design system preview build (no customer impact)",
+  "body_markdown": "On December 19, 2026,[we were alerted](https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase#seven-projects-preview-builds-sent-data-to-ntfysh) that a pull request from a fork triggered a Vercel preview deployment of our design system site. Git Fork Protection was off for that Vercel project. We have since turned it on.\n\n\nThe design system site is separate from the Supabase platform. It has no access to customer projects or data.\n\n\nThe environment variables that might have been leaked were the public base path to our[Design System](https://supabase.com/design-system) and a boolean to enable[corepack](https://vercel.com/docs/builds/configure-a-build#corepack) .\n\n\n## What changed\n\n\nGit Fork Protection is now on for the design system Vercel project, like all of our other Vercel projects. Out of an abundance of caution we manually purged the Vercel cache and also disabled a script that could have errantly run in certain situations. We found no sign that any secrets leaked.\n\n\n## Who is affected\n\n\nNo customers. No customer data, projects, or credentials were involved.\n\n\n## Action required\n\n\nNone.",
+  "published_at": "2026-12-21T00:00:00+00:00",
+  "first_seen_at": "2026-12-22T07:55:15.300862+00:00",
+  "content_hash": "sha256:9161143e41405cdc64e6aa07c0912e496dbb687303f66e08f145206d45a8c393"
+}
