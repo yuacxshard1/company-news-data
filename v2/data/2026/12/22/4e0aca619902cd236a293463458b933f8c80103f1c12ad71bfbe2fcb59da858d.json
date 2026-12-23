@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4e0aca619902cd236a293463458b933f8c80103f1c12ad71bfbe2fcb59da858d",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/stripe-ai-agent-what-it-is-and-how-to-set-it-up",
+  "canonical_url": "https://www.activepieces.com/blog/stripe-ai-agent-what-it-is-and-how-to-set-it-up",
+  "title": "Stripe AI Agent: What It Is and How to Set It Up",
+  "summary": "Stripe AI agents run API commands within your API key's restrictions. Configure one using a scoped key, the agent toolkit, and test mode to get started.",
+  "body_markdown": "## Connect a Stripe agent to other apps with Activepieces\n\n\nAdd Activepieces only when the agent's task reaches beyond Stripe. It's a workflow tool that puts a human approval and other apps around the agent's draft, and a Stripe-only task doesn't need it.\n\n\n### When Stripe's toolkit alone is enough\n\n\nIf the agent only reads from Stripe, Stripe's agent toolkit or MCP server with a restricted key already covers it. Reads include looking up a customer, listing recent invoices or summarizing failed payments.\n\n\nAdding a workflow tool means one more system holding credentials and one more place for something to break. Keep the setup narrow: the restricted key limits what the agent can touch, and nothing else needs to sit between the agent and Stripe.\n\n\nThe same applies when the only write is low-risk and you're comfortable reviewing it in the Stripe Dashboard afterward. A second tool buys you nothing there.\n\n\n### Stripe agent refunds with approval in other apps\n\n\nWhen one request touches several systems and money moves partway through, the case changes.\n\n\nTake a refund: the agent drafts it, a manager has to approve it in Slack, and then Stripe issues the refund and the customer record in your CRM (the system where support and sales track each customer) gets updated.\n\n\nFor that sequence, Activepieces fits because a integration you connect once runs two ways at once.\n\n\nIt is a step in the refund workflow, and it is a tool schema on the project's MCP server, so Claude, ChatGPT, Cursor or an agent you wrote yourself can call it.\n\n\nThe agent reaches the same Stripe action the approval step guards, with no export and nothing to wire up twice. The mechanism is in packages/integrations in the open source repo, and the Integrations Framework and MCP Server docs describe it.\n\n\nAt no point does the agent hold the power to refund on its own. It hands a draft to the workflow, and the workflow does the rest only after a person clicks approve.\n\n\nThe point to take from it is that the approval sits before both writes, so a rejected draft changes nothing in either system.\n\n\nBefore building it, check the Activepieces documentation for its current Stripe actions. Also check how it exposes workflows to an agent through MCP, since both determine how much of this you can wire up without custom code.\n\n\nRun the refund action under the same restricted key you gave the agent, so the workflow gets no wider access than the agent had.",
+  "published_at": "2026-12-22T22:42:51+00:00",
+  "first_seen_at": "2026-12-23T02:39:36.421524+00:00",
+  "content_hash": "sha256:752fd65344ce02661d37f00d5f5e77faf2a37a4b55382b9be9546e9b7bb3e5e4"
+}

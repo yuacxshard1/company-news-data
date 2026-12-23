@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8bb7e798c7ebea2dae608c8dd572e5f707a8bb0ceb92ed54451b266f92017bc6",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/claude-mailchimp-integration-how-to-connect-them",
+  "canonical_url": "https://www.activepieces.com/blog/claude-mailchimp-integration-how-to-connect-them",
+  "title": "Claude Mailchimp Integration: How to Connect Them",
+  "summary": "A Claude Mailchimp integration automates personalized content generation and subscriber segmentation based on real-time engagement data.",
+  "body_markdown": "## Common questions about claude and mailchimp?\n\n\n### Is my subscriber data used to train Claude?\n\n\nAnthropic doesn't use data submitted through their commercial API to train their foundation models. Your proprietary customer segments and email lists remain private.\n\n\nWhen you send a subscriber's purchase history or name to Claude Sonnet 5.5 for personalization, that data is processed for that specific request and then discarded.\n\n\nThis **zero-retention policy** is critical for businesses in regulated industries. It prevents sensitive consumer behavior patterns from leaking into the public model's weights.\n\n\n### How do i handle HTML formatting in Claude outputs?\n\n\nTo ensure Claude produces valid code that Mailchimp can render, you must explicitly instruct the model to return \"well-formed HTML fragments.\" You should also tell it to avoid Markdown code blocks.\n\n\nBecause Mailchimp's editor can break if it encounters backticks or unclosed tags, use a system prompt that specifies a restricted set of tags. These include` <table>` ,` <a>` , and` <span>` . This prevents the AI from inventing non-standard styling that would ruin the email layout.\n\n\nYou should also include a \"minification\" step in your automation layer to strip unnecessary whitespace. This keeps the final email size small enough to avoid being clipped by Gmail.\n\n\n### Can i use Claude to clean my Mailchimp list?\n\n\nClaude can be used to categorize and filter lists by analyzing the \"human\" quality of sign-up data. This includes identifying gibberish names or temporary email patterns.\n\n\nWhile Mailchimp has basic syntax validation, a reasoning model like Claude Fable 5.2 can look at a \"Job Title\" field. It can then determine if it's a high-value lead or a bot-generated string.\n\n\nThis allows you to tag subscribers for removal before you pay for their seat in your marketing tier. This directly reduces your monthly platform overhead.",
+  "published_at": "2026-12-22T23:17:14+00:00",
+  "first_seen_at": "2026-12-17T05:33:59.931739+00:00",
+  "content_hash": "sha256:2d5025387563619e752acf24bcc458ea138bb6c28b910c36647459d4ee737432"
+}

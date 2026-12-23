@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c92f9437a1ae95b42fa673998539f8e60e87f25e84e3c94791e87feeceff1a0a",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-use-a-make-webhook-and-fix-common-failures",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-use-a-make-webhook-and-fix-common-failures",
+  "title": "How to Use a Make Webhook and Fix Common Failures",
+  "summary": "A Make webhook serves as an endpoint external apps use to trigger workflows. Set up the endpoint, review rate limits, and address configuration issues.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can a Make webhook be secured with a secret or API key?\n\n\nYes, but the address itself isn't a lock. Anyone who has the URL can send to it, so treat it like a password and keep it out of public repositories and shared screenshots.\n\n\nFor real protection, enable the webhook's IP restriction if you know where the sender sits.\n\n\nYou can also have the sender include a header or API key and check it with a filter at the start of the scenario. Requests that fail the check stop there and do no work.\n\n\n### Does a Make webhook work on the free plan?\n\n\nYou can build and test the whole setup without paying, because webhooks are available on the free plan. What you get there is limited by the plan's operation allowance and scheduling rules, which are the same ones that apply to every scenario.\n\n\nThe Free plan includes 1,000 credits a month, and each module run spends credits. Check the current plan page before relying on it for production traffic, since plan terms change.\n\n\n### How do I find out why a webhook didn't trigger my scenario?\n\n\nStart with the scenario's execution history, then the webhook's own log. If nothing appears in either, the request never reached Make, and the fault is in the sender's URL, method, or network.\n\n\nIf the request is logged but the scenario didn't run, look at whether the scenario is on, whether the data structure rejected the payload, and whether a documented limit was hit. Run \"Redetermine data structure\" once with a live sample if the fields look wrong.\n\n\n### Can one Make webhook receive several event types?\n\n\nYes. The webhook accepts whatever the sender posts, so you can send several event types to one address.\n\n\nInclude a field that names the event, then add a router after the webhook and give each route a filter on that field.\n\n\nThis keeps one URL to manage. The cost is a looser data structure, so test a sample of each event type before you trust the mapping.\n\n\n### What happens to requests that arrive while a scenario is off?\n\n\nWhile a scenario is off, requests aren't generally processed in real time. Depending on the scenario's settings, Make may queue them and run them once the scenario is switched back on.\n\n\nDon't count on this as a safety net for important events. If losing a request would hurt, have the sender retry on failure, and check the webhook queue after any pause so nothing sits unprocessed unnoticed.",
+  "published_at": "2026-12-22T21:10:11+00:00",
+  "first_seen_at": "2026-12-23T02:39:36.421524+00:00",
+  "content_hash": "sha256:ea0c5d4c35c33481293d234c0a9224c8f4bb159f65ff43d7fd32a3a9eed42fe3"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "3c1c2d19a5c4d334559aa6b7a8ca9eef256ff2b39eadde0ff138c846a6e9b05a",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+  "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+  "summary": "Discover more about what's new at AWS with Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+  "body_markdown": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain).\n\n\nWith direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower costs by up to 80% compared to building and managing your own streaming ingestion. You can send rows in JSON or Avro OCF format, and any number of producers can write to the same table at once. S3 Tables validate every row against your table schema, write your rows into Parquet format, and compact files automatically. Rows become queryable in about a minute by any Iceberg-compatible engine, including Amazon Athena, Amazon Redshift, Apache Spark, and DuckDB.\n\n\nTo see where direct streaming ingestion is available, visit the S3 Tables[documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-putrows-setting-up.html#s3-tables-putrows-considerations) . You can get started using the AWS CLI, AWS SDKs, or the S3 Tables API. For pricing details, visit the[S3 pricing page](https://aws.amazon.com/s3/pricing/) . To learn more, visit the S3 Tables[overview page](https://aws.amazon.com/s3/features/tables/) and[documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html) .",
+  "published_at": "2026-12-22T20:00:00+00:00",
+  "first_seen_at": "2026-12-23T02:38:22.906477+00:00",
+  "content_hash": "sha256:5a87112f3bb10f8b7a9182c4c37ea95ad974f42a36131200b42cf0d07bd4a0e1"
+}
