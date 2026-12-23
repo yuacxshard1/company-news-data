@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "ae62a4638f7b812347af8386490d6b50ea88b4c0dc95c6f45bf9cbf3e3b6ae01",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/recurly-webhook-how-to-set-up-and-use-it-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/recurly-webhook-how-to-set-up-and-use-it-2026-guide",
+  "title": "Recurly Webhook: How to Set Up and Use It (2026 Guide)",
+  "summary": "Recurly webhooks notify your endpoint of billing and subscription events. Set up an HTTPS receiver that handles retries and errors properly.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Does Recurly send webhooks as JSON or XML?\n\n\nBoth exist, and the format your site sends depends on how the endpoint is configured and which API version it uses. Older integrations receive XML, while newer ones can receive JSON.\n\n\nCheck the format setting in your Recurly site's webhook configuration against the current docs, and parse by what actually arrives rather than by what your code assumes.\n\n\n### Can I replay a Recurly webhook that failed?\n\n\nPartly. Recurly retries deliveries your endpoint didn't acknowledge, and its dashboard keeps a log of notifications you can inspect. Don't build recovery on that log, though.\n\n\nIf your handler missed an event, fetch the current subscription, invoice or account from the API and reconcile from there. That is the same fetch you should already be doing on every notification, so recovery needs no separate path.\n\n\n### Can I test Recurly webhooks on a local machine?\n\n\nYes, but Recurly can only reach a public URL, so a local server needs a tunnel that exposes it over HTTPS. Point a sandbox site's endpoint at the tunnel address and trigger real events there.\n\n\nKeep production and sandbox endpoints separate so test traffic never reaches live handlers. The tunnel address usually changes between sessions, so update the endpoint when it does.\n\n\n### How do I know a notification came from Recurly?\n\n\nTreat the request as unproven until you've checked it. The usual controls are HTTP basic authentication credentials set on the endpoint, an allowlist of Recurly's published source addresses, and HTTPS.\n\n\nEven with all three in place, the strongest check is the one this article recommends: take the identifier from the notification and fetch the record from the API with your own key. A forged payload then has nothing to act on.\n\n\n### Can I send Recurly webhooks to more than one endpoint?\n\n\nYes, and Recurly's webhook settings let you register more than one endpoint on a site, so this is supported. Before relying on it, confirm the current limits in the docs.\n\n\nEvery endpoint then needs its own acknowledgement, deduplication and retry handling. For most teams a single receiver that acknowledges quickly and fans work out to internal queues is simpler to run than several independent endpoints.",
+  "published_at": "2026-12-23T05:44:24+00:00",
+  "first_seen_at": "2026-12-23T05:54:43.536272+00:00",
+  "content_hash": "sha256:a6d997334100b0fd441de891279369b6b9092176fac0cabd0505780e557f732a"
+}

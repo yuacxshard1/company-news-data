@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a9bccded633ee303cb5979043bdd4777f9fb9cecdd265571a0ed5e5505f373f8",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/todoist-automation-without-extra-tools-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/todoist-automation-without-extra-tools-2026-guide",
+  "title": "Todoist Automation Without Extra Tools (2026 Guide)",
+  "summary": "Todoist automation uses built-in filters, templates and workflows to manage tasks. Consider external tools only when connecting to other apps.",
+  "body_markdown": "## Frequently asked questions\n\n\nBecause plans and limits shift, the answers below point you to the setting or feature to check rather than a fixed allowance.\n\n\nYou can automate part of your routine on the free plan. Recurring dates, templates and forwarding emails into your inbox work without paying, so a lot of routine setup is covered.\n\n\nReminders and the full filter allowance sit on paid plans, so check the current plan page before you design a setup around them.\n\n\nThere is no general trigger-and-action rule builder in Todoist, so there are **no built-in if-this-then-that rules** . The closest substitutes are recurring dates, filters that surface tasks by label or project, and templates that stamp out a set of tasks at once.\n\n\nIf a rule has to react to something in another app, that's where an outside workflow tool starts to earn its place.\n\n\n### Can AI create or sort Todoist tasks for me?\n\n\nYes, through a workflow tool that connects an AI model to Todoist's API. The model can turn a pasted email or meeting note into tasks, or read your inbox and suggest a label or project for each item.\n\n\nSomething like Claude Sonnet 5.6 handles that kind of everyday sorting well. Have it propose changes at first and apply them automatically only once you trust the results.\n\n\n### How do I stop a recurring task from rescheduling itself?\n\n\nEdit the task's date and remove the repeat, leaving a single due date, then complete it. Completing a recurring task as it stands always moves it to the next date.\n\n\nIf you only want it to stop eventually, write an end into the date, such as \"every Monday until March\".\n\n\nIf tasks keep piling up because you finish them late, use \"every!\", which counts from the day you complete the task instead of the original schedule. The next one then never lands in the past.\n\n\n### Is it safe to give a workflow tool access to my Todoist account?\n\n\nIt's reasonably safe if you treat it like any app with the keys to your task list. Connecting through Todoist's own authorization screen is better than pasting your personal API token into a tool, because you can revoke the connection later without changing anything else.\n\n\nReview the apps you have approved in Todoist's integrations settings occasionally, and remove any you no longer use.\n\n\nRemember that the tool can read and change every project it can reach, including shared ones, so connect it only to an account that holds nothing you'd mind it touching.",
+  "published_at": "2026-12-23T02:08:13+00:00",
+  "first_seen_at": "2026-12-23T05:54:43.536272+00:00",
+  "content_hash": "sha256:65d81796675049668b0af84997d6d440f675ee4aae717863a4da823b2cb822b1"
+}

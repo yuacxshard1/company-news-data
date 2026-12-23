@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9f97e36d855fcfb44e0239847e309ab8422fb60d70a679af12d89163ffb5522c",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/apache-kafka-api-producer-consumer-and-admin-apis",
+  "canonical_url": "https://www.activepieces.com/blog/apache-kafka-api-producer-consumer-and-admin-apis",
+  "title": "Apache Kafka API: Producer, Consumer and Admin APIs",
+  "summary": "Apache Kafka API is Java client libraries and binary wire protocol for brokers you operate—write consumers directly or integrate through workflow tools.",
+  "body_markdown": "## Connect Kafka to business workflows with Activepieces\n\n\nActivepieces, a workflow automation tool with an MIT-licensed core, has a Kafka integration that can produce a message to a topic or start a workflow when a message arrives on one.\n\n\nIt connects to your broker with the credentials you give it, so the ACL and authentication errors above still apply.\n\n\n### When a workflow is enough\n\n\nIf the job is moving events between Kafka and other business tools, a workflow is usually the shorter path. Examples are posting a chat alert when a topic receives a failure event, or publishing a record when a form is submitted.\n\n\nYou wire the trigger to the action on a canvas instead of writing a consumer, a producer and the deployment around them.\n\n\nThough the flow below uses Stripe and Slack rather than Kafka, it shows the shape of any such flow.\n\n\nA Stripe \"Payment Failed\" trigger feeds a Slack \"Send Message To A Channel\" action, the run details mark the first step completed, and a \"Run succeeded\" notice confirms the whole chain executed.\n\n\nA Kafka trigger or action slots into the same layout, with the broker connection stored as the authentication.\n\n\nWhat follows is that the tool is only as permitted as the principal you hand it.\n\n\nThe connection is a client of your cluster. If that principal lacks read access to a topic, or the broker's quotas throttle it, the workflow fails with the same broker-side error any other client would see.\n\n\nActivepieces doesn't run a broker, issue Kafka credentials or lift limits your operator has set, and that holds whether you self-host its MIT-licensed core or use its cloud.\n\n\n### When to use the client API directly\n\n\nGo to a Kafka client library when the work depends on behavior a workflow step does not expose to you.\n\n\nExamples are control over consumer group membership and offset commits, transactional or exactly-once producing, custom partitioning, or high-throughput processing where a per-event workflow run adds overhead you can't tune.\n\n\nCheck the integration's documentation for which Kafka settings it exposes before committing to it.\n\n\nIf a setting your design needs is missing, the client API is the only place you can set it. In both cases, the cluster's operator decides which keys exist and which limits apply.",
+  "published_at": "2026-12-23T01:31:25+00:00",
+  "first_seen_at": "2026-12-23T05:54:43.536272+00:00",
+  "content_hash": "sha256:aee572a3a6a046b99026afa4a9903dca2f569269663565e6e3417ebea6b22fcc"
+}

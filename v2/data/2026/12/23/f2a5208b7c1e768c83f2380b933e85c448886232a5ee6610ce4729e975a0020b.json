@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f2a5208b7c1e768c83f2380b933e85c448886232a5ee6610ce4729e975a0020b",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/bluesky-automation-tools-and-setup-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/bluesky-automation-tools-and-setup-2026-guide",
+  "title": "Bluesky Automation: Tools and Setup (2026 Guide)",
+  "summary": "Bluesky automation connects your app password to AT Protocol, letting you schedule posts from cron or Activepieces. Decide which scheduler fits your needs.",
+  "body_markdown": "## Six steps for post automation\n\n\nTo automate a Bluesky post, work through six steps: create an app password, log in with the official SDK, send a post record, enrich it, schedule the run, and verify the result.\n\n\nEach step uses the official AT Protocol API, so nothing in the chain needs a hosted middleman.\n\n\nFirst, open Settings in the Bluesky app and find the app passwords page under the privacy and security options. Create one named for the job, such as the scheduler's hostname.\n\n\nBecause it's separate from your main password, you can revoke it alone if it leaks, and the account stays yours.\n\n\n### Install the Bluesky SDK and log in\n\n\nUse the SDK rather than hand-rolled HTTP, since it handles session refresh for you. The docs at docs.bsky.app describe the protocol and link the official SDKs; the TypeScript package is` @atproto/api` , and a Python` atproto` package also exists.\n\n\nLogging in calls` com.atproto.server.createSession` with your handle and the app password. **Read the password from your secret manager at runtime, so it never sits in a config file or repository.**\n\n\nTo post, write a record of type` app.bsky.feed.post` with` text` and a` createdAt` timestamp in ISO 8601 format. The SDK's post helper writes it through` com.atproto.repo.createRecord` . A bare text post is a complete, working automation, so test it before adding anything else.\n\n\n### Add links, mentions and images to posts\n\n\nDon't expect links and mentions to be parsed from the text. You attach` facets` , each marking a byte range of the text as a link or a mention. Ranges count UTF-8 bytes, not characters, so emoji will shift offsets if you count wrongly.\n\n\nFor a mention, resolve the handle to a DID with` com.atproto.identity.resolveHandle` .\n\n\nFor images, upload each file with` com.atproto.repo.uploadBlob` , then reference the returned blob in an image embed along with alt text. The SDK's rich text helper detects facets for you, which spares you the byte arithmetic.\n\n\nPut the script under cron on a machine you control, or in a workflow tool you host yourself. Either way the trigger lives in your infrastructure, and the app password is fetched from the secret manager at each run.\n\n\nKeep the script idempotent, so a retry can't double-post.\n\n\nOnce the post is created,` createRecord` returns the new record's URI and CID. Log both and fetch the post once to confirm it exists. When a run fails silently, that log is how you'll find out.",
+  "published_at": "2026-12-23T04:41:28+00:00",
+  "first_seen_at": "2026-12-23T05:54:43.536272+00:00",
+  "content_hash": "sha256:30cf4753815fc85f55a8f04cce18f0fa580c3155b150db56b2b89e612112fd8f"
+}

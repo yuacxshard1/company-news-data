@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "143c5fdc9cc817eaa678595a3a971c352cb0584dd40448993e44baf4ec7d2ef8",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/twitter-webhook-how-to-set-up-with-the-x-api-2026",
+  "canonical_url": "https://www.activepieces.com/blog/twitter-webhook-how-to-set-up-with-the-x-api-2026",
+  "title": "Twitter Webhook: How to Set Up With the X API (2026)",
+  "summary": "Twitter webhooks receive notifications from your subscribed X accounts. Prerequisites and configuration steps show how to route POST requests to your code.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Is the Twitter webhook API free in 2026?\n\n\nNot as a rule. **Webhook delivery has historically sat behind paid access** , and X has been moving from fixed tiers toward pay-per-use billing. So the question is less \"which tier\" and more \"does my account have credit and access to this endpoint\".\n\n\nCheck what your developer console lists for your app before building, because a free-looking project that can't register a webhook fails at registration, not in your code.\n\n\n### Can I receive webhooks for other people's tweets?\n\n\nNo. The webhook delivers events for accounts that have authorized your app and been subscribed, so you see activity on those accounts and nothing else.\n\n\nTo watch public tweets from accounts that never signed up with you, you need a different mechanism, which is the next question.\n\n\n### Why did my Twitter webhook stop working?\n\n\nUsually one of three causes: your endpoint began failing the CRC check, its public URL changed, or the subscription was removed or the user's token was revoked. The fourth is that your account lost access to the endpoint.\n\n\nStart by confirming the URL still answers the CRC request, then re-trigger validation, then list your subscriptions. Don't assume X will redeliver what you missed. Treat retries as unreliable, and reconcile from the API after an outage.\n\n\n### Do I still need webhooks if I use filtered stream?\n\n\nOnly if you want events for authorized accounts pushed to you. Filtered stream is a connection you open and keep open, matching public tweets against rules you set. A webhook is X calling your endpoint when something happens on a subscribed account.\n\n\nFor monitoring a topic or strangers, use stream; for reacting to your own users, use the webhook. Many setups use both.\n\n\n### Does the webhook work for DMs?\n\n\nYes, for subscribed users. Direct message events arrive through the same webhook, provided your app has permission to read messages and the user granted it when authorizing.\n\n\nIf DMs are missing while other events arrive, the usual culprit is app permissions set too narrowly, so re-authorize the user after changing them.\n\n\nA few smaller points. Older` twitter.com` hostnames and the newer` x.com` ones both appear in documentation and tooling, so use whichever the current docs show and keep it consistent.\n\n\nA localhost tunnel works for development as long as it exposes public HTTPS, but a new tunnel address means re-registering the webhook.",
+  "published_at": "2026-12-23T02:52:36+00:00",
+  "first_seen_at": "2026-12-23T05:54:43.536272+00:00",
+  "content_hash": "sha256:b0474f054f518c8701d5a0d7c84845596604ec611cca189f1dac3575e5de582c"
+}

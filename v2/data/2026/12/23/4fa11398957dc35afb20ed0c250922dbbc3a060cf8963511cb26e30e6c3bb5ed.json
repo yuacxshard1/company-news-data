@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4fa11398957dc35afb20ed0c250922dbbc3a060cf8963511cb26e30e6c3bb5ed",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-set-up-a-jotform-webhook-and-test-the-payload",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-set-up-a-jotform-webhook-and-test-the-payload",
+  "title": "How to Set Up a Jotform Webhook and Test the Payload",
+  "summary": "A Jotform webhook connects form responses to external services and tools. The setup needs just your receiving URL and a few clicks in settings.",
+  "body_markdown": "## Frequently asked questions\n\n\nYou can use the Jotform webhook on the free plan. Jotform's documentation doesn't describe the webhook setting as paid-only.\n\n\nThe free plan's monthly submission cap still applies, so once you hit it, new submissions stop and no webhook fires. Testing heavily against a free account can use up the allowance you need for real traffic.\n\n\nCheck your own account's current limits before relying on this.\n\n\nYou can send a Jotform webhook to more than one URL. Under Settings > Integrations you can add webhook URLs one after another, and each submission is sent to every address listed.\n\n\nThat lets you keep a capture URL beside your real receiver during testing. Remove the capture URL before launch, because it will otherwise keep receiving every submission, including any personal data your visitors enter.\n\n\n### Can I make Jotform send JSON instead of form data?\n\n\nNot as a setting that we found. Jotform posts the submission as form fields, and one of those fields,` rawRequest` , holds the answers as a JSON string. Your receiver therefore has to read the form body first, then parse that one field.\n\n\nIf the system downstream insists on a pure JSON body, put a small relay between the two that does this unwrapping and forwards the result.\n\n\n### How do I test a Jotform webhook without a live server?\n\n\nPaste a capture URL from a request-inspection service into the webhook field, submit the form once, and read what arrived. You see the exact field names and the shape of` rawRequest` without writing any receiver code.\n\n\nBuild your handler from that real sample rather than from guesses. Submit again after any change to the form's fields, since renamed or added questions change the payload.\n\n\n### Does Jotform retry a failed webhook?\n\n\nTreat a failed delivery as lost until you have evidence otherwise, because the documentation is silent on retries. A third party reports that Jotform gives up on slow receivers after a short timeout, though Jotform doesn't confirm this.\n\n\nIn practice, have your receiver acknowledge the request immediately and do heavy work afterwards. Keep a way to re-pull missed submissions from the form's own submissions list, so one dropped delivery doesn't leave a permanent gap.",
+  "published_at": "2026-12-23T03:55:50+00:00",
+  "first_seen_at": "2026-12-23T05:54:43.536272+00:00",
+  "content_hash": "sha256:7f28ea42c24585e9a104f48fb25b0d8ba2ff5abb135a8ad0fdfbecdc7626754e"
+}

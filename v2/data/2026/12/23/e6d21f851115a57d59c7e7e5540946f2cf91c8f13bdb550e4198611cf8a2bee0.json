@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e6d21f851115a57d59c7e7e5540946f2cf91c8f13bdb550e4198611cf8a2bee0",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/webflow-webhook-how-to-set-up-and-use-one-2026",
+  "canonical_url": "https://www.activepieces.com/blog/webflow-webhook-how-to-set-up-and-use-one-2026",
+  "title": "Webflow Webhook: How to Set Up and Use One (2026)",
+  "summary": "Webflow webhooks send HTTP requests to your URL when site events occur. Set them up, understand rate limits, and troubleshoot configuration problems.",
+  "body_markdown": "## Frequently asked questions\n\n\nCan I use a Webflow webhook on a free site plan?\n\n\nConfirm it on the current plan page before building, because plan eligibility is set by Webflow.\n\n\nWebhooks belong to a site, and the docs tie features to site plans. A receiver that works in testing can still fail to go live if the plan doesn't cover it (Webflow docs, checked December 2026).\n\n\n### Does a Webflow webhook fire on CMS changes made through the API?\n\n\nYes in practice, but test it rather than assume it. The collection item events describe a change to the item, not who made it, so an API write should arrive like an editor's change.\n\n\nCreate a draft item through the API and watch your receiver log. That also shows whether your code can tell its own writes from a person's, which avoids loops (Webflow docs, checked December 2026).\n\n\nHow do I replay a missed Webflow webhook?\n\n\nNo button resends a past event; the docs describe automatic retries when your endpoint fails.\n\n\nAfter an outage, treat the webhook as a hint and reconcile: list the affected items or submissions through the v2 API and process anything you haven't stored. Your stored event identifiers make that safe to repeat (Webflow docs, checked December 2026).\n\n\nCan one Webflow webhook send to several URLs?\n\n\nNo, each webhook registration carries one destination URL. To reach several systems, register one webhook per trigger type and point it at a receiver that forwards the event onward.\n\n\nThe forwarding route keeps signature checks in one place. Remove unused registrations afterwards so old endpoints stop receiving traffic (Webflow docs, checked December 2026).\n\n\n### Why does my Webflow form webhook send no data?\n\n\nUsually the receiver, not Webflow. Check that the webhook was created through the route that matches your setup, since v1 and v2 payloads differ.\n\n\nThen check that your endpoint returns a success response and parses the body in the format Webflow sends. Submit a real form on the published site, because test events can carry sample content (Webflow docs, checked December 2026).",
+  "published_at": "2026-12-23T01:30:07+00:00",
+  "first_seen_at": "2026-12-23T05:54:43.536272+00:00",
+  "content_hash": "sha256:3f2fe2ad975b572e3819a80a685dc4a1685380e7ffb69df929dbbf455ec63945"
+}

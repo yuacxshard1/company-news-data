@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9265c53f3c152144c8d5000c2bf6427e69f583cc5a03726982af6fa030c614df",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/rss-webhook-send-new-feed-items-to-a-url-2026",
+  "canonical_url": "https://www.activepieces.com/blog/rss-webhook-send-new-feed-items-to-a-url-2026",
+  "title": "RSS Webhook: Send New Feed Items to a URL (2026)",
+  "summary": "An RSS webhook checks an RSS feed on a schedule and sends new items to your URL automatically. You'll know the fastest method to set one up.",
+  "body_markdown": "## Frequently asked questions\n\n\nAfter cleaning the markup, several follow-up questions remain, and the answers below cover the ones the body leaves short.\n\n\n### Does RSS support webhooks natively?\n\n\nNo. RSS is a file format that a publisher serves over HTTP, and the publisher never contacts anyone when it changes.\n\n\nAnything sold as an \"RSS webhook\" is a poller that fetches the feed on a schedule, compares it with what it's already seen, and posts new items to your URL.\n\n\nBecause of that, the poller's interval sets your latency, not the publisher.\n\n\n### Can I get real-time delivery instead of polling?\n\n\nOnly when the publisher supports WebSub, a protocol in which the feed names a hub and the hub pushes updates to a callback address you register. **Most feeds don't advertise a hub** , so WebSub supplements polling and rarely replaces it.\n\n\nYou also take on running a public callback endpoint and renewing your subscription before it lapses. Keep a polling fallback for every feed you depend on.\n\n\n### How do I verify the webhook came from my workflow?\n\n\nUse a shared secret. If your poller can sign the request body with an HMAC (a hash computed from the body and the secret), recompute it on receipt and reject any request that doesn't match.\n\n\nIf it can't, send the secret in a custom header or an unguessable path segment and check it before doing any work.\n\n\nEither way, treat the item's guid as your deduplication key, so a replayed request doesn't trigger the same action twice.\n\n\n### Can I send each item to Slack or Discord instead of a raw URL?\n\n\nYes, but not by pointing the poller's raw payload at their webhook URLs. Slack's incoming webhooks expect a JSON body with a text field, and Discord's expect a content field.\n\n\nNeither field exists in a generic feed payload, so the message arrives empty or is rejected. Map the title, link and cleaned summary into that shape in a transform step, or use a poller with a chat destination built in.\n\n\n### Is there a free way to send RSS items to a webhook?\n\n\nYes. The cheapest route is a scheduled script on a free runner, such as a GitHub Actions workflow that runs on a cron schedule. It fetches the feed, remembers the last guid it saw, and posts anything newer.\n\n\nFree tiers of hosted pollers also exist. Their limits usually fall on how often a feed is checked and how many feeds you can add, so read those terms before you build on one. A slower check on a free plan means later alerts.",
+  "published_at": "2026-12-23T05:47:10+00:00",
+  "first_seen_at": "2026-12-23T05:54:43.536272+00:00",
+  "content_hash": "sha256:84c21bce112aaa15c84b92db05d735f02d163d765ec7fd6d94084c81e50143cc"
+}
