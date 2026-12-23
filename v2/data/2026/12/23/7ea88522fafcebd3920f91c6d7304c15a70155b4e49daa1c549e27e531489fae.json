@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "7ea88522fafcebd3920f91c6d7304c15a70155b4e49daa1c549e27e531489fae",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/cloudflare-clef-2-pricing-and-benchmarks-2026",
+  "canonical_url": "https://www.activepieces.com/blog/cloudflare-clef-2-pricing-and-benchmarks-2026",
+  "title": "Cloudflare Clef-2: Pricing and Benchmarks (2026)",
+  "summary": "Cloudflare Clef-2 enables routing and approval decisions within a single workflow execution, eliminating callbacks.",
+  "body_markdown": "## Frequently asked questions\n\n\nIs Clef-2 free to use commercially? Not confirmed. Cloudflare hasn't published commercial-use license terms for Clef-2 on any maker page reviewed for this article.\n\n\n\"Open\" doesn't by itself settle that question, so read the license text before putting the model into a workflow that serves paying clients.\n\n\nCan I run Clef-2 on my own servers? Not confirmed. The maker describes Clef-2 as open, but no page we reviewed states the download location for the weights or the hardware needed to host them.\n\n\nUntil Cloudflare documents both, treat self-hosting as unplanned and don't size servers for it.\n\n\nDoes Clef-2 replace the LLM in my workflow? **No, only part of it** . Clef-2 is a decision model, so the most it can take over is the routing and approval steps. Steps that draft, summarize or rewrite text stay with your current model.\n\n\nThe test worth running is whether Clef-2 makes those decision steps cheaper or faster, not whether it removes the LLM.\n\n\nHow do I call Clef-2 from a no-code workflow? Not published. We found no maker page naming a connector, an endpoint or a request format for Clef-2.\n\n\nAny no-code tool that can send a web request could call it once Cloudflare documents an endpoint, but until then there's nothing to wire up.",
+  "published_at": "2026-12-23T11:06:31+00:00",
+  "first_seen_at": "2026-12-23T12:15:36.607754+00:00",
+  "content_hash": "sha256:b0806f9178d68aaf6a32b3daded38f534f64a77c4e79f943ebf460a82e29da02"
+}

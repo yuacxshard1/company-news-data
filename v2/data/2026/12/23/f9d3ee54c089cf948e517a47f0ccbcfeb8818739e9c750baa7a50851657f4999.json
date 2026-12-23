@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f9d3ee54c089cf948e517a47f0ccbcfeb8818739e9c750baa7a50851657f4999",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/cohere-transcribe-2-open-weight-speech-recognition",
+  "canonical_url": "https://www.activepieces.com/blog/cohere-transcribe-2-open-weight-speech-recognition",
+  "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+  "summary": "Cohere Transcribe 2 is now available. See what changed in the speech model and how it affects your automations.",
+  "body_markdown": "## What figures show about cost and speed\n\n\nAt **4310 RTFx on one H100** , Transcribe 2 is the fastest open model in the chart, while Cohere states no comparable price.\n\n\nRTFx counts seconds of audio transcribed per second of compute, so 4310 means an hour of audio in under a second on that hardware.\n\n\nAccording to[Daily.dev](https://daily.dev/posts/cohere-transcribe-2-tops-open-english-asr-by-a-hair-so-test-it-on-your-own-audio-bbjnb9vxg) , Parakeet v3 reaches 3332 RTFx, so Transcribe 2 is **about 29% faster than its closest rival** . Granite 4.1 NAR manages 1820, so a batch job on it takes more than twice as long.\n\n\nGranite 4.1 2B manages 231, roughly 19 times slower than Transcribe 2, which makes it a poor fit for backlog processing. These are published numbers, not a side-by-side run by us, and the chart covers open models only, so it says nothing about hosted APIs.\n\n\nSpeed only matters if the text is right, so accuracy deserves the same scrutiny. The standard measure is word error rate, or WER: the share of words a transcript gets wrong compared with a human-checked version, counting words that were swapped, dropped or invented.\n\n\nA lower WER means fewer corrections downstream, and a gap of a fraction of a percentage point is small.\n\n\nOn that measure, the Hugging Face model card puts Transcribe 2 at the top of the open-weight speech recognition models on the Open ASR Leaderboard.\n\n\nThe lead is narrow, and the Daily.dev headline says as much: it **tops the field \"by a hair\"** . I won't repeat scores here that I haven't verified, and a lead that thin could vanish on a different benchmark.\n\n\nThat makes accuracy on your own audio the real test. Accents, phone-line noise, crosstalk and industry jargon all shift WER, and a published ranking on clean English says little about them.\n\n\nScore the current step and Transcribe 2 on the same set of your own recordings before you let speed or ranking decide anything.\n\n\nFor the hosted options, the table below shows what is and isn't stated. Speed gaps mean no comparable figure exists. Read it as a reminder that only the prices can be compared, and Transcribe 2 has none.\n\n\nOption Price/hour Speed figure Date checked\n\n\nCohere Transcribe 2 not stated 4310 RTFx not stated\n\n\nOpenAI Whisper API $0.36 not stated not stated\n\n\nGroq whisper-large-v3-turbo $0.040 not stated not stated\n\n\nOrchard lowest tier $0.025 not stated not stated\n\n\nWhisper's price is nine times Groq's and about fourteen times Orchard's, so your own recordings decide whether Transcribe 2 earns a swap.",
+  "published_at": "2026-12-23T11:41:38+00:00",
+  "first_seen_at": "2026-12-23T12:15:36.607754+00:00",
+  "content_hash": "sha256:0cc02889f6c3a8661341bd1f6bf3386675687a2ba6a17cd620b1f42ce178cb4a"
+}
