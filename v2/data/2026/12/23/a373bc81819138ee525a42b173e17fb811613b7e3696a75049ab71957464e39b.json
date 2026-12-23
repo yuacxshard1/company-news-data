@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "a373bc81819138ee525a42b173e17fb811613b7e3696a75049ab71957464e39b",
+  "company_key": "apple",
+  "company_name": "Apple",
+  "category_key": "technology-3169ce6442acdc81",
+  "category_name": "Technology",
+  "source_kind": "html",
+  "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+  "canonical_url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+  "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+  "summary": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream…",
+  "body_markdown": "[View publication](https://arxiv.org/abs/2609.00638)\n\n\nRetrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for query-side augmentation, while final matching is still delegated to a downstream retriever. We introduce CoGR, a retrieval framework that instead trains LLMs to directly construct retrieval representations on both query and item sides. Each generator produces a compact set of keywords, which are matched directly through an inverted index, preserving compatibility with existing keyword-based retrieval infrastructure. CoGR uses a two-stage training pipeline. Supervised fine-tuning first establishes an aligned keyword space, after which co-evolving reinforcement learning alternately optimizes the query- and item-side generators with GRPO against the opposite side’s frozen index. Both sides optimize the same query-to-item retrieval F1 objective: the query side receives retrieval F1 directly, while the item side receives a counterfactual marginal reward measuring the change in query-side F1 caused by its generated keywords. Across 10 representative sparse, dense, and generative baselines, CoGR achieves the best performance on both an internal APP Marketplace dataset and the public WANDS benchmark, improving F1 over the strongest baseline by 10.9% and 36.1%, respectively. Further analysis shows stable co-evolution and increasingly aligned query–item keyword spaces over training.\n\n\n- † University of North Carolina at Chapel Hill\n- ** Work done while at Apple",
+  "published_at": null,
+  "first_seen_at": "2026-12-23T03:43:32.318768+00:00",
+  "content_hash": "sha256:05b5428acc29d90c248a18d4a1ddce4f5a297ff8b0a86d005075b7b7795f310f"
+}
