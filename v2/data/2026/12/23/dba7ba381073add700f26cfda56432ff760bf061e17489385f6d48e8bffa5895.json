@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "dba7ba381073add700f26cfda56432ff760bf061e17489385f6d48e8bffa5895",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/sendgrid-webhook-setup-failing-fix-the-receiver-first",
+  "canonical_url": "https://www.activepieces.com/blog/sendgrid-webhook-setup-failing-fix-the-receiver-first",
+  "title": "SendGrid Webhook Setup Failing? Fix the Receiver First",
+  "summary": "SendGrid webhooks let you receive email event notifications at a custom endpoint and choose between event or inbound parse triggers for your app.",
+  "body_markdown": "## Frequently asked questions\n\n\nOnce the receiver acknowledges fast, verifies signatures and dedupes, a few practical questions remain. The answers below stick to what we can state without checking your account.\n\n\n### Is the SendGrid Event Webhook free?\n\n\nYou're not buying it on its own, because the webhook is a feature of your SendGrid account, not a separate product. What you pay for is your sending plan, and the endpoint that receives the events, which is your own hosting or automation cost.\n\n\nCheck your current plan page for the terms that apply to you rather than relying on a third-party summary.\n\n\n### Can I have more than one webhook URL?\n\n\nTreat the Event Webhook and Inbound Parse as two separate webhooks, each with its own configuration, and give each its own URL. They carry different payloads, and one handler guessing which it received is a verification and dedupe problem waiting to happen.\n\n\nFor the Event Webhook, we haven't confirmed in this trace that a single account can fan out to several URLs, so check your account settings.\n\n\nIf you need several consumers, the safer design is one receiver that acknowledges and then passes events on to the others.\n\n\n### How do I resend events I missed?\n\n\nDon't plan on SendGrid replaying them for you. We haven't confirmed a replay feature for this webhook, so assume missed events are your gap to fill.\n\n\nBecause your receiver already dedupes, you can safely backfill from another source, such as the Email Activity data in your dashboard, without double-counting. If a platform in your flow says it retries, confirm that in the run trace before relying on it.\n\n\n### Does SendGrid webhook work with localhost?\n\n\nNot directly, because SendGrid's servers need a public HTTPS address to post to, and localhost is only reachable from your own machine.\n\n\nPut a tunnelling tool in front of your local server to give it a temporary public URL, then point the webhook there. That tests your acknowledgement and signature checks against real requests, but swap in a permanent URL before you trust it with live traffic.",
+  "published_at": "2026-12-23T06:50:36+00:00",
+  "first_seen_at": "2026-12-23T09:07:23.571549+00:00",
+  "content_hash": "sha256:50827f5be461616c1feb8ccfa9df7bbd3efa0033b90010298af3970e867540ba"
+}
