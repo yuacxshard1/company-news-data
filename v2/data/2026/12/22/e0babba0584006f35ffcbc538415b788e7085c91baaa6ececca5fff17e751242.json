@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e0babba0584006f35ffcbc538415b788e7085c91baaa6ececca5fff17e751242",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/grok-api-key-how-to-get-one-plus-rate-limits-2026",
+  "canonical_url": "https://www.activepieces.com/blog/grok-api-key-how-to-get-one-plus-rate-limits-2026",
+  "title": "Grok API Key: How to Get One, Plus Rate Limits (2026)",
+  "summary": "A Grok API key is a secret token for using Grok with workflow tools and APIs. Get the process for creating yours and making your first request.",
+  "body_markdown": "## Creating your Grok API key\n\n\nThe console steps follow docs.x.ai as of 2026-12-22, so if a menu has moved since, trust the console over this page.\n\n\nSign in to the xAI console with an xAI or X account, then open the billing area and add credits before anything else.\n\n\nThe API typically refuses requests from an account with no credit, so a key created first can look broken when the real problem is an empty balance.\n\n\nWhile you're on the billing page, look at the limits and prices shown for your account. They differ by tier, and only the console states yours. Note them now, because later stages build retry and budget logic around them.\n\n\n### Generate the key and set restrictions\n\n\nOpen the API Keys page and create a new key. Name it for where it will run, such as the service or environment, so you can revoke the right one later.\n\n\n**Copy the full key straight into your secrets store the moment the console reveals it, because it is shown once, at creation, and once you close that dialog the console can't show the value again and you'll have to generate a replacement.**\n\n\nIf your console offers restrictions on a key, such as limiting which models or endpoints it can call, set them now. A narrower key does less damage if it leaks.\n\n\nWhen an automation tool consumes this key, it takes it as a stored connection.\n\n\nActivepieces, whose MIT-licensed core ships **753 integrations in its open source monorepo** , keeps keys like this one as connections, and its self-hosted and enterprise cloud editions can route those secrets to your own secret manager, requiring you to manage credentials across all those services, by which point any compromise in your secret manager cascades across every integration.\n\n\nTake this from that: the key lives in the connecting tool's credential store, not in the connector's code or settings text.\n\n\n### Store the key outside your code\n\n\nPut the key in an environment variable or a dedicated secrets manager, and read it at runtime. Never paste it into source files, notebooks, or front-end code, where it ends up in version control and in anyone's browser tools.\n\n\nUse one key per environment, so you can rotate or revoke development and production independently.\n\n\nIf a key does reach a repository, revoke it in the console immediately rather than deleting the commit. The old value remains in history.",
+  "published_at": "2026-12-22T18:31:48+00:00",
+  "first_seen_at": "2026-12-22T23:23:52.970092+00:00",
+  "content_hash": "sha256:48afdc187bdf2c492c97a3a79c34bab68d5da189008367e0fb9710fdd85064cd"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "c866d1c587ac7d599da0fea20e3846bd3bb5d5cfd378369250dbc68068d5f9dd",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/openai-api-key-how-to-get-one-and-set-spend-limits",
+  "canonical_url": "https://www.activepieces.com/blog/openai-api-key-how-to-get-one-and-set-spend-limits",
+  "title": "OpenAI API Key: How to Get One and Set Spend Limits",
+  "summary": "OpenAI API key creation requires account setup and billing. Anyone with your key can spend your money, so keep your credentials secure.",
+  "body_markdown": "## Use your OpenAI API key in a workflow with Activepieces\n\n\nTo call OpenAI from a business event, such as summarizing each incoming support email, without writing code, you can use Activepieces, a no-code workflow builder. It shows you what each run did.\n\n\nThat matters here because a spend cap only protects you if you can see what the workflow is sending, and a run log is where you see it.\n\n\nBecause OpenAI still bills the usage to your account, the limits you set there stay the ones that count.[Developers](https://developers.openai.com/api/docs/pricing) embedding a model in their own application will usually reach for the OpenAI SDK instead.\n\n\n### Add the OpenAI connection\n\n\nAdd the OpenAI step to a flow, and when it asks for a connection, paste your API key into the connection field and save it.\n\n\nThe key is stored once as a named connection, so later steps reuse it and you never paste it into a prompt or a text field.\n\n\nUse a key created for this workflow alone. If it leaks or the workflow misbehaves, you can revoke that one key without breaking anything else that calls OpenAI.\n\n\nThen pick a model and write the prompt. Choose a cheaper model for routine work like summaries, since the flow will run every time its trigger fires, whether or not you're watching.\n\n\nKeep the prompt narrow and tell the model exactly what to return, because a vague instruction produces long, variable output, and long output is what costs money.\n\n\n### Test a prompt step and set error handling\n\n\nWhen you run the flow below with the test button, you see that a flow can look finished on the canvas and still fail. It uses a Google Calendar event as its trigger and sends a Gmail message as its action.\n\n\nThe failed run at the bottom, with its Edit Run button, is where you find out why.\n\n\nOn the left, the Run Details panel lists each step with its timing and the exact input and output it handled.\n\n\nCheck there that the data reaching your OpenAI step is what you expected, and that what came back is what you expected to send on.\n\n\nNext, decide what happens when a step fails. Each step has its own error handling, so you can choose whether one failed call stops the whole run or lets the flow continue.\n\n\nStopping is the safer default for a step that sends email or writes to a record. A model call that returns nothing shouldn't quietly produce a blank message to a customer.",
+  "published_at": "2026-12-22T17:59:36+00:00",
+  "first_seen_at": "2026-12-22T23:23:52.970092+00:00",
+  "content_hash": "sha256:47cd7b359074fb65da5f093127b9d838760e083d48eda604a0f62cc692b7665a"
+}
