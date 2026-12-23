@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "d3cb9d854c567a7271854f16938f0d2e2568af1856b53708cc371b853e3e5ba0",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/freshdesk-ai-agent-setup-pricing-and-limits-2026",
+  "canonical_url": "https://www.activepieces.com/blog/freshdesk-ai-agent-setup-pricing-and-limits-2026",
+  "title": "Freshdesk AI Agent: Setup, Pricing and Limits (2026)",
+  "summary": "Freshdesk AI agent answers customer questions from your content and routes complex issues to staff. Set it up and understand its capabilities and fixes.",
+  "body_markdown": "## Frequently asked questions\n\n\nBecause an extra tool adds maintenance, the questions below are the ones that usually send people back to plan pages and permissions rather than to the AI. Where I couldn't confirm an answer against a vendor page, it's marked unverified.\n\n\nIs the Freshdesk AI agent free? Unverified. Freddy AI Agent is billed against a session allowance tied to your plan, so a free tier wouldn't remove the allowance question.\n\n\nCheck the Freshworks pricing page for your plan before you build anything, because the plan decides whether you can build it at all.\n\n\n### Can the Freshdesk AI agent take actions like refunds or order lookups?\n\n\nIt can be connected to outside systems, according to Freshworks' documentation, but treat the exact scope as unverified until you read the current docs for your plan.\n\n\n### Permissions limit what the agent can do\n\n\nIn practice the limit is permissions. The agent can only do what the account it connects through is allowed to do, so a lookup that fails in testing usually points to a restricted API credential, not a weak AI.\n\n\nRefunds deserve the strictest access and a human handoff.\n\n\n### Languages other than English\n\n\nDoes the Freshdesk AI agent work in languages other than English? Unverified. Freshworks publishes a list of supported languages, and that list is the authority. Even for a listed language, your knowledge sources need to exist in it.\n\n\nAn agent answering from English-only articles will give uneven results to customers writing in another language, so test with real messages in each language you serve.\n\n\n### How long training takes\n\n\nHow long does it take to train the Freshdesk AI agent? Freshworks doesn't give a figure I can confirm, so I won't give one.\n\n\nThe agent reads your knowledge sources rather than learning from scratch, which means the time goes into cleaning those sources: removing outdated articles, merging duplicates and fixing contradictions. A tidy help centre is ready sooner than a large messy one.\n\n\n### Turning the agent off for some customers or hours\n\n\nCan I turn off the Freshdesk AI agent for certain customers or hours? Unverified. Freshdesk documents handoff to human agents and channel-level settings, but I couldn't confirm per-customer or scheduled switching.\n\n\nIf you need either, check the current documentation or ask Freshworks support before you promise it internally.",
+  "published_at": "2026-12-23T17:57:09+00:00",
+  "first_seen_at": "2026-12-23T18:40:06.135013+00:00",
+  "content_hash": "sha256:9a8c7391aa5b71ab5b5b8b30b2f3342041f79e6b0c6d49b827e1fd55123254c1"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "3a0220a620837af92904f871b159a78a9a9255de3d7120b8cdadd62b45a5e857",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-use-the-gitlab-ai-agent-in-2026-setup-guide",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-use-the-gitlab-ai-agent-in-2026-setup-guide",
+  "title": "How to Use the GitLab AI Agent in 2026 (Setup Guide)",
+  "summary": "GitLab AI agent reads your project and autonomously acts on tasks you assign. It performs concrete actions, unlike Duo Chat which only answers questions.",
+  "body_markdown": "## Frequently asked questions\n\n\nThe table can't answer four things: what the agent costs, whether it can merge on its own, whether it runs on your own server, and how its output reaches the rest of your tooling.\n\n\n### Is the GitLab AI agent free to use?\n\n\nNot by default. Access depends on the tier and add-on you checked in the first gate, so a project on a plan without the add-on will fail that gate however well the rest is configured.\n\n\nPricing changes, so read your plan's current terms before rolling it out to a team. If the agent is missing from your menus, treat it as an entitlement problem before you treat it as a bug.\n\n\n### Can the GitLab AI agent merge code without review?\n\n\nIt can propose changes, but merging is governed by the same rules as for any other contributor. Branch protection, required approvals and the permissions you checked in the third gate all still apply.\n\n\nIf you want a human to see every change, keep approval rules switched on and give the agent the lowest role that lets it do its work.\n\n\nLoosening those rules to make an error disappear is the one fix to avoid, because it removes the review you wanted.\n\n\n### Does the GitLab AI agent work on Self-Managed?\n\n\nYes, on instances whose version and licence support it. Self-Managed adds a version check to the first gate: an instance that is behind may lack the feature settings entirely.\n\n\nThe settings that do exist are controlled by an administrator rather than by you. That's why the table's date column matters here.\n\n\nIf a fix was last checked against a newer release than yours, test it before you trust it.\n\n\n### How do I send GitLab agent results to Slack or another tool?\n\n\n**Use a GitLab webhook to push events out** , and let a receiving step deliver them.\n\n\nThe flow below shows the shape: the project sends a webhook, an optional automation step receives it, and that step fans the event out to a Slack channel and an issue tracker.\n\n\nThe agent itself is unchanged, so you're adding a listener, not reconfiguring anything you set up in the three gates.\n\n\nThe automation box is optional. If you only need a notification, a built-in GitLab integration for Slack may be enough. Add the middle step when you want one event to reach several places or to be reshaped on the way.\n\n\nActivepieces takes the GitLab webhook and routes it onward, and its 753 integrations are each a folder under packages/integrations/community in its MIT-licensed GitHub repository, so the Slack or tracker connector you need is listed by name in that directory before you build anything.",
+  "published_at": "2026-12-23T17:46:25+00:00",
+  "first_seen_at": "2026-12-23T18:40:06.135013+00:00",
+  "content_hash": "sha256:bf7c4e3f9d4dfcb3d5c3680596d2c9f00cb11985592122a2416e9e3adfb7ebc5"
+}
