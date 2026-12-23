@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "836824ab8ab829a962472b32708d46aace85cbca1aa50b1702957722159a091c",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/monday-ai-agent-how-to-set-up-and-use-it-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/monday-ai-agent-how-to-set-up-and-use-it-2026-guide",
+  "title": "monday AI Agent: How to Set Up and Use It (2026 Guide)",
+  "summary": "Set up a monday ai agent in monday's agent builder with instructions for one board. You'll create a single-purpose worker for repeating tasks.",
+  "body_markdown": "## What Activepieces does about this\n\n\nEverything above is about keeping the monday agent narrow, and that works until the job needs something monday doesn't offer, such as pushing a triaged request into a ticketing tool, a chat channel or a database. Don't widen the agent to cover it.\n\n\nLeave the agent with its one board and one job, and hand the next step to Activepieces, which is built for the work between apps.\n\n\nActivepieces is an open source automation platform, and its community edition is MIT licensed, so you can read the code, self-host it and check what runs against your data.\n\n\nThe repository's packages/pieces folder holds 753 integrations, called pieces, so you have a substantial list to search through. Each integration works as a step in a flow and also as a tool on the project's MCP server.\n\n\nYou connect an app once and don't register it twice. That keeps the scope rule intact: the monday agent handles judgment on its own board, and a flow handles the fixed, mechanical steps around it.\n\n\nThis also covers the failure the article says to avoid.\n\n\nIf a step is purely mechanical, such as moving a record or posting a message when a status changes, it belongs in a flow, where a fixed rule never improvises and spends no monday AI credits. Anything that needs interpretation stays with the agent.\n\n\nYou can check the split before you build by listing the steps in your job and marking each as judgment or rule.\n\n\nI have no named customer to cite, and I haven't verified that Activepieces cuts any monday credit bill, so I won't claim either.\n\n\nWhat you can check yourself is the licence, the 753 integrations in the repository and whether the app you need is among them, which means you're not waiting on anyone else for verification.",
+  "published_at": "2026-12-23T14:40:37+00:00",
+  "first_seen_at": "2026-12-23T15:28:54.198313+00:00",
+  "content_hash": "sha256:9be2e21729c96be18baf189fedd1358d7d5fb824b3bb5643ae4bf316c5e6ab19"
+}

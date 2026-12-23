@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "e80f16f362cb49b73de2e8dc2a8f77d4b17ea7cee80ef5b34180c72a8a837573",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/vercel-github-integration-a-2026-setup-guide",
+  "canonical_url": "https://www.activepieces.com/blog/vercel-github-integration-a-2026-setup-guide",
+  "title": "Vercel GitHub Integration: A 2026 Setup Guide",
+  "summary": "Vercel GitHub integration links your code repositories to the cloud platform to trigger automatic site updates whenever you push new commits.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can I trigger a Vercel deployment from a private GitHub repo?\n\n\nYou can trigger deployments from private repositories by granting the Vercel GitHub App permission to access your private data during the installation process.\n\n\nBecause Vercel uses a fine-grained GitHub App rather than broad OAuth scopes, you can limit its reach to specific private repositories so that the platform never sees code it does not need to build.\n\n\nOnce authorized, every push to a protected branch or every pull request will initiate a deployment preview just as it would for a public project.\n\n\n### Does the integration support monorepos with multiple Vercel projects?\n\n\nBy allowing you to link multiple projects to a single GitHub repository and defining a unique Root Directory for each one, Vercel supports monorepos.\n\n\nThis configuration ensures that a change in the` /packages/admin` folder only triggers a build for the admin dashboard, preventing unnecessary resource consumption on the marketing site project.\n\n\nTo further refine this, you should use the Ignored Build Step feature in your project settings to run a command like` git diff --quiet HEAD^ HEAD .` , which cancels the deployment if no files in that specific sub-directory were modified.\n\n\nPlan Concurrent Deployment Limit Impact on Development\n\n\nVercel Hobby 1 Developers must wait for one microservice to finish building before the next starts.\n\n\nVercel Pro Up to 500 Teams can push updates to many monorepo packages simultaneously without queuing.\n\n\nNetlify Free 1 Parallel PR testing is blocked, forcing a serial deployment bottleneck.\n\n\nUp to 500 concurrent slots are available on Vercel Pro, so that large enterprise teams with dozens of interconnected services never experience deployment queuing.\n\n\n### How do I disconnect the GitHub Vercel integration safely?\n\n\nYou must remove the connection within the Vercel Project Settings before revoking access in GitHub to prevent \"orphaned\" deployment configurations.\n\n\nStart by navigating to the Git section of your project settings in Vercel and selecting the disconnect option, which stops Vercel from listening to webhook events from that repository.\n\n\nFinally, visit your GitHub account settings under Installed GitHub Apps and uninstall the Vercel app to ensure that no third-party tokens remain active for your codebase.",
+  "published_at": "2026-12-23T12:39:05+00:00",
+  "first_seen_at": "2026-12-23T15:28:54.198313+00:00",
+  "content_hash": "sha256:6779baba4250767fc5c66139501ae10f4e5275e41d29b4bc837a1308acfe2cd5"
+}
