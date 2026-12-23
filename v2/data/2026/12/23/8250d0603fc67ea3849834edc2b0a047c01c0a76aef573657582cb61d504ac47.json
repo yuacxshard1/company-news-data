@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8250d0603fc67ea3849834edc2b0a047c01c0a76aef573657582cb61d504ac47",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-build-a-vapi-ai-agent-that-answers-real-calls",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-build-a-vapi-ai-agent-that-answers-real-calls",
+  "title": "How to Build a Vapi AI Agent That Answers Real Calls",
+  "summary": "Get a working Vapi AI agent answering phone calls within an hour.",
+  "body_markdown": "## Creating and testing your Vapi assistant\n\n\nOpen Assistants in the Vapi dashboard and create a blank assistant. Fill in its first message, prompt, model, transcriber and voice, then speak to it with Talk to Assistant before any phone number exists.\n\n\nChoose Assistants in the sidebar and click the button to create a new one. Start from the blank option rather than a template, because a template arrives with instructions you didn't write. Name the assistant for the job, such as \"front desk\".\n\n\nThe moment a call connects, the assistant speaks the first message. Make it a greeting and one question, for example a business name followed by \"How can I help?\". Callers decide in the first few seconds whether they're talking to something useful.\n\n\n### Write a system prompt that keeps calls short\n\n\nWrite the system prompt as a short brief covering who the assistant is, what it can help with, and what it should do when a caller asks for something else.\n\n\nSay outright that spoken answers should be one or two sentences. A model left alone writes as if for a page, and on the phone that becomes a monologue the caller can't interrupt gracefully.\n\n\nAdd one line on what to do when it doesn't know: offer to take a message rather than guess. Keep tool instructions out for now, since mentioning tools that don't exist invites the assistant to pretend it has them.\n\n\n### Pick model, transcriber and voice\n\n\nThese three settings decide whether the assistant feels fast or slow. The Model tab sets the language model, the transcriber turns speech into text, and the voice turns replies back into audio.\n\n\nEach is a separate dropdown, so each can be swapped without touching the others.\n\n\nFor the model, favor a fast one over a clever one. Claude Haiku 5.5 and GPT-6 Luna are both described by their makers as built for speed and cost, so they suit a first assistant, provided they appear in your provider list.\n\n\nFor the transcriber and voice, the defaults are a sound starting point. Exact tab and field labels can shift between dashboard versions, so trust what you see on screen over the names used here.\n\n\nTo call the assistant from your browser using your microphone, with no phone line involved, use the Talk to Assistant button.\n\n\n1. Save the assistant, then click Talk to Assistant.\n2. Allow microphone access when the browser asks.\n3. Listen for the first message, then ask a normal question and an off-topic one.\n4. Interrupt it mid-sentence to see whether it stops and listens.\n\n\nIf it rambles, tighten the prompt. If it answers slowly, change the model. Once it holds a short, sensible conversation, the assistant is ready for a phone number.",
+  "published_at": "2026-12-23T20:25:05+00:00",
+  "first_seen_at": "2026-12-23T21:56:57.800238+00:00",
+  "content_hash": "sha256:641e962a3ac447c1cb5d3bced8a9ac00336a79322e4a1768231315a2f16bd6b9"
+}

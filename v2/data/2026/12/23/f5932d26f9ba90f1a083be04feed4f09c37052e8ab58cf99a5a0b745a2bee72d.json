@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "f5932d26f9ba90f1a083be04feed4f09c37052e8ab58cf99a5a0b745a2bee72d",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/lyria-4-api-pricing-limits-and-cost-per-song-2026",
+  "canonical_url": "https://www.activepieces.com/blog/lyria-4-api-pricing-limits-and-cost-per-song-2026",
+  "title": "Lyria 4 API: Pricing, Limits and Cost Per Song (2026)",
+  "summary": "The Lyria 4 API charges per request from your first call. Understand what requests cost and what limits apply before connecting it to production workflows.",
+  "body_markdown": "## Frequently asked questions\n\n\nWhere the pricing and limits pages leave a question open, the safe answer is to read Google's page again rather than guess.\n\n\nIs the Lyria 4 API free to try? Don't assume it is. Free access to a metered music API depends on your account and project, and a key without billing may be refused with a quota error.\n\n\nMake your first call on a project with a spending cap, so a surprise charge or a refusal shows up in your own checks rather than in production.\n\n\nCan I use Lyria 4 output commercially? Google's terms govern this, and the pricing and limits pages don't settle it. Read the generative AI terms and any music-specific usage policy before you ship a track to customers.\n\n\nUntil you've read them, treat generated audio as internal prototype material, since a licensing mistake costs far more than a delayed launch.\n\n\n### Does the Lyria 4 API support streaming audio?\n\n\nCheck the API reference for the exact model you call. Lyria 3 Clip is documented for short clips, and Gemini's live models handle real-time audio, but neither fact tells you Lyria 4 streams.\n\n\nDesign for a request that returns a finished file, and add streaming only after the reference confirms it. That way a missing feature can't break your first release.\n\n\nHow long can a generated track be? The maximum length is a limit on Google's limits page, and it can change while the product is new.\n\n\nRead it at build time and enforce it in your own code by rejecting over-length requests before they are sent. You then pay for nothing the API would have refused anyway.\n\n\nDoes Lyria 4 work with an OpenAI-compatible client? No page I can point to says so. Assume you need Google's own SDK or its documented HTTP interface, and test a compatible client in a throwaway project before you rewrite your wrapper around it.\n\n\nIf it fails, you've lost an hour rather than a sprint.",
+  "published_at": "2026-12-23T21:23:31+00:00",
+  "first_seen_at": "2026-12-23T21:56:57.800238+00:00",
+  "content_hash": "sha256:5ceac6f7a49c8a8a37eb9efdc222e2f717cb5b79660fa420a20affd3a3452ad1"
+}

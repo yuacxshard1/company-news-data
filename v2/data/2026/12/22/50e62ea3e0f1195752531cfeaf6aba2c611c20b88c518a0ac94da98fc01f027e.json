@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "50e62ea3e0f1195752531cfeaf6aba2c611c20b88c518a0ac94da98fc01f027e",
+  "company_key": "amazon-com-inc-common-stock",
+  "company_name": "Amazon.com Inc.",
+  "category_key": "consumer-discretionary-c2ef8c5fb4379b89",
+  "category_name": "Consumer Discretionary",
+  "source_kind": "rss",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+  "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+  "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+  "summary": "Discover more about what's new at AWS with Amazon SES now supports hybrid post-quantum TLS key exchange",
+  "body_markdown": "Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" attacks, where encrypted traffic is recorded today and decrypted later, once sufficiently capable quantum computers become available.\n\n\nSES now negotiates hybrid post-quantum key exchange on its SES API endpoints, its SMTP interface for sending email, its email receiving endpoints, its feedback endpoints and Mail Manager ingress endpoints. Clients that support ML-KEM and have it enabled use it automatically, with no code or Amazon SES configuration changes required. Clients that don't offer ML-KEM keep connecting with classical key exchange.\n\n\nTo use post-quantum key exchange, use an AWS SDK or SMTP client whose TLS library offers ML-KEM over TLS 1.3. Recent AWS SDKs and OpenSSL 3.5 and later do this by default.\n\n\nPost-quantum key exchange is available in all AWS commercial Regions and AWS GovCloud (US) Regions where SES is offered, including FIPS endpoints. To learn more, see the[AWS Post-Quantum Cryptography readiness page](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/) .",
+  "published_at": "2026-12-22T08:00:00+00:00",
+  "first_seen_at": "2026-12-23T21:55:31.661201+00:00",
+  "content_hash": "sha256:1149c6526d2df76b321da3d324bd0ec47ceac6dd6069e6144284ab494c402bac"
+}

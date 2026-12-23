@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "cc3ea30e649c36c433a852fb8e8b43600a73d3b182b1ede206e50904f6fef83f",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/how-to-set-up-a-clay-ai-agent-with-claygent",
+  "canonical_url": "https://www.activepieces.com/blog/how-to-set-up-a-clay-ai-agent-with-claygent",
+  "title": "How to Set Up a Clay AI Agent With Claygent",
+  "summary": "Clay AI Agent Claygent automates data gathering from web sources. You'll know how to set it up and run your first research workflow end-to-end.",
+  "body_markdown": "## Frequently asked questions\n\n\nOnce a flow is running and someone has to decide how far to trust what it produced, these questions tend to come up.\n\n\n### Is Claygent free to use in Clay?\n\n\nNo, Claygent's metered: each run spends Clay credits, so the cost grows with every row you point it at. That's why the sensible order is one row first, then a small batch, then the full table.\n\n\nAcross a whole list, a loose prompt is the expensive mistake, since one that wanders or returns long answers costs the same credits as one that works. Check Clay's current pricing page for what a run costs on your plan.\n\n\n### Can Claygent log in to websites or read pages behind a login?\n\n\nTreat it as a researcher that sees what an anonymous visitor sees. It browses public pages, so anything gated behind an account, a paywall or an internal tool isn't reliably available to it.\n\n\nDon't paste usernames or passwords into a prompt to work around that. If the data you need sits behind a login, bring it into the table another way and let Claygent work on the public side.\n\n\n### How's Claygent different from ChatGPT inside Clay?\n\n\nWhere Claygent goes out and looks things up for each row, a plain ChatGPT-style prompt column answers from the model's training and whatever text you pass into the prompt.\n\n\nUse Claygent when the answer lives on a live web page, such as a pricing page, a careers page or a recent announcement.\n\n\nUse the plain prompt column when the facts are already in your table and you only need them summarized, classified or reformatted. The second option's usually simpler to constrain.\n\n\n### Does Claygent work on Clay's free plan?\n\n\nPossibly, but confirm it on Clay's pricing page rather than relying on this article, because plan limits and credit allowances change. Since every run spends credits, a free allowance is most useful for what this article recommends anyway: proving a prompt on a single row.\n\n\nOnly move to a full list once the output's what you want and you know what the credits will cost.\n\n\n### How accurate's Claygent for company research?\n\n\nIt's as accurate as the sources it finds and the instructions you give it, which means good on well-documented companies and shaky on small or ambiguous ones. Two companies sharing a name is the classic failure.\n\n\nAsk for a source URL beside every answer, give it an explicit \"not found\" value to return instead of guessing, and spot-check a sample of rows before anyone acts on the column.",
+  "published_at": "2026-12-23T18:29:11+00:00",
+  "first_seen_at": "2026-12-23T21:56:57.800238+00:00",
+  "content_hash": "sha256:2c21ff8238e8bf90d8aebfa215cf758b620594992cb02b8d075565d39b5a5011"
+}

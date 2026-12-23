@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "899db3024638e8c84c282f6f2bed3becd553941808a3fb0a5408c9fdc103ec73",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/cohere-transcribe-2-api-open-weight-speech-to-text",
+  "canonical_url": "https://www.activepieces.com/blog/cohere-transcribe-2-api-open-weight-speech-to-text",
+  "title": "Cohere Transcribe 2 API: Open-Weight Speech to Text",
+  "summary": "The Cohere Transcribe 2 API converts audio to text. You'll find pricing details, access requirements, usage limits, and error-handling information.",
+  "body_markdown": "## Pricing per unit and rate limits by tier\n\n\nBudget around gaps. Cohere's[Transcribe documentation](https://docs.cohere.com/docs/transcribe) describes dedicated audio-in, text-out speech recognition models, yet the pages checked on 2026-12-23 give no price, request cap, size limit or duration limit.\n\n\n### Price per unit of audio\n\n\nWith **no published per-hour price** , you can't forecast a batch's cost from the docs alone. Get a quote or read a first invoice before you size a backlog.\n\n\nFor a yardstick from another vendor, look at OpenAI's rates.\n\n\n[Enderturing](https://enderturing.com/blog/whisper-api-pricing-call-center-cost) lists 4o Mini Transcribe at $0.003 per audio minute, GPT Transcribe at $0.0045, 4o Transcribe at $0.006 and GPT Live Transcribe at $0.017, meaning transcription costs are a direct function of which service you select.\n\n\n[Whipscribe](https://whipscribe.com/tools/openai-whisper-api) gives the same figures for gpt-4o-mini, gpt-transcribe, gpt-4o-transcribe and gpt-live-transcribe. It adds whisper-1 at $0.006 and gpt-realtime-whisper at $0.017. That's roughly $0.18 to $1.02 per audio hour, so a quote far outside that range deserves a question.\n\n\n### Limits by tier\n\n\nNeither tier has anything published. For Trial and for Production, the price per audio hour, requests per minute, max file size, max duration and behaviour at the limit are all unpublished, so you can't tune retry or batching logic from documentation yet.\n\n\nWithout a stated behaviour at the limit, you can't know whether an oversized file or a burst of requests produces an error, a throttle or a silent truncation. Test each deliberately before relying on any.\n\n\n### Pricing and limits to re-check before launch\n\n\nRe-read the pricing and limits pages the day you ship. We checked these figures only on 2026-12-23. Then send a deliberately oversized file and a burst above your expected rate on a trial key.\n\n\nRecord the status codes, any retry hints and whether partial output comes back. Those observations become your size cap and backoff settings, and they replace the numbers the docs leave out.",
+  "published_at": "2026-12-23T20:45:45+00:00",
+  "first_seen_at": "2026-12-23T21:56:57.800238+00:00",
+  "content_hash": "sha256:aab92708d41110a4db4e0726ed591abb35a35aae9977aae97d19a29df9077420"
+}
