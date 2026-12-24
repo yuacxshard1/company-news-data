@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "69ad39685bbb695d0d33cb9cae125c037b31171fd766e7065400dc11dbb8c638",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/slack-asana-integration-that-turns-messages-into-tasks",
+  "canonical_url": "https://www.activepieces.com/blog/slack-asana-integration-that-turns-messages-into-tasks",
+  "title": "Slack Asana Integration That Turns Messages into Tasks",
+  "summary": "Slack Asana integration tools let you convert messages directly into tasks. Asana's native app works without extra setup.",
+  "body_markdown": "## Five Slack and Asana workflows worth building\n\n\nWherever a single action in Slack or Asana replaces retyping, a flow is worth building.\n\n\n### Slack message or reaction to a new Asana task\n\n\nSlack offers five triggers that can each end in a new task, so the real choice is how the request arrives:\n\n\n- \"New Reaction\" to \"Create Task\"\n- \"New Message Posted to Channel\" to \"Create Task\"\n- \"New Mention in Channel\" to \"Create Task\"\n- \"New Command in Channel\" to \"Create Task\"\n- \"New Button Click\" to \"Create Task\"\n\n\nStart with \"New Reaction\". One emoji is the lowest-effort signal a teammate can give, and the message text can become the task name. Add a filter on the emoji so only the one you chose creates a task.\n\n\nFor a dedicated requests channel, \"New Message Posted to Channel\" suits, since every post is a task. In a busy channel, prefer the mention, command or button triggers, which put a deliberate act between a message and a task.\n\n\n### New Asana task or update posted to a Slack channel\n\n\nThis flow runs the other way: a task created or changed in Asana is announced in the channel where the team already works.\n\n\nFilter by project so one team's channel isn't flooded with another team's tasks. Check the Asana trigger list in the workflow editor before you commit, because which task events can start a flow depends on what the integration exposes.\n\n\n### Task completion announced to the team\n\n\nWhen a task is marked complete, a short message to the channel closes the loop for the person who asked. Keep it to one line with the task name and a link, and filter so only tasks in the requesting project post.\n\n\n### Intake request to a triaged task\n\n\nA request that comes in through a Slack command or button can pass through an AI step that reads the text, suggests a priority and picks a project. A branch then sends it to the right project in \"Create Task\".\n\n\nThis is the one flow where a branch pays for itself, because it removes manual sorting. Build the plain version first and add the AI step once the basic task's well formed.\n\n\n### Workflows the listed steps do not cover (HTTP request or webhook)\n\n\nWhen the integration has no step for what you need, such as an Asana field it doesn't expose or an event no trigger listens for, call the API directly.\n\n\nUse an HTTP request step for outgoing calls, or a webhook trigger to receive events from a system with no ready-made trigger. Reach for this only after confirming the listed steps can't do the job.",
+  "published_at": "2026-12-24T11:11:25+00:00",
+  "first_seen_at": "2026-12-24T13:40:32.181509+00:00",
+  "content_hash": "sha256:6a58cd91910f1ab3d5dc73e9eb9ebe59ea0e11909d50cb352c769dad459bcd4f"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "cf5e21612634223a8c85b97434a4fa4bc925d079e4754a955bbbf753790af3d6",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/mcp-pricing-for-servers-clients-and-model-tokens",
+  "canonical_url": "https://www.activepieces.com/blog/mcp-pricing-for-servers-clients-and-model-tokens",
+  "title": "MCP Pricing for Servers, Clients and Model Tokens",
+  "summary": "MCP pricing is zero—the servers are free to use. Identify the hosting and infrastructure costs you'll need to budget separately.",
+  "body_markdown": "## Frequently asked questions\n\n\nIs MCP free to use? Yes. The Model Context Protocol's an open specification, so nothing is charged for the protocol itself.\n\n\nYou pay for what runs around it: the servers that expose tools, the clients that connect to them, and the model tokens that every tool description and result consumes. Budget for those three, not for MCP.\n\n\n### Do I pay per MCP tool call?\n\n\nUsually not directly. Most servers and clients bill by plan tier, seat or API usage, and the protocol adds no per-call fee of its own.\n\n\nThe cost shows up indirectly: a call that returns a large payload becomes input tokens, and a busy agent can hit a provider's rate limit before it hits any plan cap. Check each vendor's terms, because some hosted servers do meter requests.\n\n\n### Can I self-host an MCP server for free?\n\n\nOften, within limits. A server is ordinary code, so you can run it on your own machine or on a hosting platform's free tier at no charge while traffic is light. Small paid hosting plans are also cheap.\n\n\nWhat self-hosting doesn't remove is your own time for updates, uptime and security, and the model tokens the server's tools generate. If the server touches private data, plan for authentication rather than leaving it open.\n\n\n### Do MCP servers increase my AI token bill?\n\n\nThey can, and this is the cost most readers underestimate. **Every connected server adds tool definitions** to the model's context, and every result returned adds more. Connect many servers and each request carries that weight, even when most tools go unused.\n\n\nThe practical fix is to connect only the servers a task needs. Where your setup allows it, have the model write code that processes data outside the conversation, so only a short result comes back.\n\n\n### How often do MCP plan prices change?\n\n\nOften enough that you shouldn't treat any listed price as fixed. Vendors adjust tiers, usage caps and rate limits as the market shifts, and model providers revise token pricing separately. A price you read in a comparison can be stale by the time you buy.\n\n\nConfirm the current figure on the vendor's own pricing page before committing, and re-check it when your usage grows, since limits tend to change what a plan is worth before the headline price does.",
+  "published_at": "2026-12-24T10:15:58+00:00",
+  "first_seen_at": "2026-12-24T13:40:32.181509+00:00",
+  "content_hash": "sha256:b0c21ff860358a9021e13ec448798dc023e717d243116232b0024817dcf8644e"
+}
