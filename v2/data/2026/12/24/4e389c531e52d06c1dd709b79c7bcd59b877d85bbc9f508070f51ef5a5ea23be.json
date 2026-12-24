@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "4e389c531e52d06c1dd709b79c7bcd59b877d85bbc9f508070f51ef5a5ea23be",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/mailchimp-integration-how-to-set-it-up-2026-guide",
+  "canonical_url": "https://www.activepieces.com/blog/mailchimp-integration-how-to-set-it-up-2026-guide",
+  "title": "Mailchimp Integration: How to Set It Up (2026 Guide)",
+  "summary": "Mailchimp integration uses three methods: native directory, automation platforms, or the Marketing API. Identify which suits your technical ability.",
+  "body_markdown": "## Mailchimp Workflows Built With Activepieces\n\n\nOnce fields are mapped correctly, a workflow can write to your audience without bouncing.\n\n\nFour flows put that to use, each built on the Mailchimp integration, one of the 753 integrations counted in the Activepieces monorepo, and each checked against that integration's documented actions before you build it, so they can't call Mailchimp methods that don't exist.\n\n\nWhen someone submits a form on a tool such as Typeform, which collects answers on a web page, the flow starts.\n\n\nIt takes the email and name fields, calls the Mailchimp piece's action for adding a subscriber, then posts a message in Slack so sales sees the lead.\n\n\nNative Mailchimp handles this when the form is Mailchimp's own, so use this only for a form it doesn't support.\n\n\n### Approval before a campaign-related send\n\n\nHere the trigger is a new row in Google Sheets marking a segment as ready. The flow drafts a summary of who would receive the campaign, then pauses on Activepieces' approval step and emails a named reviewer.\n\n\nFlows are unlimited on every Activepieces plan, including free, so the review gate adds nothing to what you pay for flows.\n\n\nOnly after approval does it continue, so nothing sends unattended.\n\n\nAfterwards, the reviewer can judge results against benchmarks. Mailchimp's benchmarks put Non-Profits at a 40.04% open rate, so a charity at 32% is trailing its peers. Education sits at 35.64%, so a school list at 33% is near par.\n\n\nAccording to Mailchimp, Business + Finance reaches 31.35% and Ecommerce 29.81%, so **a shop matching 30% is average, not failing** . Compare against your own industry's figure, not the highest one.\n\n\nWhen someone subscribes or changes details, a trigger fires, and the flow updates or creates the matching contact in your CRM, the system your sales team uses to track customers.\n\n\nNo message goes out, so no approval step is needed. A deletion step, if you add one, should wait for approval.\n\n\n### When native features are enough\n\n\nSkip it when Mailchimp's native connection already has the trigger, field and app you need. Every extra platform is one more thing to monitor and one more place a failure can hide.\n\n\nSkip it too if your team won't review failed runs, since a silent error here means a lead missing from the audience. Reach for it when the native list runs out.",
+  "published_at": "2026-12-24T06:31:59+00:00",
+  "first_seen_at": "2026-12-24T07:27:04.196074+00:00",
+  "content_hash": "sha256:c0e8154e932e95928fa9240948e7aca98e65c635912cb52e8edb9da8f77e4280"
+}

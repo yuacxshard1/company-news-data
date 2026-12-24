@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "3c078dff8bf6aca24c7697741003f08408f2243314f88028191b7b4dd130a94b",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/calendly-integrations-how-to-connect-your-apps-2026",
+  "canonical_url": "https://www.activepieces.com/blog/calendly-integrations-how-to-connect-your-apps-2026",
+  "title": "Calendly Integrations: How to Connect Your Apps (2026)",
+  "summary": "Calendly integrations work through Calendly's directory, automation platforms, or APIs. Identify which method matches your team's technical needs.",
+  "body_markdown": "## Frequently asked questions\n\n\n### Can the free Calendly plan use integrations?\n\n\nPartly: Calendly's free plan includes some native connections, but access to others, and to webhooks and API-based flows, depends on the plan.\n\n\nCalendly's pricing page and each integration's listing state the plan required. Where a listing doesn't name one, treat it as not documented and check before you plan around it.\n\n\n### Which platforms officially integrate with Calendly?\n\n\nCalendly lists Zapier among its integrations. For Make and Activepieces, Calendly's own documentation doesn't name them, so that part isn't documented by Calendly.\n\n\nAny automation platform that can use Calendly's API or webhooks can still react to bookings, but that route carries the plan requirements described above, so confirm your plan first.\n\n\n### Can I connect Calendly to a CRM without code?\n\n\nYes, for the CRMs Calendly supports natively, including HubSpot and Salesforce, both customer relationship management systems. You authorize the connection in Calendly's Integrations area and map it to your event types, with no code involved.\n\n\nThe catch is plan access: some CRM integrations sit on higher tiers, so a native connection may still cost you an upgrade.\n\n\n### How do I disconnect a Calendly integration?\n\n\nOpen the integration in Calendly's Integrations section and choose its disconnect or remove option. Then revoke Calendly's access inside the other app too.\n\n\nDisconnecting on one side doesn't always clear the authorization on the other. Any event type that relied on the integration will stop using it, so check those afterward.\n\n\n### Why did my Calendly integration stop syncing?\n\n\nWhen an integration stops syncing, the usual cause is a broken authorization: a password change, an expired login, or a revoked permission on the connected app's side. A plan downgrade or an admin disabling the integration can do the same.\n\n\nReconnecting the integration is the first fix. Calendly's help center is the place to confirm anything more specific.\n\n\nBefore changing any setup, work through this list on Monday:\n\n\n- Audit your event types and write down which ones have no integration attached.\n- Connect one native integration to the event type where the gap costs you the most.\n- Note what still doesn't connect, whether an app Calendly doesn't list or logic it can't express.\n- Build an automation workflow only if a gap remains after that.",
+  "published_at": "2026-12-24T04:15:19+00:00",
+  "first_seen_at": "2026-12-24T07:27:04.196074+00:00",
+  "content_hash": "sha256:50b852666cf34c5d86595b53712fda2511546d0ba4f0ddfeaf42be3d9d366e9b"
+}

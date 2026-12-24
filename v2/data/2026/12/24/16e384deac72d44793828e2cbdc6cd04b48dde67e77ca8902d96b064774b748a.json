@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "16e384deac72d44793828e2cbdc6cd04b48dde67e77ca8902d96b064774b748a",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/harvest-integration-set-up-3-ways-to-connect-apps",
+  "canonical_url": "https://www.activepieces.com/blog/harvest-integration-set-up-3-ways-to-connect-apps",
+  "title": "Harvest Integration Set Up: 3 Ways to Connect Apps",
+  "summary": "Harvest integration options include native connections, automation platforms, or the Harvest API. The native route is the simplest to start with.",
+  "body_markdown": "## Frequently asked questions\n\n\nYou do not need an automation platform for QuickBooks, Xero or Stripe, because Harvest's own integrations include all three. QuickBooks and Xero are the accounting side, and Stripe lets clients pay invoices by card.\n\n\nCheck Harvest's integrations page for exactly what each one syncs before you commit to a workflow.\n\n\n### Do I need a paid plan to use Harvest integrations?\n\n\nBefore you build around one, check Harvest's pricing page for your plan, because **plan requirements for individual integrations aren't documented** in the material behind this article.\n\n\nTo confirm that a given connection is available to you, a free trial is the cheapest way. That check takes minutes, which is far less than discovering a gap after a team has adopted the setup.\n\n\n### Can a non-admin connect Harvest to another app?\n\n\nUsually not for account-wide integrations, because those connect the whole Harvest account and sit with administrators. Ask an admin to make the connection, or have them confirm your role allows it.\n\n\nThe API is different: a person can create a personal access token, but it only sees what their own permissions allow. A non-admin's token will therefore return less data than an admin's.\n\n\n### Is there a Harvest API and what does it cost?\n\n\nYes, Harvest has a REST API, currently v2. This article's sources don't document a separate API price, so confirm that with Harvest if cost matters to your decision.\n\n\nAccording to Help, its pagination allows a maximum` per_page` of 2000. A large time-entry export therefore needs far fewer requests than at a small page size. You still have to follow the pagination links until the last page.\n\n\n### How do I disconnect a Harvest integration?\n\n\n**Remove the connection from the integration's settings in Harvest, then revoke Harvest's access inside the other app as well.**\n\n\nDoing both matters, because removing it on one side can leave a live authorization on the other. If the connection ran through an automation platform, pause or delete the flows that use it first. **Otherwise they will keep failing quietly or retrying** .\n\n\nFor API access, delete the personal access token or revoke the OAuth authorization, and then anything still using that credential stops working.",
+  "published_at": "2026-12-24T04:50:21+00:00",
+  "first_seen_at": "2026-12-24T07:27:04.196074+00:00",
+  "content_hash": "sha256:fa480feb998fce5507e419106aa6992a37ce62dbd6d0099ae58779fde120bf57"
+}

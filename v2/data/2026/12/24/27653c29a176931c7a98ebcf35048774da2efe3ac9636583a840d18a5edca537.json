@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "27653c29a176931c7a98ebcf35048774da2efe3ac9636583a840d18a5edca537",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/constant-contact-integration-vs-api-for-automation",
+  "canonical_url": "https://www.activepieces.com/blog/constant-contact-integration-vs-api-for-automation",
+  "title": "Constant Contact Integration vs API for Automation",
+  "summary": "Constant Contact integration via marketplace works for simple syncing. Use automation platforms for triggers or approvals, and V3 API for full control.",
+  "body_markdown": "## Build Constant Contact workflows with Activepieces\n\n\nActivepieces allows unlimited flows on every plan, including free, so you can keep a separate flow with a human approval step before anything that sends or deletes.\n\n\nThe team that makes Activepieces wrote this page, so check the exact trigger and action names in the Constant Contact integration's own list. This section doesn't reproduce them.\n\n\nThat integration is one of the 753 counted from the open source monorepo on GitHub, whose core is MIT-licensed, so the integration's source sits where you can read it.\n\n\nIf you'd rather not assemble the flow by hand, describe the form-to-list process below in Activepieces' built-in chat.\n\n\nIt publishes a live flow in your account, the same kind of flow a builder would assemble by hand, with a run trace showing exactly which steps ran.\n\n\n### Form submission to Constant Contact list\n\n\nThe trigger's a new submission in a form tool. The steps check whether the email already exists, then add or update the contact in Constant Contact and place it on the right list. Adding a contact's reversible, so no approval's needed.\n\n\nSign-ups from forms the native integration doesn't cover still reach the list without a manual import. That is the payoff.\n\n\n### Constant Contact to CRM record\n\n\nRun this flow on a schedule, because a Constant Contact trigger for new contacts isn't documented here. The steps fetch recently changed contacts and search your CRM (the system where sales tracks customers) for a match. Then they create or update that record.\n\n\nBecause the schedule sets how fresh the data's, state the interval in the flow's description so nobody assumes it's instant.\n\n\n### Approval before a send or a delete\n\n\nBefore it emails a campaign or removes contacts, a flow should pause on an approval step. The flow messages a named person in your team chat app with the details and waits for an answer.\n\n\nOnly an approval lets the send or delete action run, and a rejection ends the flow.\n\n\nWithout that pause, a mistaken form or bad filter becomes a sent campaign or lost contacts.\n\n\nSearch for a contact before creating one, so repeated submissions update a record instead of cluttering the list. Carry the consent status from the source form into the flow, and add only people who agreed to hear from you.\n\n\nActivepieces will move whatever data you give it across any of its 753 integrations, so consent rules belong in your flow's conditions.",
+  "published_at": "2026-12-24T05:26:05+00:00",
+  "first_seen_at": "2026-12-24T07:27:04.196074+00:00",
+  "content_hash": "sha256:22b82001af9217188b3590bf173673a2319c23c08e23e0e53043160089d4fa4d"
+}
