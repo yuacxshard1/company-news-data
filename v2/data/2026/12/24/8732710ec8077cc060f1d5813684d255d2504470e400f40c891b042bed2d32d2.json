@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "8732710ec8077cc060f1d5813684d255d2504470e400f40c891b042bed2d32d2",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/clickup-integrations-and-how-to-set-them-up-in-2026",
+  "canonical_url": "https://www.activepieces.com/blog/clickup-integrations-and-how-to-set-them-up-in-2026",
+  "title": "ClickUp Integrations and How to Set Them Up in 2026",
+  "summary": "ClickUp integrations start with native tools, then automation platforms if needed, then the API as a final option. Costs increase with each step.",
+  "body_markdown": "## Step-by-step: connect an app with a native integration\n\n\nExpect four stages when you connect an app natively: open the integrations screen, authorize the app, choose the Workspace, Space or List it writes to, and test with one real task. Each stage leaves you something that works.\n\n\n### Stage 1: Find the integrations screen\n\n\nOpen the Integrations page from the menu under your profile avatar, and pick the app from the list. Not every role can add one.\n\n\nIf the option is missing or greyed out, the cause is a permission, so ask a Workspace owner or admin before you troubleshoot anything else. When this stage is done, you're looking at the app's own setup page.\n\n\n### Stage 2: Authorize the app\n\n\nSelect the app's connect button and sign in to the other service when it asks. Use an account that belongs to the team, not a personal login, so the connection doesn't break when one person leaves.\n\n\nApprove the permissions the other service lists, and read them: they tell you what ClickUp will be able to see there. When this stage is done, the integration shows as connected.\n\n\n### Choose the ClickUp Space or List for data\n\n\nPick the Workspace, Space or List the integration should use. Choose the narrowest one that does the job, because a connection pointed at a whole Workspace puts items in places people don't expect, and a single List is easy to check and easy to undo.\n\n\nIf you later move to an automation platform, you'll meet the same decision as a stored value that each step reads.\n\n\nThe screenshot below shows one in a flow builder: a named variable, found through a search field, that a later code step uses instead of a pasted value.\n\n\n*(screenshot)*\n\n\n### Test your ClickUp integration with one task\n\n\nCreate one real task, or trigger one real event in the other app, and watch where it appears. Check three things: it landed in the List you chose, the title and fields mapped as you expected, and nothing duplicated.\n\n\nIf something is off, change the destination or the mapping now, while only one item is affected. Don't turn the integration on for the whole team until this one task behaves.",
+  "published_at": "2026-12-24T03:40:22+00:00",
+  "first_seen_at": "2026-12-24T04:19:12.918676+00:00",
+  "content_hash": "sha256:693057ee584ddd5ac0164ecee16c9593195fa45bb2610e96e218c2de55cccf73"
+}

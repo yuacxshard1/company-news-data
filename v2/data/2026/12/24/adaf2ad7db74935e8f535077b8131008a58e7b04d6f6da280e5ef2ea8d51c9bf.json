@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "adaf2ad7db74935e8f535077b8131008a58e7b04d6f6da280e5ef2ea8d51c9bf",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/google-calendar-integration-3-ways-to-connect-2026",
+  "canonical_url": "https://www.activepieces.com/blog/google-calendar-integration-3-ways-to-connect-2026",
+  "title": "Google Calendar Integration: 3 Ways to Connect (2026)",
+  "summary": "Google Calendar integration offers three routes with different complexity levels.",
+  "body_markdown": "## Connecting Google Calendar to other apps\n\n\nLook for the built-in option, sign in and read the consent screen, pick the calendar and direction, send one test event, then note where to revoke access. Each step leaves something working, so a failure points to one place.\n\n\n### Stage 1: Find the built-in option\n\n\nOpen the other app's integrations or settings page and search for \"Google Calendar.\" If it's listed, you're done choosing a route. If it's not, a template in an automation platform's the next best thing.\n\n\nWhen a template import dialog, like the \"Employee feedback\" one here, opens, it lays out the flow's steps and shows an icon for each app it touches, with a \"+1\" marking a further step beyond the five icons shown.\n\n\nEach icon is an account you'll have to authorize later, so count them before you press Import, and press Cancel if one belongs to a tool you can't sign in to.\n\n\n### Stage 2: Authorize and pick the calendar\n\n\nSign in with the Google account that owns the calendar. Then read the consent screen before you press Allow or Continue. It lists what the app's asking to do, such as see events or also create and edit them.\n\n\nIf you only need events to appear in the other app, **a read-only request is the safer fit** , and an app asking for more than its job needs is worth questioning.\n\n\nIf the screen shows a block or an \"admin approval required\" message, the connection itself is fine. A Workspace administrator's policy is stopping it, and that person needs to approve the app.\n\n\nAfter consent, choose the calendar. Most integrations default to your primary calendar, which may not be the shared team calendar you meant.\n\n\nSet the direction here too: events flowing into Google Calendar, out of it, or both. Start with one direction, because two-way sync is harder to untangle if it misbehaves.\n\n\n### Stage 3: Send a test event and check it arrived\n\n\nCreate a throwaway event, titled something obvious like \"Integration test,\" in the source app or in Google Calendar, depending on your direction. Open the destination and confirm it appears with the right time and time zone.\n\n\nA correct title with a wrong time usually means the two apps disagree about time zones.\n\n\nThen delete the test event and confirm the deletion carries over, or doesn't, as you intended.\n\n\nFinally, find the revoke page now, while nothing's wrong. In your Google Account, the Security area has a section for third-party apps with account access. Removing the app there cuts the connection from Google's side, whatever the other app still shows.",
+  "published_at": "2026-12-24T03:13:48+00:00",
+  "first_seen_at": "2026-12-24T04:19:12.918676+00:00",
+  "content_hash": "sha256:496aaccefb67f8fdca1f30abd0350910e6c2b58851470eb09f3ed87f1c545f2e"
+}

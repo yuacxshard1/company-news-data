@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "033f3a2c3518eaf321af222b3897a263ac9da74ac2447e48dccb7ca8b31c358d",
+  "company_key": "yc-aragorn-ai",
+  "company_name": "Aragorn AI",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "html",
+  "url": "https://www.aragorn.ai/articles/hr-ai-assistant-permissions",
+  "canonical_url": "https://www.aragorn.ai/articles/hr-ai-assistant-permissions",
+  "title": "How HR AI Assistants Should Enforce Permissions | Aragorn",
+  "summary": "Seven rules to stop an HR AI assistant showing people data it shouldn't, plus a pre-launch test and the questions to ask vendors.",
+  "body_markdown": "How do HR AI assistants protect employee data?\n\n\nA well-built HR AI assistant answers every question with the asking person's permissions, enforced in the data layer before the AI reads anything. It hides small groups, keeps protected characteristics out of risk flags and records every answer in an audit trail.\n\n\nCan a manager see their employees' data through an AI assistant?\n\n\nYes, but only for their own team and only what their role allows. When a team moves to a new manager, access should move with it.\n\n\nWhy shouldn't permissions be enforced in the prompt?\n\n\nInstructions in a prompt can be argued with or worked around. If the assistant never receives data outside the person's scope, no prompt can reveal it.\n\n\nWhat is a minimum group size in people analytics?\n\n\nIt's the smallest group an answer will show as a rate or average. Below it, a number could point to one person. Aragorn never shows groups under 10 people.\n\n\nAre HR AI assistants in Slack and Teams secure?\n\n\nThey can be, if the same permissions, privacy rules and audit trail apply in Slack and Teams as everywhere else. Ask each vendor whether every answer runs as the person asking, and test it before launch.",
+  "published_at": "2026-12-23T00:00:00+00:00",
+  "first_seen_at": "2026-12-24T04:50:29.638614+00:00",
+  "content_hash": "sha256:435e8ef8f6e8eb92717a105f64e6f860c714a85d4911ae6bb3d349d0188086a7"
+}
