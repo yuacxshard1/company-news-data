@@ -1,0 +1,17 @@
+{
+  "schema": "article/v2",
+  "doc_id": "9ffd456378808c439ea366c058101d44a1b02710a8453d125e13db34426ebfe9",
+  "company_key": "yc-activepieces",
+  "company_name": "Activepieces",
+  "category_key": "uncategorized",
+  "category_name": "Uncategorized",
+  "source_kind": "rss",
+  "url": "https://www.activepieces.com/blog/nano-banana-3-api-pricing-keys-and-errors-2026",
+  "canonical_url": "https://www.activepieces.com/blog/nano-banana-3-api-pricing-keys-and-errors-2026",
+  "title": "Nano Banana 3 API: Pricing, Keys, and Errors (2026)",
+  "summary": "The Nano Banana 3 API generates and edits images using Google's model. Set up API access in minutes, then explore costs, rate limits, and error handling.",
+  "body_markdown": "## Frequently asked questions\n\n\nThe answers below are the ones that decide what a failure or a price change costs you, and each points to the Google page that holds the current figure.\n\n\n### Free tier\n\n\nIs there a free tier for the Nano Banana 3 API? Check the model's row on[Google's pricing page](https://ai.google.dev/gemini-api/docs/pricing) , because free-tier access is listed per model and image models haven't always matched text ones.\n\n\nDon't build a prototype on the assumption that free access carries over. If it doesn't, your first test run is already a billed one.\n\n\n### Google Cloud projects\n\n\nCan I use Nano Banana 3 without a Google Cloud project? Google offers more than one route to the model, and they differ in how they handle projects.\n\n\nKeys issued through Google AI Studio sit on a project that Google manages with you, while Vertex AI expects you to run your own Cloud project.\n\n\nChoose the route first, because quota, billing and access controls attach to the project. The[Gemini API docs](https://ai.google.dev/gemini-api/docs) describe both.\n\n\n### Raising rate limits\n\n\nHow do I raise my Nano Banana 3 rate limit? Limits are applied per project and depend on your usage tier, so the usual path is to raise the tier, not to retry harder.\n\n\nGoogle's[rate limits page](https://ai.google.dev/gemini-api/docs/rate-limits) explains how tiers work and where to ask for more. Request an increase before launch, since approval isn't instant.\n\n\n### Watermarks\n\n\nDo Nano Banana 3 images carry a watermark? Google has marked images from its generation models with SynthID, an invisible watermark, and the visible treatment can vary by product.\n\n\nRead the current behavior for this model in Google's docs before you promise a client clean output, because downstream editing or compliance workflows may depend on it.\n\n\n### Pricing changes\n\n\nWhere do I check for pricing changes? Start with the[pricing page](https://ai.google.dev/gemini-api/docs/pricing) and the changelog in the same docs set.\n\n\nPut a recurring check in your calendar and compare billed cost per image against the listed rate, so a change shows up in your own numbers even if you miss the announcement.",
+  "published_at": "2026-12-23T22:44:21+00:00",
+  "first_seen_at": "2026-12-24T01:07:02.419353+00:00",
+  "content_hash": "sha256:f6e066e19e5b9184d56a1e7e0f8eec88ca39f8f63781ff9e6fc5863f2a813e58"
+}
